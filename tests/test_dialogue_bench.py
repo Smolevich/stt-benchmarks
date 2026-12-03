@@ -69,3 +69,12 @@ def test_filmed_clips_are_pooled_apart_from_read_speech():
     rows = [{**base, "group": "real", "word_errors": 0}, {**base, "group": "video", "word_errors": 5}]
     real = [r for r in summarize(rows) if r["data"] == "real" and r["language"] == "all"]
     assert real[0]["wer_pct"] == 0.0
+
+
+def test_article_export_paints_a_merged_voice_in_one_colour():
+    from bench.export_article_clips import align, hypothesis_words, map_labels, reference_words
+    ref = reference_words([["A", "hello there"], ["B", "good morning"], ["A", "how are you"]])
+    hyp = hypothesis_words([{"text": t, "start": float(i), "end": i + 0.5, "speaker": "x"}
+                            for i, t in enumerate("hello there good morning how are you".split())])
+    owner = map_labels(ref, hyp, align([w["norm"] for w in ref], [w["norm"] for w in hyp]))
+    assert owner == {"x": "A"}
