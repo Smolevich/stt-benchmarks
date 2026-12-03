@@ -72,6 +72,7 @@ the cleaner choice; none of the available keys has that permission.
 |---|---|---|---|---|
 | ElevenLabs Scribe v3 | `scribe_v3` | yes (`diarize=true`) | 0.20 | elevenlabs.io/docs/overview/models, /pricing/api |
 | ElevenLabs Scribe v2 | `scribe_v2` | yes | 0.20 | same |
+| ElevenLabs Scribe v1 (deprecated) | `scribe_v1` | yes | 0.20 | same; kept because existing integrations still call it |
 | AssemblyAI STT-3.7 | `assemblyai-stt-3-7` | yes (`speaker_labels`) | 0.21 | assemblyai.com/docs/getting-started/models |
 | AssemblyAI Universal-2 | `universal-2` | yes | 0.15 | same |
 | Deepgram Nova-3 | `nova-3` | yes (`diarize=true`) | 0.46 | deepgram.com/pricing (Aug 2026) |
@@ -94,7 +95,6 @@ the cleaner choice; none of the available keys has that permission.
 - **Mistral Voxtral transcription API** (`voxtral-mini-transcribe`) — the Mistral key is rejected
   (401). Voxtral Small runs through OpenRouter in chat mode.
 - **Google Chirp / Gemini API directly, Speechmatics** — no key. Gemini runs through OpenRouter.
-- **ElevenLabs Scribe v1** — deprecated by ElevenLabs.
 - **GigaAM, Canary, local diarization (pyannote)** — need the separate torch/NeMo environment;
   left for the next run.
 

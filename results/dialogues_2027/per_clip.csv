@@ -1,6 +1,7 @@
 engine,sample,set,language,synthetic,duration_s,ref_words,word_errors,wer_pct,cer_pct,elapsed_s,latency_per_10s,ref_speakers,hyp_speakers,cpwer_pct,der_pct,confusion_pct,missed_pct,false_alarm_pct
 elevenlabs-scribe-v3,ru-dlg-01-support,elevenlabs_dialogues_2027,ru,True,52.72,85,4,4.71,2.04,2.329,0.442,2,2,4.71,2.65,0.0,1.92,0.73
 elevenlabs-scribe-v2,ru-dlg-01-support,elevenlabs_dialogues_2027,ru,True,52.72,91,0,0.0,0.0,2.33,0.442,2,2,0.0,1.22,0.0,0.49,0.73
+elevenlabs-scribe-v1,ru-dlg-01-support,elevenlabs_dialogues_2027,ru,True,52.72,85,0,0.0,0.0,2.933,0.556,2,2,0.0,2.65,0.0,1.92,0.73
 assemblyai-stt-3.7,ru-dlg-01-support,elevenlabs_dialogues_2027,ru,True,52.72,85,0,0.0,0.0,11.079,2.101,2,2,0.0,18.38,1.15,0.0,17.23
 assemblyai-universal-2,ru-dlg-01-support,elevenlabs_dialogues_2027,ru,True,52.72,90,0,0.0,0.0,6.346,1.204,2,2,0.0,5.87,0.0,3.93,1.94
 deepgram-nova-3,ru-dlg-01-support,elevenlabs_dialogues_2027,ru,True,52.72,90,4,4.44,1.49,2.943,0.558,2,2,6.67,23.07,0.83,0.61,21.63
@@ -17,6 +18,7 @@ mlx-whisper-large-v3-turbo,ru-dlg-01-support,elevenlabs_dialogues_2027,ru,True,5
 parakeet-tdt-0.6b-v3-mlx,ru-dlg-01-support,elevenlabs_dialogues_2027,ru,True,52.72,85,0,0.0,0.0,2.349,0.446,2,,,,,,
 elevenlabs-scribe-v3,ru-dlg-02-friends,elevenlabs_dialogues_2027,ru,True,43.98,95,0,0.0,0.0,2.26,0.514,2,2,0.0,4.09,0.0,0.14,3.95
 elevenlabs-scribe-v2,ru-dlg-02-friends,elevenlabs_dialogues_2027,ru,True,43.98,95,0,0.0,0.0,1.99,0.452,2,2,0.0,4.09,0.0,0.14,3.95
+elevenlabs-scribe-v1,ru-dlg-02-friends,elevenlabs_dialogues_2027,ru,True,43.98,95,0,0.0,0.0,1.637,0.372,2,2,0.0,4.09,0.0,0.14,3.95
 assemblyai-stt-3.7,ru-dlg-02-friends,elevenlabs_dialogues_2027,ru,True,43.98,95,0,0.0,0.0,8.597,1.955,2,2,0.0,17.85,0.0,1.13,16.72
 assemblyai-universal-2,ru-dlg-02-friends,elevenlabs_dialogues_2027,ru,True,43.98,95,2,2.11,2.65,6.583,1.497,2,2,2.11,5.24,0.0,0.04,5.19
 deepgram-nova-3,ru-dlg-02-friends,elevenlabs_dialogues_2027,ru,True,43.98,95,3,3.16,3.4,1.471,0.334,2,2,3.16,21.98,0.0,1.72,20.27
@@ -33,6 +35,7 @@ mlx-whisper-large-v3-turbo,ru-dlg-02-friends,elevenlabs_dialogues_2027,ru,True,4
 parakeet-tdt-0.6b-v3-mlx,ru-dlg-02-friends,elevenlabs_dialogues_2027,ru,True,43.98,95,2,2.11,2.59,0.814,0.185,2,,,,,,
 elevenlabs-scribe-v3,en-dlg-01-interview,elevenlabs_dialogues_2027,en,True,53.84,139,2,1.44,2.29,2.516,0.467,2,2,2.16,0.59,0.0,0.07,0.53
 elevenlabs-scribe-v2,en-dlg-01-interview,elevenlabs_dialogues_2027,en,True,53.84,139,0,0.0,0.0,1.863,0.346,2,2,0.0,0.59,0.0,0.07,0.53
+elevenlabs-scribe-v1,en-dlg-01-interview,elevenlabs_dialogues_2027,en,True,53.84,139,2,1.44,2.29,4.734,0.879,2,2,2.16,0.59,0.0,0.07,0.53
 assemblyai-stt-3.7,en-dlg-01-interview,elevenlabs_dialogues_2027,en,True,53.84,139,4,2.88,4.17,8.553,1.589,2,2,2.16,1.89,0.0,0.0,1.89
 assemblyai-universal-2,en-dlg-01-interview,elevenlabs_dialogues_2027,en,True,53.84,139,4,2.88,4.15,5.279,0.98,2,2,2.16,3.29,0.0,0.68,2.62
 deepgram-nova-3,en-dlg-01-interview,elevenlabs_dialogues_2027,en,True,53.84,139,4,2.88,4.13,1.618,0.301,2,2,2.16,4.35,0.0,0.16,4.2
@@ -49,6 +52,7 @@ mlx-whisper-large-v3-turbo,en-dlg-01-interview,elevenlabs_dialogues_2027,en,True
 parakeet-tdt-0.6b-v3-mlx,en-dlg-01-interview,elevenlabs_dialogues_2027,en,True,53.84,139,4,2.88,4.15,1.01,0.188,2,,,,,,
 elevenlabs-scribe-v3,en-dlg-02-clinic,elevenlabs_dialogues_2027,en,True,41.18,104,0,0.0,0.0,1.969,0.478,2,2,0.0,2.18,0.0,0.0,2.18
 elevenlabs-scribe-v2,en-dlg-02-clinic,elevenlabs_dialogues_2027,en,True,41.18,104,0,0.0,0.0,1.976,0.48,2,2,0.0,2.77,0.0,0.0,2.77
+elevenlabs-scribe-v1,en-dlg-02-clinic,elevenlabs_dialogues_2027,en,True,41.18,104,0,0.0,0.0,1.429,0.347,2,2,0.0,2.18,0.0,0.0,2.18
 assemblyai-stt-3.7,en-dlg-02-clinic,elevenlabs_dialogues_2027,en,True,41.18,103,0,0.0,0.0,8.395,2.039,2,2,11.65,10.28,4.33,0.0,5.96
 assemblyai-universal-2,en-dlg-02-clinic,elevenlabs_dialogues_2027,en,True,41.18,104,0,0.0,0.0,5.193,1.261,2,2,17.31,12.51,6.92,0.53,5.06
 deepgram-nova-3,en-dlg-02-clinic,elevenlabs_dialogues_2027,en,True,41.18,104,3,2.88,3.01,2.138,0.519,2,1,73.08,46.48,33.88,0.0,12.6
@@ -65,6 +69,7 @@ mlx-whisper-large-v3-turbo,en-dlg-02-clinic,elevenlabs_dialogues_2027,en,True,41
 parakeet-tdt-0.6b-v3-mlx,en-dlg-02-clinic,elevenlabs_dialogues_2027,en,True,41.18,104,1,0.96,0.95,0.665,0.161,2,,,,,,
 elevenlabs-scribe-v3,ru-real-01-proposal-opening,librivox_proposal_2027,ru,False,122.6,216,2,0.93,0.39,7.123,0.581,3,3,0.93,4.59,0.0,1.52,3.07
 elevenlabs-scribe-v2,ru-real-01-proposal-opening,librivox_proposal_2027,ru,False,122.6,216,3,1.39,0.55,5.372,0.438,3,3,1.39,4.47,0.0,1.35,3.12
+elevenlabs-scribe-v1,ru-real-01-proposal-opening,librivox_proposal_2027,ru,False,122.6,216,3,1.39,0.47,5.48,0.447,3,3,1.39,4.63,0.0,1.55,3.08
 assemblyai-stt-3.7,ru-real-01-proposal-opening,librivox_proposal_2027,ru,False,122.6,216,7,3.24,1.34,10.006,0.816,3,3,4.17,20.41,0.47,0.02,19.92
 assemblyai-universal-2,ru-real-01-proposal-opening,librivox_proposal_2027,ru,False,122.6,216,8,3.7,0.71,7.765,0.633,3,3,3.7,16.63,0.34,0.12,16.17
 deepgram-nova-3,ru-real-01-proposal-opening,librivox_proposal_2027,ru,False,122.6,216,10,4.63,2.44,1.943,0.158,3,3,6.48,20.95,1.31,0.33,19.31
@@ -81,6 +86,7 @@ mlx-whisper-large-v3-turbo,ru-real-01-proposal-opening,librivox_proposal_2027,ru
 parakeet-tdt-0.6b-v3-mlx,ru-real-01-proposal-opening,librivox_proposal_2027,ru,False,122.6,216,10,4.63,1.65,2.18,0.178,3,,,,,,
 elevenlabs-scribe-v3,ru-real-02-proposal-quarrel,librivox_proposal_2027,ru,False,129.4,277,3,1.08,0.37,6.903,0.533,2,2,1.08,2.45,0.0,0.18,2.27
 elevenlabs-scribe-v2,ru-real-02-proposal-quarrel,librivox_proposal_2027,ru,False,129.4,277,6,2.17,0.49,4.76,0.368,2,2,2.17,2.86,0.0,0.32,2.53
+elevenlabs-scribe-v1,ru-real-02-proposal-quarrel,librivox_proposal_2027,ru,False,129.4,277,5,1.81,0.55,6.91,0.534,2,2,1.81,2.7,0.0,0.18,2.52
 assemblyai-stt-3.7,ru-real-02-proposal-quarrel,librivox_proposal_2027,ru,False,129.4,277,18,6.5,1.42,9.801,0.757,2,2,6.5,15.05,0.0,0.3,14.75
 assemblyai-universal-2,ru-real-02-proposal-quarrel,librivox_proposal_2027,ru,False,129.4,277,8,2.89,0.61,7.956,0.615,2,2,2.89,8.7,0.0,0.11,8.59
 deepgram-nova-3,ru-real-02-proposal-quarrel,librivox_proposal_2027,ru,False,129.4,277,10,3.61,0.86,2.57,0.199,2,2,5.78,19.37,0.03,0.15,19.19
@@ -97,6 +103,7 @@ mlx-whisper-large-v3-turbo,ru-real-02-proposal-quarrel,librivox_proposal_2027,ru
 parakeet-tdt-0.6b-v3-mlx,ru-real-02-proposal-quarrel,librivox_proposal_2027,ru,False,129.4,277,17,6.14,1.35,2.409,0.186,2,,,,,,
 elevenlabs-scribe-v3,en-real-01-proposal-opening,librivox_proposal_2027,en,False,128.2,297,8,2.69,1.16,4.289,0.335,3,3,2.69,4.72,0.0,2.7,2.03
 elevenlabs-scribe-v2,en-real-01-proposal-opening,librivox_proposal_2027,en,False,128.2,297,8,2.69,1.03,4.768,0.372,3,3,2.69,5.03,0.0,2.7,2.34
+elevenlabs-scribe-v1,en-real-01-proposal-opening,librivox_proposal_2027,en,False,128.2,297,10,3.37,1.64,5.759,0.449,3,3,3.37,5.17,0.0,2.59,2.58
 assemblyai-stt-3.7,en-real-01-proposal-opening,librivox_proposal_2027,en,False,128.2,297,4,1.35,0.48,11.197,0.873,3,3,1.35,10.67,0.0,0.94,9.73
 assemblyai-universal-2,en-real-01-proposal-opening,librivox_proposal_2027,en,False,128.2,297,11,3.7,2.39,6.8,0.53,3,3,3.7,7.89,0.0,1.65,6.24
 deepgram-nova-3,en-real-01-proposal-opening,librivox_proposal_2027,en,False,128.2,297,16,5.39,5.6,3.035,0.237,3,2,20.2,26.39,6.87,1.12,18.4
@@ -113,6 +120,7 @@ mlx-whisper-large-v3-turbo,en-real-01-proposal-opening,librivox_proposal_2027,en
 parakeet-tdt-0.6b-v3-mlx,en-real-01-proposal-opening,librivox_proposal_2027,en,False,128.2,297,10,3.37,1.85,1.72,0.134,3,,,,,,
 elevenlabs-scribe-v3,en-real-02-proposal-quarrel,librivox_proposal_2027,en,False,115.8,292,5,1.71,0.33,10.258,0.886,2,2,1.71,3.63,0.0,0.19,3.44
 elevenlabs-scribe-v2,en-real-02-proposal-quarrel,librivox_proposal_2027,en,False,115.8,292,1,0.34,0.13,2.987,0.258,2,2,0.34,3.38,0.0,0.19,3.2
+elevenlabs-scribe-v1,en-real-02-proposal-quarrel,librivox_proposal_2027,en,False,115.8,292,6,2.05,0.4,3.821,0.33,2,2,2.05,3.63,0.0,0.19,3.44
 assemblyai-stt-3.7,en-real-02-proposal-quarrel,librivox_proposal_2027,en,False,115.8,292,0,0.0,0.0,11.627,1.004,2,2,0.0,7.68,0.05,0.35,7.28
 assemblyai-universal-2,en-real-02-proposal-quarrel,librivox_proposal_2027,en,False,115.8,292,4,1.37,0.93,6.652,0.574,2,2,1.37,7.31,0.22,0.58,6.51
 deepgram-nova-3,en-real-02-proposal-quarrel,librivox_proposal_2027,en,False,115.8,293,6,2.05,0.53,1.973,0.17,2,2,8.19,17.19,3.09,0.19,13.92

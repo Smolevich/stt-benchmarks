@@ -271,6 +271,10 @@ register(Engine("elevenlabs-scribe-v3", "ElevenLabs Scribe v3", "ElevenLabs", "c
                 "elevenlabs.io/pricing/api", "ELEVENLABS_API_KEY"), elevenlabs)
 register(Engine("elevenlabs-scribe-v2", "ElevenLabs Scribe v2", "ElevenLabs", "cloud", "scribe_v2", True, 0.20,
                 "elevenlabs.io/pricing/api", "ELEVENLABS_API_KEY"), elevenlabs)
+# Deprecated by ElevenLabs, kept because it is still what many integrations (and our bot's
+# accurate mode) call; the row shows what staying on it costs.
+register(Engine("elevenlabs-scribe-v1", "ElevenLabs Scribe v1 (deprecated)", "ElevenLabs", "cloud", "scribe_v1", True,
+                0.20, "elevenlabs.io/pricing/api", "ELEVENLABS_API_KEY"), elevenlabs)
 register(Engine("assemblyai-stt-3.7", "AssemblyAI STT-3.7", "AssemblyAI", "cloud", "assemblyai-stt-3-7", True, 0.21,
                 "assemblyai.com/docs models page", "ASSEMBLYAI_API_KEY"), assemblyai)
 register(Engine("assemblyai-universal-2", "AssemblyAI Universal-2", "AssemblyAI", "cloud", "universal-2", True, 0.15,

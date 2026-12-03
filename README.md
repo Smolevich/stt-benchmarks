@@ -1,6 +1,6 @@
 # STT Benchmarks — RU + EN, voice memos and dialogues
 
-## 2027 edition: 16 engines on two-speaker dialogues, WER + diarization (Dec 2026)
+## 2027 edition: 17 engines on two-speaker dialogues, WER + diarization (Dec 2026)
 
 New set, new question: not only *what* was said, but *who* said it. 8 dialogue clips (11.5 min):
 4 synthetic two-voice dialogues rendered with ElevenLabs TTS (exact text and speaker timeline),
@@ -11,12 +11,14 @@ directions read by a narrator). Methodology, sources, licences and what was *not
 
 ### TL;DR (2027)
 
-- **Text is nearly solved on clean dialogue; speakers are not.** On real read speech 10 of 16
+- **Text is nearly solved on clean dialogue; speakers are not.** On real read speech 11 of 17
   engines land within 1.7–2.9% WER. The spread is in speaker attribution: cpWER (who said what)
   ranges from 1.7% to 39%, DER (who spoke when) from 3.8% to 86%.
 - **ElevenLabs Scribe v2 and v3 lead on both axes**: 1.7% WER, 1.7% cpWER, ~3.9% DER on real
   speech, speaker count right on every clip. v3 is not measurably better than v2 here
-  (v3 1.0% vs v2 1.8% on Russian, 2.2% vs 1.5% on English — inside the noise).
+  (v3 1.0% vs v2 1.8% on Russian, 2.2% vs 1.5% on English — inside the noise). Even the
+  deprecated Scribe v1 is close behind (2.2% WER, 4.0% DER): the reason to migrate off it is the
+  deprecation, not accuracy on this set.
 - **AssemblyAI is the strong second for diarization** (cpWER ≈ WER, DER 10–14%), and STT-3.7 is
   the best English model in the set (0.7% WER) — but 5.1% on Russian.
 - **Gemini knows who is speaking but not when.** Gemini 3.8 Flash / 4 Hydrogen / 4 Carbon get
@@ -34,6 +36,7 @@ directions read by a narrator). Methodology, sources, licences and what was *not
 | ElevenLabs Scribe v2 | 1.8% | 1.5% | 0.0% ⚠ | **1.7%** | **3.9%** | 4/4 | 0.36 | 0.20 |
 | ElevenLabs Scribe v3 | **1.0%** | 2.2% | 1.4% ⚠ | **1.7%** | **3.8%** | 4/4 | 0.58 | 0.20 |
 | Gemini 4 Hydrogen (prompted) | 1.6% | 2.2% | 0.9% | 1.9% | 68.2% | 4/4 | 1.84 | tokens |
+| ElevenLabs Scribe v1 (deprecated) | 1.6% | 2.7% | 0.5% ⚠ | 2.2% | 4.0% | 4/4 | 0.44 | 0.20 |
 | Gemini 3.8 Flash (prompted) | 2.8% | 1.7% | 0.9% | 2.2% | 79.5% | 4/4 | 1.22 | tokens |
 | Gemini 4 Carbon (prompted) | 2.4% | 2.5% | 0.9% | 2.5% | 27.2% | 4/4 | 1.41 | tokens |
 | GPT Audio mini (prompted) | 3.2% | 2.0% | 0.9% | 20.3% | 86.2% | 2/4 | 0.65 | tokens |
