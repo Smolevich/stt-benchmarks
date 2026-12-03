@@ -1,0 +1,1647 @@
+{
+ "engine": "assemblyai-stt-3.7",
+ "sample": "en-real-02-proposal-quarrel",
+ "elapsed_s": 11.627,
+ "text": "Excuse my interrupting you. You say, \"My oxen meadows,\" but are they yours? Yes, mine. What are you talking about? Oxen meadows are ours, not yours. No, mine, honoured Natalia Stepanova. Well, I never knew that before. How do you make that out? How? I'm speaking of those oxen meadows which are wedged in between your birch woods and the burnt marsh. Yes, yes, they're ours. No, you're mistaken, honoured Natalia Stepanova; they're mine. Just think, Ivan Vassilievitch, how long have they been yours? How long? As long as I can remember. Really, you won't get me to believe that. But you can see from the documents, honoured Natalia Stepanova. Oxen meadows, it's true, were once the subject of dispute, but now everybody knows that they are mine. There's nothing to argue about. You see, my aunt's grandmother gave the free use of these meadows in perpetuity to the peasants of your father's grandfather, in return for which they were to make bricks for her. The peasants, belonging to your father's grandfather, had the free use of the meadows for 40 years, and had got into the habit of regarding them as their own, when it happens that- No, it isn't at all like that. Both my grandfather and great-grandfather reckoned that their land extended to Burnt Marsh, which means that Oxen Meadows were ours. I don't see what there is to argue about. It's simply silly. I'll show you the documents, Natalia Stepanova. No. You're simply joking or making fun of me. What a surprise! We've had the land for nearly 300 years, and then we're suddenly told that it isn't ours.",
+ "diarized": true,
+ "words": [
+  {
+   "text": "Excuse",
+   "start": 0.44,
+   "end": 1.01,
+   "speaker": "A"
+  },
+  {
+   "text": "my",
+   "start": 1.01,
+   "end": 1.156,
+   "speaker": "A"
+  },
+  {
+   "text": "interrupting",
+   "start": 1.156,
+   "end": 1.998,
+   "speaker": "A"
+  },
+  {
+   "text": "you.",
+   "start": 1.998,
+   "end": 2.42,
+   "speaker": "A"
+  },
+  {
+   "text": "You",
+   "start": 2.5,
+   "end": 3.11,
+   "speaker": "A"
+  },
+  {
+   "text": "say,",
+   "start": 3.11,
+   "end": 3.702,
+   "speaker": "A"
+  },
+  {
+   "text": "\"My",
+   "start": 3.702,
+   "end": 4.097,
+   "speaker": "A"
+  },
+  {
+   "text": "oxen",
+   "start": 4.097,
+   "end": 4.608,
+   "speaker": "A"
+  },
+  {
+   "text": "meadows,\"",
+   "start": 4.608,
+   "end": 5.29,
+   "speaker": "A"
+  },
+  {
+   "text": "but",
+   "start": 5.7,
+   "end": 5.99,
+   "speaker": "A"
+  },
+  {
+   "text": "are",
+   "start": 5.99,
+   "end": 6.139,
+   "speaker": "A"
+  },
+  {
+   "text": "they",
+   "start": 6.139,
+   "end": 6.372,
+   "speaker": "A"
+  },
+  {
+   "text": "yours?",
+   "start": 6.372,
+   "end": 7.07,
+   "speaker": "A"
+  },
+  {
+   "text": "Yes,",
+   "start": 7.63,
+   "end": 8.059,
+   "speaker": "B"
+  },
+  {
+   "text": "mine.",
+   "start": 8.059,
+   "end": 8.73,
+   "speaker": "B"
+  },
+  {
+   "text": "What",
+   "start": 9.39,
+   "end": 9.601,
+   "speaker": "A"
+  },
+  {
+   "text": "are",
+   "start": 9.601,
+   "end": 9.711,
+   "speaker": "A"
+  },
+  {
+   "text": "you",
+   "start": 9.711,
+   "end": 9.87,
+   "speaker": "A"
+  },
+  {
+   "text": "talking",
+   "start": 9.95,
+   "end": 10.476,
+   "speaker": "A"
+  },
+  {
+   "text": "about?",
+   "start": 10.476,
+   "end": 11.27,
+   "speaker": "A"
+  },
+  {
+   "text": "Oxen",
+   "start": 11.64,
+   "end": 12.077,
+   "speaker": "A"
+  },
+  {
+   "text": "meadows",
+   "start": 12.077,
+   "end": 12.59,
+   "speaker": "A"
+  },
+  {
+   "text": "are",
+   "start": 12.59,
+   "end": 12.83,
+   "speaker": "A"
+  },
+  {
+   "text": "ours,",
+   "start": 12.91,
+   "end": 13.475,
+   "speaker": "A"
+  },
+  {
+   "text": "not",
+   "start": 13.475,
+   "end": 13.9,
+   "speaker": "A"
+  },
+  {
+   "text": "yours.",
+   "start": 13.9,
+   "end": 14.83,
+   "speaker": "A"
+  },
+  {
+   "text": "No,",
+   "start": 15.58,
+   "end": 15.963,
+   "speaker": "B"
+  },
+  {
+   "text": "mine,",
+   "start": 15.963,
+   "end": 16.577,
+   "speaker": "B"
+  },
+  {
+   "text": "honoured",
+   "start": 16.577,
+   "end": 17.163,
+   "speaker": "B"
+  },
+  {
+   "text": "Natalia",
+   "start": 17.22,
+   "end": 17.685,
+   "speaker": "B"
+  },
+  {
+   "text": "Stepanova.",
+   "start": 17.685,
+   "end": 18.42,
+   "speaker": "B"
+  },
+  {
+   "text": "Well,",
+   "start": 19.33,
+   "end": 19.622,
+   "speaker": "A"
+  },
+  {
+   "text": "I",
+   "start": 19.622,
+   "end": 19.723,
+   "speaker": "A"
+  },
+  {
+   "text": "never",
+   "start": 19.723,
+   "end": 20.123,
+   "speaker": "A"
+  },
+  {
+   "text": "knew",
+   "start": 20.123,
+   "end": 20.35,
+   "speaker": "A"
+  },
+  {
+   "text": "that",
+   "start": 20.35,
+   "end": 20.63,
+   "speaker": "A"
+  },
+  {
+   "text": "before.",
+   "start": 20.66,
+   "end": 21.43,
+   "speaker": "A"
+  },
+  {
+   "text": "How",
+   "start": 21.79,
+   "end": 22.006,
+   "speaker": "A"
+  },
+  {
+   "text": "do",
+   "start": 22.006,
+   "end": 22.102,
+   "speaker": "A"
+  },
+  {
+   "text": "you",
+   "start": 22.102,
+   "end": 22.287,
+   "speaker": "A"
+  },
+  {
+   "text": "make",
+   "start": 22.287,
+   "end": 22.63,
+   "speaker": "A"
+  },
+  {
+   "text": "that",
+   "start": 22.64,
+   "end": 23.018,
+   "speaker": "A"
+  },
+  {
+   "text": "out?",
+   "start": 23.018,
+   "end": 23.65,
+   "speaker": "A"
+  },
+  {
+   "text": "How?",
+   "start": 24.58,
+   "end": 25.07,
+   "speaker": "B"
+  },
+  {
+   "text": "I'm",
+   "start": 25.64,
+   "end": 25.97,
+   "speaker": "B"
+  },
+  {
+   "text": "speaking",
+   "start": 25.97,
+   "end": 26.279,
+   "speaker": "B"
+  },
+  {
+   "text": "of",
+   "start": 26.279,
+   "end": 26.371,
+   "speaker": "B"
+  },
+  {
+   "text": "those",
+   "start": 26.371,
+   "end": 26.658,
+   "speaker": "B"
+  },
+  {
+   "text": "oxen",
+   "start": 26.67,
+   "end": 27.018,
+   "speaker": "B"
+  },
+  {
+   "text": "meadows",
+   "start": 27.018,
+   "end": 27.386,
+   "speaker": "B"
+  },
+  {
+   "text": "which",
+   "start": 27.386,
+   "end": 27.57,
+   "speaker": "B"
+  },
+  {
+   "text": "are",
+   "start": 27.57,
+   "end": 27.653,
+   "speaker": "B"
+  },
+  {
+   "text": "wedged",
+   "start": 27.653,
+   "end": 28.013,
+   "speaker": "B"
+  },
+  {
+   "text": "in",
+   "start": 28.013,
+   "end": 28.108,
+   "speaker": "B"
+  },
+  {
+   "text": "between",
+   "start": 28.108,
+   "end": 28.393,
+   "speaker": "B"
+  },
+  {
+   "text": "your",
+   "start": 28.393,
+   "end": 28.622,
+   "speaker": "B"
+  },
+  {
+   "text": "birch",
+   "start": 28.622,
+   "end": 29.014,
+   "speaker": "B"
+  },
+  {
+   "text": "woods",
+   "start": 29.014,
+   "end": 29.222,
+   "speaker": "B"
+  },
+  {
+   "text": "and",
+   "start": 29.222,
+   "end": 29.361,
+   "speaker": "B"
+  },
+  {
+   "text": "the",
+   "start": 29.361,
+   "end": 29.5,
+   "speaker": "B"
+  },
+  {
+   "text": "burnt",
+   "start": 29.5,
+   "end": 29.76,
+   "speaker": "B"
+  },
+  {
+   "text": "marsh.",
+   "start": 29.76,
+   "end": 30.26,
+   "speaker": "B"
+  },
+  {
+   "text": "Yes,",
+   "start": 31.03,
+   "end": 31.35,
+   "speaker": "A"
+  },
+  {
+   "text": "yes,",
+   "start": 31.51,
+   "end": 31.813,
+   "speaker": "A"
+  },
+  {
+   "text": "they're",
+   "start": 31.813,
+   "end": 32.48,
+   "speaker": "A"
+  },
+  {
+   "text": "ours.",
+   "start": 32.48,
+   "end": 33.28,
+   "speaker": "A"
+  },
+  {
+   "text": "No,",
+   "start": 33.87,
+   "end": 34.171,
+   "speaker": "B"
+  },
+  {
+   "text": "you're",
+   "start": 34.171,
+   "end": 34.572,
+   "speaker": "B"
+  },
+  {
+   "text": "mistaken,",
+   "start": 34.572,
+   "end": 35.2,
+   "speaker": "B"
+  },
+  {
+   "text": "honoured",
+   "start": 35.2,
+   "end": 35.936,
+   "speaker": "B"
+  },
+  {
+   "text": "Natalia",
+   "start": 35.99,
+   "end": 36.459,
+   "speaker": "B"
+  },
+  {
+   "text": "Stepanova;",
+   "start": 36.459,
+   "end": 37.16,
+   "speaker": "B"
+  },
+  {
+   "text": "they're",
+   "start": 37.52,
+   "end": 37.904,
+   "speaker": "B"
+  },
+  {
+   "text": "mine.",
+   "start": 37.904,
+   "end": 38.25,
+   "speaker": "B"
+  },
+  {
+   "text": "Just",
+   "start": 39.03,
+   "end": 39.413,
+   "speaker": "A"
+  },
+  {
+   "text": "think,",
+   "start": 39.54,
+   "end": 39.947,
+   "speaker": "A"
+  },
+  {
+   "text": "Ivan",
+   "start": 39.947,
+   "end": 40.235,
+   "speaker": "A"
+  },
+  {
+   "text": "Vassilievitch,",
+   "start": 40.235,
+   "end": 41.54,
+   "speaker": "A"
+  },
+  {
+   "text": "how",
+   "start": 41.88,
+   "end": 42.103,
+   "speaker": "A"
+  },
+  {
+   "text": "long",
+   "start": 42.103,
+   "end": 42.36,
+   "speaker": "A"
+  },
+  {
+   "text": "have",
+   "start": 42.36,
+   "end": 42.52,
+   "speaker": "A"
+  },
+  {
+   "text": "they",
+   "start": 42.52,
+   "end": 42.68,
+   "speaker": "A"
+  },
+  {
+   "text": "been",
+   "start": 42.68,
+   "end": 42.942,
+   "speaker": "A"
+  },
+  {
+   "text": "yours?",
+   "start": 42.942,
+   "end": 43.79,
+   "speaker": "A"
+  },
+  {
+   "text": "How",
+   "start": 44.35,
+   "end": 44.663,
+   "speaker": "B"
+  },
+  {
+   "text": "long?",
+   "start": 44.663,
+   "end": 45.16,
+   "speaker": "B"
+  },
+  {
+   "text": "As",
+   "start": 45.71,
+   "end": 45.973,
+   "speaker": "B"
+  },
+  {
+   "text": "long",
+   "start": 45.973,
+   "end": 46.145,
+   "speaker": "B"
+  },
+  {
+   "text": "as",
+   "start": 46.145,
+   "end": 46.272,
+   "speaker": "B"
+  },
+  {
+   "text": "I",
+   "start": 46.272,
+   "end": 46.34,
+   "speaker": "B"
+  },
+  {
+   "text": "can",
+   "start": 46.34,
+   "end": 46.488,
+   "speaker": "B"
+  },
+  {
+   "text": "remember.",
+   "start": 46.488,
+   "end": 47.1,
+   "speaker": "B"
+  },
+  {
+   "text": "Really,",
+   "start": 47.79,
+   "end": 48.267,
+   "speaker": "A"
+  },
+  {
+   "text": "you",
+   "start": 48.267,
+   "end": 48.537,
+   "speaker": "A"
+  },
+  {
+   "text": "won't",
+   "start": 48.537,
+   "end": 48.937,
+   "speaker": "A"
+  },
+  {
+   "text": "get",
+   "start": 48.937,
+   "end": 49.136,
+   "speaker": "A"
+  },
+  {
+   "text": "me",
+   "start": 49.136,
+   "end": 49.319,
+   "speaker": "A"
+  },
+  {
+   "text": "to",
+   "start": 49.319,
+   "end": 49.492,
+   "speaker": "A"
+  },
+  {
+   "text": "believe",
+   "start": 49.492,
+   "end": 49.985,
+   "speaker": "A"
+  },
+  {
+   "text": "that.",
+   "start": 49.985,
+   "end": 50.76,
+   "speaker": "A"
+  },
+  {
+   "text": "But",
+   "start": 51.44,
+   "end": 51.61,
+   "speaker": "B"
+  },
+  {
+   "text": "you",
+   "start": 51.61,
+   "end": 51.77,
+   "speaker": "B"
+  },
+  {
+   "text": "can",
+   "start": 51.77,
+   "end": 51.93,
+   "speaker": "B"
+  },
+  {
+   "text": "see",
+   "start": 51.93,
+   "end": 52.11,
+   "speaker": "B"
+  },
+  {
+   "text": "from",
+   "start": 52.11,
+   "end": 52.294,
+   "speaker": "B"
+  },
+  {
+   "text": "the",
+   "start": 52.294,
+   "end": 52.38,
+   "speaker": "B"
+  },
+  {
+   "text": "documents,",
+   "start": 52.38,
+   "end": 52.951,
+   "speaker": "B"
+  },
+  {
+   "text": "honoured",
+   "start": 52.951,
+   "end": 53.461,
+   "speaker": "B"
+  },
+  {
+   "text": "Natalia",
+   "start": 53.461,
+   "end": 53.91,
+   "speaker": "B"
+  },
+  {
+   "text": "Stepanova.",
+   "start": 53.91,
+   "end": 55.09,
+   "speaker": "B"
+  },
+  {
+   "text": "Oxen",
+   "start": 55.46,
+   "end": 55.828,
+   "speaker": "B"
+  },
+  {
+   "text": "meadows,",
+   "start": 55.828,
+   "end": 56.292,
+   "speaker": "B"
+  },
+  {
+   "text": "it's",
+   "start": 56.292,
+   "end": 56.57,
+   "speaker": "B"
+  },
+  {
+   "text": "true,",
+   "start": 56.58,
+   "end": 56.99,
+   "speaker": "B"
+  },
+  {
+   "text": "were",
+   "start": 57.36,
+   "end": 57.53,
+   "speaker": "B"
+  },
+  {
+   "text": "once",
+   "start": 57.53,
+   "end": 57.747,
+   "speaker": "B"
+  },
+  {
+   "text": "the",
+   "start": 57.747,
+   "end": 57.897,
+   "speaker": "B"
+  },
+  {
+   "text": "subject",
+   "start": 57.897,
+   "end": 58.259,
+   "speaker": "B"
+  },
+  {
+   "text": "of",
+   "start": 58.28,
+   "end": 58.401,
+   "speaker": "B"
+  },
+  {
+   "text": "dispute,",
+   "start": 58.46,
+   "end": 59.04,
+   "speaker": "B"
+  },
+  {
+   "text": "but",
+   "start": 59.4,
+   "end": 59.65,
+   "speaker": "B"
+  },
+  {
+   "text": "now",
+   "start": 59.65,
+   "end": 59.89,
+   "speaker": "B"
+  },
+  {
+   "text": "everybody",
+   "start": 60.04,
+   "end": 60.559,
+   "speaker": "B"
+  },
+  {
+   "text": "knows",
+   "start": 60.559,
+   "end": 60.819,
+   "speaker": "B"
+  },
+  {
+   "text": "that",
+   "start": 60.819,
+   "end": 60.97,
+   "speaker": "B"
+  },
+  {
+   "text": "they",
+   "start": 60.97,
+   "end": 61.141,
+   "speaker": "B"
+  },
+  {
+   "text": "are",
+   "start": 61.141,
+   "end": 61.313,
+   "speaker": "B"
+  },
+  {
+   "text": "mine.",
+   "start": 61.313,
+   "end": 61.65,
+   "speaker": "B"
+  },
+  {
+   "text": "There's",
+   "start": 61.96,
+   "end": 62.404,
+   "speaker": "B"
+  },
+  {
+   "text": "nothing",
+   "start": 62.404,
+   "end": 62.677,
+   "speaker": "B"
+  },
+  {
+   "text": "to",
+   "start": 62.677,
+   "end": 62.799,
+   "speaker": "B"
+  },
+  {
+   "text": "argue",
+   "start": 62.799,
+   "end": 63.126,
+   "speaker": "B"
+  },
+  {
+   "text": "about.",
+   "start": 63.126,
+   "end": 63.57,
+   "speaker": "B"
+  },
+  {
+   "text": "You",
+   "start": 64.16,
+   "end": 64.29,
+   "speaker": "B"
+  },
+  {
+   "text": "see,",
+   "start": 64.29,
+   "end": 64.59,
+   "speaker": "B"
+  },
+  {
+   "text": "my",
+   "start": 64.89,
+   "end": 65.096,
+   "speaker": "B"
+  },
+  {
+   "text": "aunt's",
+   "start": 65.096,
+   "end": 65.43,
+   "speaker": "B"
+  },
+  {
+   "text": "grandmother",
+   "start": 65.47,
+   "end": 66.101,
+   "speaker": "B"
+  },
+  {
+   "text": "gave",
+   "start": 66.14,
+   "end": 66.34,
+   "speaker": "B"
+  },
+  {
+   "text": "the",
+   "start": 66.36,
+   "end": 66.47,
+   "speaker": "B"
+  },
+  {
+   "text": "free",
+   "start": 66.56,
+   "end": 66.707,
+   "speaker": "B"
+  },
+  {
+   "text": "use",
+   "start": 66.707,
+   "end": 66.906,
+   "speaker": "B"
+  },
+  {
+   "text": "of",
+   "start": 66.906,
+   "end": 67.016,
+   "speaker": "B"
+  },
+  {
+   "text": "these",
+   "start": 67.016,
+   "end": 67.23,
+   "speaker": "B"
+  },
+  {
+   "text": "meadows",
+   "start": 67.23,
+   "end": 67.702,
+   "speaker": "B"
+  },
+  {
+   "text": "in",
+   "start": 67.702,
+   "end": 67.813,
+   "speaker": "B"
+  },
+  {
+   "text": "perpetuity",
+   "start": 67.813,
+   "end": 68.663,
+   "speaker": "B"
+  },
+  {
+   "text": "to",
+   "start": 68.663,
+   "end": 68.777,
+   "speaker": "B"
+  },
+  {
+   "text": "the",
+   "start": 68.777,
+   "end": 68.89,
+   "speaker": "B"
+  },
+  {
+   "text": "peasants",
+   "start": 68.89,
+   "end": 69.23,
+   "speaker": "B"
+  },
+  {
+   "text": "of",
+   "start": 69.23,
+   "end": 69.37,
+   "speaker": "B"
+  },
+  {
+   "text": "your",
+   "start": 69.37,
+   "end": 69.55,
+   "speaker": "B"
+  },
+  {
+   "text": "father's",
+   "start": 69.6,
+   "end": 70.023,
+   "speaker": "B"
+  },
+  {
+   "text": "grandfather,",
+   "start": 70.023,
+   "end": 70.7,
+   "speaker": "B"
+  },
+  {
+   "text": "in",
+   "start": 70.972,
+   "end": 71.19,
+   "speaker": "B"
+  },
+  {
+   "text": "return",
+   "start": 71.19,
+   "end": 71.583,
+   "speaker": "B"
+  },
+  {
+   "text": "for",
+   "start": 71.583,
+   "end": 71.75,
+   "speaker": "B"
+  },
+  {
+   "text": "which",
+   "start": 71.75,
+   "end": 71.95,
+   "speaker": "B"
+  },
+  {
+   "text": "they",
+   "start": 71.97,
+   "end": 72.13,
+   "speaker": "B"
+  },
+  {
+   "text": "were",
+   "start": 72.13,
+   "end": 72.24,
+   "speaker": "B"
+  },
+  {
+   "text": "to",
+   "start": 72.27,
+   "end": 72.387,
+   "speaker": "B"
+  },
+  {
+   "text": "make",
+   "start": 72.387,
+   "end": 72.489,
+   "speaker": "B"
+  },
+  {
+   "text": "bricks",
+   "start": 72.65,
+   "end": 72.931,
+   "speaker": "B"
+  },
+  {
+   "text": "for",
+   "start": 72.931,
+   "end": 73.13,
+   "speaker": "B"
+  },
+  {
+   "text": "her.",
+   "start": 73.13,
+   "end": 73.33,
+   "speaker": "B"
+  },
+  {
+   "text": "The",
+   "start": 73.78,
+   "end": 73.915,
+   "speaker": "B"
+  },
+  {
+   "text": "peasants,",
+   "start": 73.93,
+   "end": 74.316,
+   "speaker": "B"
+  },
+  {
+   "text": "belonging",
+   "start": 74.316,
+   "end": 74.832,
+   "speaker": "B"
+  },
+  {
+   "text": "to",
+   "start": 74.832,
+   "end": 74.943,
+   "speaker": "B"
+  },
+  {
+   "text": "your",
+   "start": 74.943,
+   "end": 75.06,
+   "speaker": "B"
+  },
+  {
+   "text": "father's",
+   "start": 75.1,
+   "end": 75.43,
+   "speaker": "B"
+  },
+  {
+   "text": "grandfather,",
+   "start": 75.46,
+   "end": 76.12,
+   "speaker": "B"
+  },
+  {
+   "text": "had",
+   "start": 76.291,
+   "end": 76.538,
+   "speaker": "B"
+  },
+  {
+   "text": "the",
+   "start": 76.538,
+   "end": 76.682,
+   "speaker": "B"
+  },
+  {
+   "text": "free",
+   "start": 76.682,
+   "end": 76.947,
+   "speaker": "B"
+  },
+  {
+   "text": "use",
+   "start": 76.947,
+   "end": 77.098,
+   "speaker": "B"
+  },
+  {
+   "text": "of",
+   "start": 77.098,
+   "end": 77.163,
+   "speaker": "B"
+  },
+  {
+   "text": "the",
+   "start": 77.163,
+   "end": 77.26,
+   "speaker": "B"
+  },
+  {
+   "text": "meadows",
+   "start": 77.26,
+   "end": 77.674,
+   "speaker": "B"
+  },
+  {
+   "text": "for",
+   "start": 77.7,
+   "end": 77.82,
+   "speaker": "B"
+  },
+  {
+   "text": "40",
+   "start": 77.9,
+   "end": 78.08,
+   "speaker": "B"
+  },
+  {
+   "text": "years,",
+   "start": 78.09,
+   "end": 78.62,
+   "speaker": "B"
+  },
+  {
+   "text": "and",
+   "start": 78.96,
+   "end": 79.233,
+   "speaker": "B"
+  },
+  {
+   "text": "had",
+   "start": 79.233,
+   "end": 79.34,
+   "speaker": "B"
+  },
+  {
+   "text": "got",
+   "start": 79.46,
+   "end": 79.693,
+   "speaker": "B"
+  },
+  {
+   "text": "into",
+   "start": 79.693,
+   "end": 79.921,
+   "speaker": "B"
+  },
+  {
+   "text": "the",
+   "start": 79.921,
+   "end": 80.08,
+   "speaker": "B"
+  },
+  {
+   "text": "habit",
+   "start": 80.08,
+   "end": 80.401,
+   "speaker": "B"
+  },
+  {
+   "text": "of",
+   "start": 80.401,
+   "end": 80.514,
+   "speaker": "B"
+  },
+  {
+   "text": "regarding",
+   "start": 80.514,
+   "end": 80.932,
+   "speaker": "B"
+  },
+  {
+   "text": "them",
+   "start": 80.932,
+   "end": 81.131,
+   "speaker": "B"
+  },
+  {
+   "text": "as",
+   "start": 81.131,
+   "end": 81.21,
+   "speaker": "B"
+  },
+  {
+   "text": "their",
+   "start": 81.22,
+   "end": 81.45,
+   "speaker": "B"
+  },
+  {
+   "text": "own,",
+   "start": 81.45,
+   "end": 81.71,
+   "speaker": "B"
+  },
+  {
+   "text": "when",
+   "start": 81.74,
+   "end": 82.177,
+   "speaker": "B"
+  },
+  {
+   "text": "it",
+   "start": 82.21,
+   "end": 82.283,
+   "speaker": "B"
+  },
+  {
+   "text": "happens",
+   "start": 82.283,
+   "end": 82.665,
+   "speaker": "B"
+  },
+  {
+   "text": "that-",
+   "start": 82.665,
+   "end": 83.266,
+   "speaker": "B"
+  },
+  {
+   "text": "No,",
+   "start": 83.366,
+   "end": 83.79,
+   "speaker": "A"
+  },
+  {
+   "text": "it",
+   "start": 83.79,
+   "end": 84.123,
+   "speaker": "A"
+  },
+  {
+   "text": "isn't",
+   "start": 84.123,
+   "end": 84.53,
+   "speaker": "A"
+  },
+  {
+   "text": "at",
+   "start": 84.53,
+   "end": 84.726,
+   "speaker": "A"
+  },
+  {
+   "text": "all",
+   "start": 84.726,
+   "end": 85.041,
+   "speaker": "A"
+  },
+  {
+   "text": "like",
+   "start": 85.041,
+   "end": 85.34,
+   "speaker": "A"
+  },
+  {
+   "text": "that.",
+   "start": 85.49,
+   "end": 85.81,
+   "speaker": "A"
+  },
+  {
+   "text": "Both",
+   "start": 86.66,
+   "end": 87.057,
+   "speaker": "A"
+  },
+  {
+   "text": "my",
+   "start": 87.057,
+   "end": 87.239,
+   "speaker": "A"
+  },
+  {
+   "text": "grandfather",
+   "start": 87.32,
+   "end": 88.076,
+   "speaker": "A"
+  },
+  {
+   "text": "and",
+   "start": 88.076,
+   "end": 88.293,
+   "speaker": "A"
+  },
+  {
+   "text": "great-grandfather",
+   "start": 88.293,
+   "end": 89.69,
+   "speaker": "A"
+  },
+  {
+   "text": "reckoned",
+   "start": 89.93,
+   "end": 90.388,
+   "speaker": "A"
+  },
+  {
+   "text": "that",
+   "start": 90.388,
+   "end": 90.51,
+   "speaker": "A"
+  },
+  {
+   "text": "their",
+   "start": 90.62,
+   "end": 90.932,
+   "speaker": "A"
+  },
+  {
+   "text": "land",
+   "start": 90.932,
+   "end": 91.243,
+   "speaker": "A"
+  },
+  {
+   "text": "extended",
+   "start": 91.243,
+   "end": 91.83,
+   "speaker": "A"
+  },
+  {
+   "text": "to",
+   "start": 91.83,
+   "end": 92.001,
+   "speaker": "A"
+  },
+  {
+   "text": "Burnt",
+   "start": 92.001,
+   "end": 92.48,
+   "speaker": "A"
+  },
+  {
+   "text": "Marsh,",
+   "start": 92.5,
+   "end": 92.98,
+   "speaker": "A"
+  },
+  {
+   "text": "which",
+   "start": 93.14,
+   "end": 93.74,
+   "speaker": "A"
+  },
+  {
+   "text": "means",
+   "start": 93.74,
+   "end": 94.08,
+   "speaker": "A"
+  },
+  {
+   "text": "that",
+   "start": 94.08,
+   "end": 94.343,
+   "speaker": "A"
+  },
+  {
+   "text": "Oxen",
+   "start": 94.343,
+   "end": 94.796,
+   "speaker": "A"
+  },
+  {
+   "text": "Meadows",
+   "start": 94.796,
+   "end": 95.3,
+   "speaker": "A"
+  },
+  {
+   "text": "were",
+   "start": 95.34,
+   "end": 95.67,
+   "speaker": "A"
+  },
+  {
+   "text": "ours.",
+   "start": 95.67,
+   "end": 96.14,
+   "speaker": "A"
+  },
+  {
+   "text": "I",
+   "start": 97.03,
+   "end": 97.08,
+   "speaker": "A"
+  },
+  {
+   "text": "don't",
+   "start": 97.08,
+   "end": 97.441,
+   "speaker": "A"
+  },
+  {
+   "text": "see",
+   "start": 97.441,
+   "end": 97.579,
+   "speaker": "A"
+  },
+  {
+   "text": "what",
+   "start": 97.579,
+   "end": 97.741,
+   "speaker": "A"
+  },
+  {
+   "text": "there",
+   "start": 97.79,
+   "end": 97.944,
+   "speaker": "A"
+  },
+  {
+   "text": "is",
+   "start": 97.944,
+   "end": 98.07,
+   "speaker": "A"
+  },
+  {
+   "text": "to",
+   "start": 98.1,
+   "end": 98.22,
+   "speaker": "A"
+  },
+  {
+   "text": "argue",
+   "start": 98.29,
+   "end": 98.63,
+   "speaker": "A"
+  },
+  {
+   "text": "about.",
+   "start": 98.63,
+   "end": 99.01,
+   "speaker": "A"
+  },
+  {
+   "text": "It's",
+   "start": 99.08,
+   "end": 99.18,
+   "speaker": "A"
+  },
+  {
+   "text": "simply",
+   "start": 99.31,
+   "end": 99.7,
+   "speaker": "A"
+  },
+  {
+   "text": "silly.",
+   "start": 99.725,
+   "end": 100.33,
+   "speaker": "A"
+  },
+  {
+   "text": "I'll",
+   "start": 101.04,
+   "end": 101.26,
+   "speaker": "B"
+  },
+  {
+   "text": "show",
+   "start": 101.26,
+   "end": 101.423,
+   "speaker": "B"
+  },
+  {
+   "text": "you",
+   "start": 101.423,
+   "end": 101.548,
+   "speaker": "B"
+  },
+  {
+   "text": "the",
+   "start": 101.548,
+   "end": 101.672,
+   "speaker": "B"
+  },
+  {
+   "text": "documents,",
+   "start": 101.672,
+   "end": 102.1,
+   "speaker": "B"
+  },
+  {
+   "text": "Natalia",
+   "start": 102.1,
+   "end": 102.642,
+   "speaker": "B"
+  },
+  {
+   "text": "Stepanova.",
+   "start": 102.642,
+   "end": 103.39,
+   "speaker": "B"
+  },
+  {
+   "text": "No.",
+   "start": 103.86,
+   "end": 104.47,
+   "speaker": "A"
+  },
+  {
+   "text": "You're",
+   "start": 104.88,
+   "end": 105.1,
+   "speaker": "A"
+  },
+  {
+   "text": "simply",
+   "start": 105.12,
+   "end": 105.52,
+   "speaker": "A"
+  },
+  {
+   "text": "joking",
+   "start": 105.64,
+   "end": 106.11,
+   "speaker": "A"
+  },
+  {
+   "text": "or",
+   "start": 106.11,
+   "end": 106.27,
+   "speaker": "A"
+  },
+  {
+   "text": "making",
+   "start": 106.27,
+   "end": 106.71,
+   "speaker": "A"
+  },
+  {
+   "text": "fun",
+   "start": 106.79,
+   "end": 106.991,
+   "speaker": "A"
+  },
+  {
+   "text": "of",
+   "start": 106.991,
+   "end": 107.1,
+   "speaker": "A"
+  },
+  {
+   "text": "me.",
+   "start": 107.16,
+   "end": 107.45,
+   "speaker": "A"
+  },
+  {
+   "text": "What",
+   "start": 108.04,
+   "end": 108.342,
+   "speaker": "A"
+  },
+  {
+   "text": "a",
+   "start": 108.342,
+   "end": 108.57,
+   "speaker": "A"
+  },
+  {
+   "text": "surprise!",
+   "start": 108.77,
+   "end": 109.37,
+   "speaker": "A"
+  },
+  {
+   "text": "We've",
+   "start": 110.14,
+   "end": 110.427,
+   "speaker": "A"
+  },
+  {
+   "text": "had",
+   "start": 110.427,
+   "end": 110.57,
+   "speaker": "A"
+  },
+  {
+   "text": "the",
+   "start": 110.57,
+   "end": 110.719,
+   "speaker": "A"
+  },
+  {
+   "text": "land",
+   "start": 110.719,
+   "end": 110.968,
+   "speaker": "A"
+  },
+  {
+   "text": "for",
+   "start": 111.01,
+   "end": 111.121,
+   "speaker": "A"
+  },
+  {
+   "text": "nearly",
+   "start": 111.121,
+   "end": 111.44,
+   "speaker": "A"
+  },
+  {
+   "text": "300",
+   "start": 111.56,
+   "end": 112.03,
+   "speaker": "A"
+  },
+  {
+   "text": "years,",
+   "start": 112.03,
+   "end": 112.78,
+   "speaker": "A"
+  },
+  {
+   "text": "and",
+   "start": 112.92,
+   "end": 113.239,
+   "speaker": "A"
+  },
+  {
+   "text": "then",
+   "start": 113.239,
+   "end": 113.45,
+   "speaker": "A"
+  },
+  {
+   "text": "we're",
+   "start": 113.45,
+   "end": 113.72,
+   "speaker": "A"
+  },
+  {
+   "text": "suddenly",
+   "start": 113.75,
+   "end": 114.15,
+   "speaker": "A"
+  },
+  {
+   "text": "told",
+   "start": 114.18,
+   "end": 114.399,
+   "speaker": "A"
+  },
+  {
+   "text": "that",
+   "start": 114.45,
+   "end": 114.629,
+   "speaker": "A"
+  },
+  {
+   "text": "it",
+   "start": 114.629,
+   "end": 114.69,
+   "speaker": "A"
+  },
+  {
+   "text": "isn't",
+   "start": 114.78,
+   "end": 115.219,
+   "speaker": "A"
+  },
+  {
+   "text": "ours.",
+   "start": 115.219,
+   "end": 115.7,
+   "speaker": "A"
+  }
+ ]
+}

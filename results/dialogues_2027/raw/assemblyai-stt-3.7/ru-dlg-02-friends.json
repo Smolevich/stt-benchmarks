@@ -1,0 +1,573 @@
+{
+ "engine": "assemblyai-stt-3.7",
+ "sample": "ru-dlg-02-friends",
+ "elapsed_s": 8.597,
+ "text": "Слушай, ну что, едем в Карелию в конце июля или опять всё отложим? Едем. Я уже посмотрел поезд. Уходит в 11 вечера. Утром мы в Петрозаводске. Отлично. А дальше как? На машине? Можно взять машину в аренду на 5 дней. Выходит где-то тысяч двадцать на двоих. Нормально. Я бы ещё на Байдарках пару дней сплавился, если погода позволит.— Угу.— Только палатку надо новую. Старая после прошлого года протекает.— Палатку я возьму у брата. У него большая, на троих. Ты лучше подумай про еду и газовую горелку.— Договорились. Тогда в субботу созвонимся и купим билеты.",
+ "diarized": true,
+ "words": [
+  {
+   "text": "Слушай,",
+   "start": 0.43,
+   "end": 1.28,
+   "speaker": "A"
+  },
+  {
+   "text": "ну",
+   "start": 1.28,
+   "end": 1.32,
+   "speaker": "A"
+  },
+  {
+   "text": "что,",
+   "start": 1.32,
+   "end": 2.16,
+   "speaker": "A"
+  },
+  {
+   "text": "едем",
+   "start": 2.16,
+   "end": 2.28,
+   "speaker": "A"
+  },
+  {
+   "text": "в",
+   "start": 2.28,
+   "end": 2.4,
+   "speaker": "A"
+  },
+  {
+   "text": "Карелию",
+   "start": 2.4,
+   "end": 2.78,
+   "speaker": "A"
+  },
+  {
+   "text": "в",
+   "start": 2.78,
+   "end": 2.88,
+   "speaker": "A"
+  },
+  {
+   "text": "конце",
+   "start": 2.88,
+   "end": 3.22,
+   "speaker": "A"
+  },
+  {
+   "text": "июля",
+   "start": 3.22,
+   "end": 3.74,
+   "speaker": "A"
+  },
+  {
+   "text": "или",
+   "start": 3.74,
+   "end": 4.1,
+   "speaker": "A"
+  },
+  {
+   "text": "опять",
+   "start": 4.1,
+   "end": 4.56,
+   "speaker": "A"
+  },
+  {
+   "text": "всё",
+   "start": 4.56,
+   "end": 4.76,
+   "speaker": "A"
+  },
+  {
+   "text": "отложим?",
+   "start": 4.76,
+   "end": 5.66,
+   "speaker": "A"
+  },
+  {
+   "text": "Едем.",
+   "start": 6.06,
+   "end": 6.76,
+   "speaker": "B"
+  },
+  {
+   "text": "Я",
+   "start": 6.76,
+   "end": 6.9,
+   "speaker": "B"
+  },
+  {
+   "text": "уже",
+   "start": 6.9,
+   "end": 7.12,
+   "speaker": "B"
+  },
+  {
+   "text": "посмотрел",
+   "start": 7.12,
+   "end": 7.58,
+   "speaker": "B"
+  },
+  {
+   "text": "поезд.",
+   "start": 7.58,
+   "end": 8.48,
+   "speaker": "B"
+  },
+  {
+   "text": "Уходит",
+   "start": 8.48,
+   "end": 8.68,
+   "speaker": "B"
+  },
+  {
+   "text": "в",
+   "start": 8.68,
+   "end": 8.84,
+   "speaker": "B"
+  },
+  {
+   "text": "11",
+   "start": 8.84,
+   "end": 9.14,
+   "speaker": "B"
+  },
+  {
+   "text": "вечера.",
+   "start": 9.14,
+   "end": 9.89,
+   "speaker": "B"
+  },
+  {
+   "text": "Утром",
+   "start": 10.22,
+   "end": 10.4,
+   "speaker": "B"
+  },
+  {
+   "text": "мы",
+   "start": 10.4,
+   "end": 10.58,
+   "speaker": "B"
+  },
+  {
+   "text": "в",
+   "start": 10.58,
+   "end": 10.66,
+   "speaker": "B"
+  },
+  {
+   "text": "Петрозаводске.",
+   "start": 10.66,
+   "end": 11.11,
+   "speaker": "B"
+  },
+  {
+   "text": "Отлично.",
+   "start": 12.1,
+   "end": 13.0,
+   "speaker": "A"
+  },
+  {
+   "text": "А",
+   "start": 13.0,
+   "end": 13.12,
+   "speaker": "A"
+  },
+  {
+   "text": "дальше",
+   "start": 13.12,
+   "end": 13.38,
+   "speaker": "A"
+  },
+  {
+   "text": "как?",
+   "start": 13.38,
+   "end": 14.02,
+   "speaker": "A"
+  },
+  {
+   "text": "На",
+   "start": 14.02,
+   "end": 14.1,
+   "speaker": "A"
+  },
+  {
+   "text": "машине?",
+   "start": 14.1,
+   "end": 15.36,
+   "speaker": "A"
+  },
+  {
+   "text": "Можно",
+   "start": 15.36,
+   "end": 15.7,
+   "speaker": "B"
+  },
+  {
+   "text": "взять",
+   "start": 15.7,
+   "end": 15.92,
+   "speaker": "B"
+  },
+  {
+   "text": "машину",
+   "start": 15.92,
+   "end": 16.34,
+   "speaker": "B"
+  },
+  {
+   "text": "в",
+   "start": 16.34,
+   "end": 16.52,
+   "speaker": "B"
+  },
+  {
+   "text": "аренду",
+   "start": 16.52,
+   "end": 16.8,
+   "speaker": "B"
+  },
+  {
+   "text": "на",
+   "start": 16.8,
+   "end": 17.0,
+   "speaker": "B"
+  },
+  {
+   "text": "5",
+   "start": 17.0,
+   "end": 17.2,
+   "speaker": "B"
+  },
+  {
+   "text": "дней.",
+   "start": 17.2,
+   "end": 17.9,
+   "speaker": "B"
+  },
+  {
+   "text": "Выходит",
+   "start": 18.06,
+   "end": 18.46,
+   "speaker": "B"
+  },
+  {
+   "text": "где-то",
+   "start": 18.46,
+   "end": 19.1,
+   "speaker": "B"
+  },
+  {
+   "text": "тысяч",
+   "start": 19.1,
+   "end": 19.6,
+   "speaker": "B"
+  },
+  {
+   "text": "двадцать",
+   "start": 19.6,
+   "end": 20.06,
+   "speaker": "B"
+  },
+  {
+   "text": "на",
+   "start": 20.06,
+   "end": 20.26,
+   "speaker": "B"
+  },
+  {
+   "text": "двоих.",
+   "start": 20.26,
+   "end": 21.18,
+   "speaker": "B"
+  },
+  {
+   "text": "Нормально.",
+   "start": 21.18,
+   "end": 22.22,
+   "speaker": "A"
+  },
+  {
+   "text": "Я",
+   "start": 22.22,
+   "end": 22.36,
+   "speaker": "A"
+  },
+  {
+   "text": "бы",
+   "start": 22.36,
+   "end": 22.56,
+   "speaker": "A"
+  },
+  {
+   "text": "ещё",
+   "start": 22.56,
+   "end": 22.76,
+   "speaker": "A"
+  },
+  {
+   "text": "на",
+   "start": 22.76,
+   "end": 22.86,
+   "speaker": "A"
+  },
+  {
+   "text": "Байдарках",
+   "start": 22.86,
+   "end": 23.4,
+   "speaker": "A"
+  },
+  {
+   "text": "пару",
+   "start": 23.4,
+   "end": 23.64,
+   "speaker": "A"
+  },
+  {
+   "text": "дней",
+   "start": 23.64,
+   "end": 23.9,
+   "speaker": "A"
+  },
+  {
+   "text": "сплавился,",
+   "start": 23.9,
+   "end": 24.5,
+   "speaker": "A"
+  },
+  {
+   "text": "если",
+   "start": 24.84,
+   "end": 25.08,
+   "speaker": "A"
+  },
+  {
+   "text": "погода",
+   "start": 25.08,
+   "end": 25.44,
+   "speaker": "A"
+  },
+  {
+   "text": "позволит.—",
+   "start": 25.44,
+   "end": 26.38,
+   "speaker": "A"
+  },
+  {
+   "text": "Угу.—",
+   "start": 26.38,
+   "end": 27.98,
+   "speaker": "B"
+  },
+  {
+   "text": "Только",
+   "start": 27.98,
+   "end": 28.22,
+   "speaker": "A"
+  },
+  {
+   "text": "палатку",
+   "start": 28.22,
+   "end": 28.76,
+   "speaker": "A"
+  },
+  {
+   "text": "надо",
+   "start": 28.76,
+   "end": 29.04,
+   "speaker": "A"
+  },
+  {
+   "text": "новую.",
+   "start": 29.04,
+   "end": 29.74,
+   "speaker": "A"
+  },
+  {
+   "text": "Старая",
+   "start": 29.78,
+   "end": 30.299,
+   "speaker": "A"
+  },
+  {
+   "text": "после",
+   "start": 30.299,
+   "end": 30.56,
+   "speaker": "A"
+  },
+  {
+   "text": "прошлого",
+   "start": 30.56,
+   "end": 31.1,
+   "speaker": "A"
+  },
+  {
+   "text": "года",
+   "start": 31.1,
+   "end": 31.3,
+   "speaker": "A"
+  },
+  {
+   "text": "протекает.—",
+   "start": 31.3,
+   "end": 32.64,
+   "speaker": "A"
+  },
+  {
+   "text": "Палатку",
+   "start": 32.64,
+   "end": 33.02,
+   "speaker": "B"
+  },
+  {
+   "text": "я",
+   "start": 33.02,
+   "end": 33.12,
+   "speaker": "B"
+  },
+  {
+   "text": "возьму",
+   "start": 33.12,
+   "end": 33.42,
+   "speaker": "B"
+  },
+  {
+   "text": "у",
+   "start": 33.42,
+   "end": 33.56,
+   "speaker": "B"
+  },
+  {
+   "text": "брата.",
+   "start": 33.56,
+   "end": 34.16,
+   "speaker": "B"
+  },
+  {
+   "text": "У",
+   "start": 34.16,
+   "end": 34.319,
+   "speaker": "B"
+  },
+  {
+   "text": "него",
+   "start": 34.319,
+   "end": 34.48,
+   "speaker": "B"
+  },
+  {
+   "text": "большая,",
+   "start": 34.48,
+   "end": 35.18,
+   "speaker": "B"
+  },
+  {
+   "text": "на",
+   "start": 35.18,
+   "end": 35.36,
+   "speaker": "B"
+  },
+  {
+   "text": "троих.",
+   "start": 35.36,
+   "end": 35.81,
+   "speaker": "B"
+  },
+  {
+   "text": "Ты",
+   "start": 36.2,
+   "end": 36.34,
+   "speaker": "B"
+  },
+  {
+   "text": "лучше",
+   "start": 36.34,
+   "end": 36.6,
+   "speaker": "B"
+  },
+  {
+   "text": "подумай",
+   "start": 36.6,
+   "end": 36.98,
+   "speaker": "B"
+  },
+  {
+   "text": "про",
+   "start": 36.98,
+   "end": 37.12,
+   "speaker": "B"
+  },
+  {
+   "text": "еду",
+   "start": 37.12,
+   "end": 37.56,
+   "speaker": "B"
+  },
+  {
+   "text": "и",
+   "start": 37.56,
+   "end": 37.8,
+   "speaker": "B"
+  },
+  {
+   "text": "газовую",
+   "start": 37.8,
+   "end": 38.36,
+   "speaker": "B"
+  },
+  {
+   "text": "горелку.—",
+   "start": 38.36,
+   "end": 39.74,
+   "speaker": "B"
+  },
+  {
+   "text": "Договорились.",
+   "start": 39.74,
+   "end": 40.94,
+   "speaker": "A"
+  },
+  {
+   "text": "Тогда",
+   "start": 40.94,
+   "end": 41.2,
+   "speaker": "A"
+  },
+  {
+   "text": "в",
+   "start": 41.2,
+   "end": 41.28,
+   "speaker": "A"
+  },
+  {
+   "text": "субботу",
+   "start": 41.28,
+   "end": 41.66,
+   "speaker": "A"
+  },
+  {
+   "text": "созвонимся",
+   "start": 41.66,
+   "end": 42.359,
+   "speaker": "A"
+  },
+  {
+   "text": "и",
+   "start": 42.359,
+   "end": 42.62,
+   "speaker": "A"
+  },
+  {
+   "text": "купим",
+   "start": 42.62,
+   "end": 43.0,
+   "speaker": "A"
+  },
+  {
+   "text": "билеты.",
+   "start": 43.0,
+   "end": 43.74,
+   "speaker": "A"
+  }
+ ]
+}

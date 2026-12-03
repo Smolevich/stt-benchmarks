@@ -1,0 +1,819 @@
+{
+ "engine": "gemini-4-hydrogen",
+ "sample": "en-dlg-01-interview",
+ "elapsed_s": 9.948,
+ "text": "Welcome back to the show. Today I'm talking to someone who quit a job in finance to open a bakery. How did that start? Honestly, it started as a weekend thing. I was baking sourdough for friends and by the third month, I had a waiting list of 40 people. 40 people? Just from word of mouth? Exactly. No website, no ads. My neighbor posted a photo and it kind of exploded. And what was the hardest part of turning that into a real business? The oven. A commercial deck oven costs about $18,000, and I had to wait 11 weeks for delivery. Right. So, for almost three months I was paying rent on a shop I couldn't open. Would you do it again? Absolutely, but I would order the oven before signing the lease.",
+ "diarized": true,
+ "words": [
+  {
+   "text": "Welcome",
+   "start": 0.0,
+   "end": 0.3333333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "back",
+   "start": 0.3333333333333333,
+   "end": 0.6666666666666666,
+   "speaker": "S1"
+  },
+  {
+   "text": "to",
+   "start": 0.6666666666666666,
+   "end": 1.0,
+   "speaker": "S1"
+  },
+  {
+   "text": "the",
+   "start": 1.0,
+   "end": 1.3333333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "show.",
+   "start": 1.3333333333333333,
+   "end": 1.6666666666666665,
+   "speaker": "S1"
+  },
+  {
+   "text": "Today",
+   "start": 1.6666666666666665,
+   "end": 2.0,
+   "speaker": "S1"
+  },
+  {
+   "text": "I'm",
+   "start": 2.0,
+   "end": 2.333333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "talking",
+   "start": 2.333333333333333,
+   "end": 2.6666666666666665,
+   "speaker": "S1"
+  },
+  {
+   "text": "to",
+   "start": 2.6666666666666665,
+   "end": 3.0,
+   "speaker": "S1"
+  },
+  {
+   "text": "someone",
+   "start": 3.0,
+   "end": 3.333333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "who",
+   "start": 3.333333333333333,
+   "end": 3.6666666666666665,
+   "speaker": "S1"
+  },
+  {
+   "text": "quit",
+   "start": 3.6666666666666665,
+   "end": 4.0,
+   "speaker": "S1"
+  },
+  {
+   "text": "a",
+   "start": 4.0,
+   "end": 4.333333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "job",
+   "start": 4.333333333333333,
+   "end": 4.666666666666666,
+   "speaker": "S1"
+  },
+  {
+   "text": "in",
+   "start": 4.666666666666666,
+   "end": 5.0,
+   "speaker": "S1"
+  },
+  {
+   "text": "finance",
+   "start": 5.0,
+   "end": 5.333333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "to",
+   "start": 5.333333333333333,
+   "end": 5.666666666666666,
+   "speaker": "S1"
+  },
+  {
+   "text": "open",
+   "start": 5.666666666666666,
+   "end": 6.0,
+   "speaker": "S1"
+  },
+  {
+   "text": "a",
+   "start": 6.0,
+   "end": 6.333333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "bakery.",
+   "start": 6.333333333333333,
+   "end": 6.666666666666666,
+   "speaker": "S1"
+  },
+  {
+   "text": "How",
+   "start": 6.666666666666666,
+   "end": 7.0,
+   "speaker": "S1"
+  },
+  {
+   "text": "did",
+   "start": 7.0,
+   "end": 7.333333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "that",
+   "start": 7.333333333333333,
+   "end": 7.666666666666666,
+   "speaker": "S1"
+  },
+  {
+   "text": "start?",
+   "start": 7.666666666666666,
+   "end": 8.0,
+   "speaker": "S1"
+  },
+  {
+   "text": "Honestly,",
+   "start": 8.4,
+   "end": 8.776923076923078,
+   "speaker": "S2"
+  },
+  {
+   "text": "it",
+   "start": 8.776923076923078,
+   "end": 9.153846153846153,
+   "speaker": "S2"
+  },
+  {
+   "text": "started",
+   "start": 9.153846153846153,
+   "end": 9.53076923076923,
+   "speaker": "S2"
+  },
+  {
+   "text": "as",
+   "start": 9.53076923076923,
+   "end": 9.907692307692308,
+   "speaker": "S2"
+  },
+  {
+   "text": "a",
+   "start": 9.907692307692308,
+   "end": 10.284615384615385,
+   "speaker": "S2"
+  },
+  {
+   "text": "weekend",
+   "start": 10.284615384615385,
+   "end": 10.661538461538461,
+   "speaker": "S2"
+  },
+  {
+   "text": "thing.",
+   "start": 10.661538461538461,
+   "end": 11.038461538461538,
+   "speaker": "S2"
+  },
+  {
+   "text": "I",
+   "start": 11.038461538461538,
+   "end": 11.415384615384616,
+   "speaker": "S2"
+  },
+  {
+   "text": "was",
+   "start": 11.415384615384616,
+   "end": 11.792307692307691,
+   "speaker": "S2"
+  },
+  {
+   "text": "baking",
+   "start": 11.792307692307691,
+   "end": 12.169230769230769,
+   "speaker": "S2"
+  },
+  {
+   "text": "sourdough",
+   "start": 12.169230769230769,
+   "end": 12.546153846153846,
+   "speaker": "S2"
+  },
+  {
+   "text": "for",
+   "start": 12.546153846153846,
+   "end": 12.923076923076923,
+   "speaker": "S2"
+  },
+  {
+   "text": "friends",
+   "start": 12.923076923076923,
+   "end": 13.3,
+   "speaker": "S2"
+  },
+  {
+   "text": "and",
+   "start": 13.3,
+   "end": 13.676923076923076,
+   "speaker": "S2"
+  },
+  {
+   "text": "by",
+   "start": 13.676923076923076,
+   "end": 14.053846153846154,
+   "speaker": "S2"
+  },
+  {
+   "text": "the",
+   "start": 14.053846153846154,
+   "end": 14.43076923076923,
+   "speaker": "S2"
+  },
+  {
+   "text": "third",
+   "start": 14.43076923076923,
+   "end": 14.807692307692307,
+   "speaker": "S2"
+  },
+  {
+   "text": "month,",
+   "start": 14.807692307692307,
+   "end": 15.184615384615384,
+   "speaker": "S2"
+  },
+  {
+   "text": "I",
+   "start": 15.184615384615384,
+   "end": 15.561538461538461,
+   "speaker": "S2"
+  },
+  {
+   "text": "had",
+   "start": 15.561538461538461,
+   "end": 15.938461538461539,
+   "speaker": "S2"
+  },
+  {
+   "text": "a",
+   "start": 15.938461538461539,
+   "end": 16.315384615384616,
+   "speaker": "S2"
+  },
+  {
+   "text": "waiting",
+   "start": 16.315384615384616,
+   "end": 16.692307692307693,
+   "speaker": "S2"
+  },
+  {
+   "text": "list",
+   "start": 16.692307692307693,
+   "end": 17.06923076923077,
+   "speaker": "S2"
+  },
+  {
+   "text": "of",
+   "start": 17.06923076923077,
+   "end": 17.446153846153845,
+   "speaker": "S2"
+  },
+  {
+   "text": "40",
+   "start": 17.446153846153845,
+   "end": 17.823076923076922,
+   "speaker": "S2"
+  },
+  {
+   "text": "people.",
+   "start": 17.823076923076922,
+   "end": 18.2,
+   "speaker": "S2"
+  },
+  {
+   "text": "40",
+   "start": 18.4,
+   "end": 18.87142857142857,
+   "speaker": "S1"
+  },
+  {
+   "text": "people?",
+   "start": 18.87142857142857,
+   "end": 19.34285714285714,
+   "speaker": "S1"
+  },
+  {
+   "text": "Just",
+   "start": 19.34285714285714,
+   "end": 19.814285714285713,
+   "speaker": "S1"
+  },
+  {
+   "text": "from",
+   "start": 19.814285714285713,
+   "end": 20.285714285714285,
+   "speaker": "S1"
+  },
+  {
+   "text": "word",
+   "start": 20.285714285714285,
+   "end": 20.757142857142856,
+   "speaker": "S1"
+  },
+  {
+   "text": "of",
+   "start": 20.757142857142856,
+   "end": 21.228571428571428,
+   "speaker": "S1"
+  },
+  {
+   "text": "mouth?",
+   "start": 21.228571428571428,
+   "end": 21.7,
+   "speaker": "S1"
+  },
+  {
+   "text": "Exactly.",
+   "start": 21.9,
+   "end": 22.4,
+   "speaker": "S2"
+  },
+  {
+   "text": "No",
+   "start": 22.4,
+   "end": 22.9,
+   "speaker": "S2"
+  },
+  {
+   "text": "website,",
+   "start": 22.9,
+   "end": 23.4,
+   "speaker": "S2"
+  },
+  {
+   "text": "no",
+   "start": 23.4,
+   "end": 23.9,
+   "speaker": "S2"
+  },
+  {
+   "text": "ads.",
+   "start": 23.9,
+   "end": 24.4,
+   "speaker": "S2"
+  },
+  {
+   "text": "My",
+   "start": 24.4,
+   "end": 24.9,
+   "speaker": "S2"
+  },
+  {
+   "text": "neighbor",
+   "start": 24.9,
+   "end": 25.4,
+   "speaker": "S2"
+  },
+  {
+   "text": "posted",
+   "start": 25.4,
+   "end": 25.9,
+   "speaker": "S2"
+  },
+  {
+   "text": "a",
+   "start": 25.9,
+   "end": 26.4,
+   "speaker": "S2"
+  },
+  {
+   "text": "photo",
+   "start": 26.4,
+   "end": 26.9,
+   "speaker": "S2"
+  },
+  {
+   "text": "and",
+   "start": 26.9,
+   "end": 27.4,
+   "speaker": "S2"
+  },
+  {
+   "text": "it",
+   "start": 27.4,
+   "end": 27.9,
+   "speaker": "S2"
+  },
+  {
+   "text": "kind",
+   "start": 27.9,
+   "end": 28.4,
+   "speaker": "S2"
+  },
+  {
+   "text": "of",
+   "start": 28.4,
+   "end": 28.9,
+   "speaker": "S2"
+  },
+  {
+   "text": "exploded.",
+   "start": 28.9,
+   "end": 29.4,
+   "speaker": "S2"
+  },
+  {
+   "text": "And",
+   "start": 29.6,
+   "end": 29.953846153846154,
+   "speaker": "S1"
+  },
+  {
+   "text": "what",
+   "start": 29.953846153846154,
+   "end": 30.30769230769231,
+   "speaker": "S1"
+  },
+  {
+   "text": "was",
+   "start": 30.30769230769231,
+   "end": 30.661538461538463,
+   "speaker": "S1"
+  },
+  {
+   "text": "the",
+   "start": 30.661538461538463,
+   "end": 31.01538461538462,
+   "speaker": "S1"
+  },
+  {
+   "text": "hardest",
+   "start": 31.01538461538462,
+   "end": 31.36923076923077,
+   "speaker": "S1"
+  },
+  {
+   "text": "part",
+   "start": 31.36923076923077,
+   "end": 31.723076923076924,
+   "speaker": "S1"
+  },
+  {
+   "text": "of",
+   "start": 31.723076923076924,
+   "end": 32.07692307692308,
+   "speaker": "S1"
+  },
+  {
+   "text": "turning",
+   "start": 32.07692307692308,
+   "end": 32.430769230769236,
+   "speaker": "S1"
+  },
+  {
+   "text": "that",
+   "start": 32.430769230769236,
+   "end": 32.784615384615385,
+   "speaker": "S1"
+  },
+  {
+   "text": "into",
+   "start": 32.784615384615385,
+   "end": 33.13846153846154,
+   "speaker": "S1"
+  },
+  {
+   "text": "a",
+   "start": 33.13846153846154,
+   "end": 33.4923076923077,
+   "speaker": "S1"
+  },
+  {
+   "text": "real",
+   "start": 33.4923076923077,
+   "end": 33.84615384615385,
+   "speaker": "S1"
+  },
+  {
+   "text": "business?",
+   "start": 33.84615384615385,
+   "end": 34.2,
+   "speaker": "S1"
+  },
+  {
+   "text": "The",
+   "start": 34.5,
+   "end": 35.02777777777778,
+   "speaker": "S2"
+  },
+  {
+   "text": "oven.",
+   "start": 35.02777777777778,
+   "end": 35.55555555555556,
+   "speaker": "S2"
+  },
+  {
+   "text": "A",
+   "start": 35.55555555555556,
+   "end": 36.083333333333336,
+   "speaker": "S2"
+  },
+  {
+   "text": "commercial",
+   "start": 36.083333333333336,
+   "end": 36.611111111111114,
+   "speaker": "S2"
+  },
+  {
+   "text": "deck",
+   "start": 36.611111111111114,
+   "end": 37.138888888888886,
+   "speaker": "S2"
+  },
+  {
+   "text": "oven",
+   "start": 37.138888888888886,
+   "end": 37.666666666666664,
+   "speaker": "S2"
+  },
+  {
+   "text": "costs",
+   "start": 37.666666666666664,
+   "end": 38.19444444444444,
+   "speaker": "S2"
+  },
+  {
+   "text": "about",
+   "start": 38.19444444444444,
+   "end": 38.72222222222222,
+   "speaker": "S2"
+  },
+  {
+   "text": "$18,000,",
+   "start": 38.72222222222222,
+   "end": 39.25,
+   "speaker": "S2"
+  },
+  {
+   "text": "and",
+   "start": 39.25,
+   "end": 39.77777777777778,
+   "speaker": "S2"
+  },
+  {
+   "text": "I",
+   "start": 39.77777777777778,
+   "end": 40.30555555555556,
+   "speaker": "S2"
+  },
+  {
+   "text": "had",
+   "start": 40.30555555555556,
+   "end": 40.833333333333336,
+   "speaker": "S2"
+  },
+  {
+   "text": "to",
+   "start": 40.833333333333336,
+   "end": 41.361111111111114,
+   "speaker": "S2"
+  },
+  {
+   "text": "wait",
+   "start": 41.361111111111114,
+   "end": 41.888888888888886,
+   "speaker": "S2"
+  },
+  {
+   "text": "11",
+   "start": 41.888888888888886,
+   "end": 42.416666666666664,
+   "speaker": "S2"
+  },
+  {
+   "text": "weeks",
+   "start": 42.416666666666664,
+   "end": 42.94444444444444,
+   "speaker": "S2"
+  },
+  {
+   "text": "for",
+   "start": 42.94444444444444,
+   "end": 43.47222222222222,
+   "speaker": "S2"
+  },
+  {
+   "text": "delivery.",
+   "start": 43.47222222222222,
+   "end": 44.0,
+   "speaker": "S2"
+  },
+  {
+   "text": "Right.",
+   "start": 44.2,
+   "end": 45.1,
+   "speaker": "S1"
+  },
+  {
+   "text": "So,",
+   "start": 45.3,
+   "end": 45.72,
+   "speaker": "S2"
+  },
+  {
+   "text": "for",
+   "start": 45.72,
+   "end": 46.14,
+   "speaker": "S2"
+  },
+  {
+   "text": "almost",
+   "start": 46.14,
+   "end": 46.559999999999995,
+   "speaker": "S2"
+  },
+  {
+   "text": "three",
+   "start": 46.559999999999995,
+   "end": 46.98,
+   "speaker": "S2"
+  },
+  {
+   "text": "months",
+   "start": 46.98,
+   "end": 47.4,
+   "speaker": "S2"
+  },
+  {
+   "text": "I",
+   "start": 47.4,
+   "end": 47.82,
+   "speaker": "S2"
+  },
+  {
+   "text": "was",
+   "start": 47.82,
+   "end": 48.24,
+   "speaker": "S2"
+  },
+  {
+   "text": "paying",
+   "start": 48.24,
+   "end": 48.66,
+   "speaker": "S2"
+  },
+  {
+   "text": "rent",
+   "start": 48.66,
+   "end": 49.08,
+   "speaker": "S2"
+  },
+  {
+   "text": "on",
+   "start": 49.08,
+   "end": 49.5,
+   "speaker": "S2"
+  },
+  {
+   "text": "a",
+   "start": 49.5,
+   "end": 49.92,
+   "speaker": "S2"
+  },
+  {
+   "text": "shop",
+   "start": 49.92,
+   "end": 50.34,
+   "speaker": "S2"
+  },
+  {
+   "text": "I",
+   "start": 50.34,
+   "end": 50.76,
+   "speaker": "S2"
+  },
+  {
+   "text": "couldn't",
+   "start": 50.76,
+   "end": 51.18,
+   "speaker": "S2"
+  },
+  {
+   "text": "open.",
+   "start": 51.18,
+   "end": 51.6,
+   "speaker": "S2"
+  },
+  {
+   "text": "Would",
+   "start": 51.8,
+   "end": 52.12,
+   "speaker": "S1"
+  },
+  {
+   "text": "you",
+   "start": 52.12,
+   "end": 52.44,
+   "speaker": "S1"
+  },
+  {
+   "text": "do",
+   "start": 52.44,
+   "end": 52.76,
+   "speaker": "S1"
+  },
+  {
+   "text": "it",
+   "start": 52.76,
+   "end": 53.08,
+   "speaker": "S1"
+  },
+  {
+   "text": "again?",
+   "start": 53.08,
+   "end": 53.4,
+   "speaker": "S1"
+  },
+  {
+   "text": "Absolutely,",
+   "start": 53.6,
+   "end": 54.04545454545455,
+   "speaker": "S2"
+  },
+  {
+   "text": "but",
+   "start": 54.04545454545455,
+   "end": 54.49090909090909,
+   "speaker": "S2"
+  },
+  {
+   "text": "I",
+   "start": 54.49090909090909,
+   "end": 54.93636363636364,
+   "speaker": "S2"
+  },
+  {
+   "text": "would",
+   "start": 54.93636363636364,
+   "end": 55.38181818181818,
+   "speaker": "S2"
+  },
+  {
+   "text": "order",
+   "start": 55.38181818181818,
+   "end": 55.82727272727273,
+   "speaker": "S2"
+  },
+  {
+   "text": "the",
+   "start": 55.82727272727273,
+   "end": 56.27272727272727,
+   "speaker": "S2"
+  },
+  {
+   "text": "oven",
+   "start": 56.27272727272727,
+   "end": 56.71818181818182,
+   "speaker": "S2"
+  },
+  {
+   "text": "before",
+   "start": 56.71818181818182,
+   "end": 57.163636363636364,
+   "speaker": "S2"
+  },
+  {
+   "text": "signing",
+   "start": 57.163636363636364,
+   "end": 57.60909090909091,
+   "speaker": "S2"
+  },
+  {
+   "text": "the",
+   "start": 57.60909090909091,
+   "end": 58.054545454545455,
+   "speaker": "S2"
+  },
+  {
+   "text": "lease.",
+   "start": 58.054545454545455,
+   "end": 58.5,
+   "speaker": "S2"
+  }
+ ]
+}

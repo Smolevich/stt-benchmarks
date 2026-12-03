@@ -1,0 +1,597 @@
+{
+ "engine": "gemini-4-carbon",
+ "sample": "en-dlg-02-clinic",
+ "elapsed_s": 17.302,
+ "text": "Good morning, Riverside Clinic. How can I help you? Hi, I'd like to book an appointment with Dr. Patel, please. It's about a follow-up on my blood test. Of course. Can I have your date of birth? March 14th, 1987. Thank you. Dr. Patel has an opening on Thursday at 9:15 or next Monday at half past three. Thursday works better. Should I bring anything? Just your insurance card and a list of any medication you're taking. And please arrive 10 minutes early to update your forms. Will do. Thanks so much. You're welcome. See you on Thursday.",
+ "diarized": true,
+ "words": [
+  {
+   "text": "Good",
+   "start": 0.0,
+   "end": 0.39555555555555555,
+   "speaker": "S1"
+  },
+  {
+   "text": "morning,",
+   "start": 0.39555555555555555,
+   "end": 0.7911111111111111,
+   "speaker": "S1"
+  },
+  {
+   "text": "Riverside",
+   "start": 0.7911111111111111,
+   "end": 1.1866666666666665,
+   "speaker": "S1"
+  },
+  {
+   "text": "Clinic.",
+   "start": 1.1866666666666665,
+   "end": 1.5822222222222222,
+   "speaker": "S1"
+  },
+  {
+   "text": "How",
+   "start": 1.5822222222222222,
+   "end": 1.9777777777777779,
+   "speaker": "S1"
+  },
+  {
+   "text": "can",
+   "start": 1.9777777777777779,
+   "end": 2.373333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "I",
+   "start": 2.373333333333333,
+   "end": 2.7688888888888887,
+   "speaker": "S1"
+  },
+  {
+   "text": "help",
+   "start": 2.7688888888888887,
+   "end": 3.1644444444444444,
+   "speaker": "S1"
+  },
+  {
+   "text": "you?",
+   "start": 3.1644444444444444,
+   "end": 3.56,
+   "speaker": "S1"
+  },
+  {
+   "text": "Hi,",
+   "start": 3.85,
+   "end": 4.163157894736842,
+   "speaker": "S2"
+  },
+  {
+   "text": "I'd",
+   "start": 4.163157894736842,
+   "end": 4.476315789473684,
+   "speaker": "S2"
+  },
+  {
+   "text": "like",
+   "start": 4.476315789473684,
+   "end": 4.7894736842105265,
+   "speaker": "S2"
+  },
+  {
+   "text": "to",
+   "start": 4.7894736842105265,
+   "end": 5.102631578947369,
+   "speaker": "S2"
+  },
+  {
+   "text": "book",
+   "start": 5.102631578947369,
+   "end": 5.41578947368421,
+   "speaker": "S2"
+  },
+  {
+   "text": "an",
+   "start": 5.41578947368421,
+   "end": 5.7289473684210535,
+   "speaker": "S2"
+  },
+  {
+   "text": "appointment",
+   "start": 5.7289473684210535,
+   "end": 6.042105263157895,
+   "speaker": "S2"
+  },
+  {
+   "text": "with",
+   "start": 6.042105263157895,
+   "end": 6.355263157894737,
+   "speaker": "S2"
+  },
+  {
+   "text": "Dr.",
+   "start": 6.355263157894737,
+   "end": 6.6684210526315795,
+   "speaker": "S2"
+  },
+  {
+   "text": "Patel,",
+   "start": 6.6684210526315795,
+   "end": 6.981578947368421,
+   "speaker": "S2"
+  },
+  {
+   "text": "please.",
+   "start": 6.981578947368421,
+   "end": 7.294736842105264,
+   "speaker": "S2"
+  },
+  {
+   "text": "It's",
+   "start": 7.294736842105264,
+   "end": 7.6078947368421055,
+   "speaker": "S2"
+  },
+  {
+   "text": "about",
+   "start": 7.6078947368421055,
+   "end": 7.921052631578949,
+   "speaker": "S2"
+  },
+  {
+   "text": "a",
+   "start": 7.921052631578949,
+   "end": 8.23421052631579,
+   "speaker": "S2"
+  },
+  {
+   "text": "follow-up",
+   "start": 8.23421052631579,
+   "end": 8.547368421052632,
+   "speaker": "S2"
+  },
+  {
+   "text": "on",
+   "start": 8.547368421052632,
+   "end": 8.860526315789475,
+   "speaker": "S2"
+  },
+  {
+   "text": "my",
+   "start": 8.860526315789475,
+   "end": 9.173684210526316,
+   "speaker": "S2"
+  },
+  {
+   "text": "blood",
+   "start": 9.173684210526316,
+   "end": 9.48684210526316,
+   "speaker": "S2"
+  },
+  {
+   "text": "test.",
+   "start": 9.48684210526316,
+   "end": 9.8,
+   "speaker": "S2"
+  },
+  {
+   "text": "Of",
+   "start": 10.09,
+   "end": 10.404444444444444,
+   "speaker": "S1"
+  },
+  {
+   "text": "course.",
+   "start": 10.404444444444444,
+   "end": 10.71888888888889,
+   "speaker": "S1"
+  },
+  {
+   "text": "Can",
+   "start": 10.71888888888889,
+   "end": 11.033333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "I",
+   "start": 11.033333333333333,
+   "end": 11.347777777777777,
+   "speaker": "S1"
+  },
+  {
+   "text": "have",
+   "start": 11.347777777777777,
+   "end": 11.662222222222223,
+   "speaker": "S1"
+  },
+  {
+   "text": "your",
+   "start": 11.662222222222223,
+   "end": 11.976666666666667,
+   "speaker": "S1"
+  },
+  {
+   "text": "date",
+   "start": 11.976666666666667,
+   "end": 12.29111111111111,
+   "speaker": "S1"
+  },
+  {
+   "text": "of",
+   "start": 12.29111111111111,
+   "end": 12.605555555555556,
+   "speaker": "S1"
+  },
+  {
+   "text": "birth?",
+   "start": 12.605555555555556,
+   "end": 12.92,
+   "speaker": "S1"
+  },
+  {
+   "text": "March",
+   "start": 13.21,
+   "end": 14.336666666666668,
+   "speaker": "S2"
+  },
+  {
+   "text": "14th,",
+   "start": 14.336666666666668,
+   "end": 15.463333333333333,
+   "speaker": "S2"
+  },
+  {
+   "text": "1987.",
+   "start": 15.463333333333333,
+   "end": 16.59,
+   "speaker": "S2"
+  },
+  {
+   "text": "Thank",
+   "start": 16.88,
+   "end": 17.301666666666666,
+   "speaker": "S1"
+  },
+  {
+   "text": "you.",
+   "start": 17.301666666666666,
+   "end": 17.723333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "Dr.",
+   "start": 17.723333333333333,
+   "end": 18.145,
+   "speaker": "S1"
+  },
+  {
+   "text": "Patel",
+   "start": 18.145,
+   "end": 18.566666666666666,
+   "speaker": "S1"
+  },
+  {
+   "text": "has",
+   "start": 18.566666666666666,
+   "end": 18.988333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "an",
+   "start": 18.988333333333333,
+   "end": 19.41,
+   "speaker": "S1"
+  },
+  {
+   "text": "opening",
+   "start": 19.41,
+   "end": 19.831666666666663,
+   "speaker": "S1"
+  },
+  {
+   "text": "on",
+   "start": 19.831666666666663,
+   "end": 20.25333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "Thursday",
+   "start": 20.25333333333333,
+   "end": 20.674999999999997,
+   "speaker": "S1"
+  },
+  {
+   "text": "at",
+   "start": 20.674999999999997,
+   "end": 21.096666666666664,
+   "speaker": "S1"
+  },
+  {
+   "text": "9:15",
+   "start": 21.096666666666664,
+   "end": 21.51833333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "or",
+   "start": 21.51833333333333,
+   "end": 21.939999999999998,
+   "speaker": "S1"
+  },
+  {
+   "text": "next",
+   "start": 21.939999999999998,
+   "end": 22.361666666666665,
+   "speaker": "S1"
+  },
+  {
+   "text": "Monday",
+   "start": 22.361666666666665,
+   "end": 22.78333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "at",
+   "start": 22.78333333333333,
+   "end": 23.205,
+   "speaker": "S1"
+  },
+  {
+   "text": "half",
+   "start": 23.205,
+   "end": 23.626666666666665,
+   "speaker": "S1"
+  },
+  {
+   "text": "past",
+   "start": 23.626666666666665,
+   "end": 24.048333333333332,
+   "speaker": "S1"
+  },
+  {
+   "text": "three.",
+   "start": 24.048333333333332,
+   "end": 24.47,
+   "speaker": "S1"
+  },
+  {
+   "text": "Thursday",
+   "start": 24.76,
+   "end": 25.22142857142857,
+   "speaker": "S2"
+  },
+  {
+   "text": "works",
+   "start": 25.22142857142857,
+   "end": 25.682857142857145,
+   "speaker": "S2"
+  },
+  {
+   "text": "better.",
+   "start": 25.682857142857145,
+   "end": 26.144285714285715,
+   "speaker": "S2"
+  },
+  {
+   "text": "Should",
+   "start": 26.144285714285715,
+   "end": 26.605714285714285,
+   "speaker": "S2"
+  },
+  {
+   "text": "I",
+   "start": 26.605714285714285,
+   "end": 27.067142857142855,
+   "speaker": "S2"
+  },
+  {
+   "text": "bring",
+   "start": 27.067142857142855,
+   "end": 27.52857142857143,
+   "speaker": "S2"
+  },
+  {
+   "text": "anything?",
+   "start": 27.52857142857143,
+   "end": 27.99,
+   "speaker": "S2"
+  },
+  {
+   "text": "Just",
+   "start": 28.28,
+   "end": 28.625,
+   "speaker": "S1"
+  },
+  {
+   "text": "your",
+   "start": 28.625,
+   "end": 28.970000000000002,
+   "speaker": "S1"
+  },
+  {
+   "text": "insurance",
+   "start": 28.970000000000002,
+   "end": 29.315,
+   "speaker": "S1"
+  },
+  {
+   "text": "card",
+   "start": 29.315,
+   "end": 29.66,
+   "speaker": "S1"
+  },
+  {
+   "text": "and",
+   "start": 29.66,
+   "end": 30.005,
+   "speaker": "S1"
+  },
+  {
+   "text": "a",
+   "start": 30.005,
+   "end": 30.35,
+   "speaker": "S1"
+  },
+  {
+   "text": "list",
+   "start": 30.35,
+   "end": 30.695,
+   "speaker": "S1"
+  },
+  {
+   "text": "of",
+   "start": 30.695,
+   "end": 31.04,
+   "speaker": "S1"
+  },
+  {
+   "text": "any",
+   "start": 31.04,
+   "end": 31.384999999999998,
+   "speaker": "S1"
+  },
+  {
+   "text": "medication",
+   "start": 31.384999999999998,
+   "end": 31.73,
+   "speaker": "S1"
+  },
+  {
+   "text": "you're",
+   "start": 31.73,
+   "end": 32.074999999999996,
+   "speaker": "S1"
+  },
+  {
+   "text": "taking.",
+   "start": 32.074999999999996,
+   "end": 32.42,
+   "speaker": "S1"
+  },
+  {
+   "text": "And",
+   "start": 32.42,
+   "end": 32.765,
+   "speaker": "S1"
+  },
+  {
+   "text": "please",
+   "start": 32.765,
+   "end": 33.11,
+   "speaker": "S1"
+  },
+  {
+   "text": "arrive",
+   "start": 33.11,
+   "end": 33.455,
+   "speaker": "S1"
+  },
+  {
+   "text": "10",
+   "start": 33.455,
+   "end": 33.8,
+   "speaker": "S1"
+  },
+  {
+   "text": "minutes",
+   "start": 33.8,
+   "end": 34.144999999999996,
+   "speaker": "S1"
+  },
+  {
+   "text": "early",
+   "start": 34.144999999999996,
+   "end": 34.489999999999995,
+   "speaker": "S1"
+  },
+  {
+   "text": "to",
+   "start": 34.489999999999995,
+   "end": 34.834999999999994,
+   "speaker": "S1"
+  },
+  {
+   "text": "update",
+   "start": 34.834999999999994,
+   "end": 35.18,
+   "speaker": "S1"
+  },
+  {
+   "text": "your",
+   "start": 35.18,
+   "end": 35.525,
+   "speaker": "S1"
+  },
+  {
+   "text": "forms.",
+   "start": 35.525,
+   "end": 35.87,
+   "speaker": "S1"
+  },
+  {
+   "text": "Will",
+   "start": 36.16,
+   "end": 36.656,
+   "speaker": "S2"
+  },
+  {
+   "text": "do.",
+   "start": 36.656,
+   "end": 37.152,
+   "speaker": "S2"
+  },
+  {
+   "text": "Thanks",
+   "start": 37.152,
+   "end": 37.647999999999996,
+   "speaker": "S2"
+  },
+  {
+   "text": "so",
+   "start": 37.647999999999996,
+   "end": 38.144,
+   "speaker": "S2"
+  },
+  {
+   "text": "much.",
+   "start": 38.144,
+   "end": 38.64,
+   "speaker": "S2"
+  },
+  {
+   "text": "You're",
+   "start": 38.93,
+   "end": 39.335,
+   "speaker": "S1"
+  },
+  {
+   "text": "welcome.",
+   "start": 39.335,
+   "end": 39.74,
+   "speaker": "S1"
+  },
+  {
+   "text": "See",
+   "start": 39.74,
+   "end": 40.144999999999996,
+   "speaker": "S1"
+  },
+  {
+   "text": "you",
+   "start": 40.144999999999996,
+   "end": 40.55,
+   "speaker": "S1"
+  },
+  {
+   "text": "on",
+   "start": 40.55,
+   "end": 40.955,
+   "speaker": "S1"
+  },
+  {
+   "text": "Thursday.",
+   "start": 40.955,
+   "end": 41.36,
+   "speaker": "S1"
+  }
+ ]
+}

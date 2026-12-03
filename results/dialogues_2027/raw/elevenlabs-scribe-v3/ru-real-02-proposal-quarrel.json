@@ -1,0 +1,1653 @@
+{
+ "engine": "elevenlabs-scribe-v3",
+ "sample": "ru-real-02-proposal-quarrel",
+ "elapsed_s": 6.903,
+ "text": "Если вы изволите припомнить, мои воловьи лужки граничат с вашим березняком. Виновата, я вас перебью. Вы говорите: \"мои воловьи лужки\". Да разве они ваши? Мои-с. Ну вот еще! Воловьи лужки наши, а не ваши. Нет-с, мои, уважаемая Наталья Степановна. Это для меня новость. Откуда же они ваши? Как откуда? Я говорю про те воловьи лужки, что входят клином между вашим березняком и горелым болотом. Ну да, да, они наши. Нет, вы ошибаетесь, уважаемая Наталья Степановна, а они мои. Опомнитесь, Иван Васильевич! Давно ли они стали вашими? Как давно? Насколько я себя помню, они всегда были нашими. Ну, это, положим, извините. И из бумаг это видно, уважаемая Наталья Степановна. Воловьи лужки были когда-то спорными, это правда. Но теперь всем известно, что они мои, и спорить тут нечего. Изволите ли видеть, бабушка моей тетушки отдала эти лужки в бессрочное и в безвозмездное пользование крестьянам дедушки вашего батюшки за то, что они жгли для нее кирпич. Крестьяне дедушки вашего батюшки пользовались безвозмездно лужками лет сорок и привыкли считать их как бы своими. А потом же, когда вышло положение- Совсем не так, как вы рассказываете. И мой дедушка, и прадедушка считали, что ихняя земля доходила до горелого болота. Значит, воловьи лужки были наши. Что ж тут спорить? Не понимаю, даже досадно. Я вам бумагу покажу, Наталья Степановна. Нет, вы просто шутите или дразните меня. Сюрприз какой! Владеем землей чуть ли не триста лет, а вдруг нам заявляют, что земля не наша. Иван Васильевич, простите, но я даже ушам своим не верю. Мне недороги эти лужки, там всего пять десятин, и стоят они каких-нибудь триста рублей. Но меня возмущает несправедливость. Говорите что угодно, но несправедливости я терпеть не могу.",
+ "diarized": true,
+ "words": [
+  {
+   "text": "Если",
+   "start": 0.78,
+   "end": 1.06,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "вы",
+   "start": 1.1,
+   "end": 1.18,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "изволите",
+   "start": 1.22,
+   "end": 1.68,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "припомнить,",
+   "start": 1.74,
+   "end": 2.28,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "мои",
+   "start": 2.8,
+   "end": 3.02,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "воловьи",
+   "start": 3.28,
+   "end": 3.8,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "лужки",
+   "start": 4.019,
+   "end": 4.5,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "граничат",
+   "start": 4.58,
+   "end": 5.16,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "с",
+   "start": 5.2,
+   "end": 5.26,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "вашим",
+   "start": 5.3,
+   "end": 5.64,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "березняком.",
+   "start": 5.98,
+   "end": 6.84,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Виновата,",
+   "start": 7.26,
+   "end": 7.72,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "я",
+   "start": 7.78,
+   "end": 7.82,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "вас",
+   "start": 7.86,
+   "end": 7.96,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "перебью.",
+   "start": 8.0,
+   "end": 8.46,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Вы",
+   "start": 9.1,
+   "end": 9.18,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "говорите:",
+   "start": 9.24,
+   "end": 9.64,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "\"мои",
+   "start": 10.26,
+   "end": 10.54,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "воловьи",
+   "start": 10.58,
+   "end": 10.96,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "лужки\".",
+   "start": 11.0,
+   "end": 11.42,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Да",
+   "start": 11.9,
+   "end": 11.96,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "разве",
+   "start": 12.0,
+   "end": 12.2,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "они",
+   "start": 12.22,
+   "end": 12.36,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "ваши?",
+   "start": 12.42,
+   "end": 12.74,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Мои-с.",
+   "start": 13.56,
+   "end": 13.94,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Ну",
+   "start": 14.46,
+   "end": 14.58,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "вот",
+   "start": 14.66,
+   "end": 14.84,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "еще!",
+   "start": 14.92,
+   "end": 15.18,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Воловьи",
+   "start": 15.78,
+   "end": 16.12,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "лужки",
+   "start": 16.18,
+   "end": 16.48,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "наши,",
+   "start": 16.58,
+   "end": 16.88,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "а",
+   "start": 16.92,
+   "end": 16.96,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "не",
+   "start": 17.0,
+   "end": 17.1,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "ваши.",
+   "start": 17.16,
+   "end": 17.5,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Нет-с,",
+   "start": 18.16,
+   "end": 18.42,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "мои,",
+   "start": 18.66,
+   "end": 18.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "уважаемая",
+   "start": 19.14,
+   "end": 19.86,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Наталья",
+   "start": 19.9,
+   "end": 20.3,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Степановна.",
+   "start": 20.34,
+   "end": 20.96,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Это",
+   "start": 21.4,
+   "end": 21.56,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "для",
+   "start": 21.6,
+   "end": 21.72,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "меня",
+   "start": 21.78,
+   "end": 22.08,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "новость.",
+   "start": 22.14,
+   "end": 22.68,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Откуда",
+   "start": 22.96,
+   "end": 23.3,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "же",
+   "start": 23.36,
+   "end": 23.42,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "они",
+   "start": 23.48,
+   "end": 23.62,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "ваши?",
+   "start": 23.66,
+   "end": 23.98,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Как",
+   "start": 24.62,
+   "end": 24.88,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "откуда?",
+   "start": 24.96,
+   "end": 25.5,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Я",
+   "start": 25.9,
+   "end": 26.0,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "говорю",
+   "start": 26.06,
+   "end": 26.44,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "про",
+   "start": 26.48,
+   "end": 26.62,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "те",
+   "start": 26.72,
+   "end": 26.84,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "воловьи",
+   "start": 26.88,
+   "end": 27.3,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "лужки,",
+   "start": 27.34,
+   "end": 27.66,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "что",
+   "start": 27.72,
+   "end": 27.84,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "входят",
+   "start": 27.88,
+   "end": 28.22,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "клином",
+   "start": 28.28,
+   "end": 28.62,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "между",
+   "start": 28.84,
+   "end": 29.1,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "вашим",
+   "start": 29.14,
+   "end": 29.36,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "березняком",
+   "start": 29.42,
+   "end": 30.04,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "и",
+   "start": 30.08,
+   "end": 30.14,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "горелым",
+   "start": 30.18,
+   "end": 30.58,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "болотом.",
+   "start": 30.64,
+   "end": 31.06,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Ну",
+   "start": 31.46,
+   "end": 31.66,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "да,",
+   "start": 31.82,
+   "end": 32.0,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "да,",
+   "start": 32.119,
+   "end": 32.36,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "они",
+   "start": 32.52,
+   "end": 32.7,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "наши.",
+   "start": 32.759,
+   "end": 33.24,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Нет,",
+   "start": 34.06,
+   "end": 34.26,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "вы",
+   "start": 34.38,
+   "end": 34.64,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "ошибаетесь,",
+   "start": 34.72,
+   "end": 35.6,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "уважаемая",
+   "start": 35.68,
+   "end": 36.38,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Наталья",
+   "start": 36.42,
+   "end": 36.8,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Степановна,",
+   "start": 36.84,
+   "end": 37.54,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "а",
+   "start": 37.8,
+   "end": 37.86,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "они",
+   "start": 37.94,
+   "end": 38.16,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "мои.",
+   "start": 38.22,
+   "end": 38.6,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Опомнитесь,",
+   "start": 39.3,
+   "end": 40.0,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Иван",
+   "start": 40.04,
+   "end": 40.26,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Васильевич!",
+   "start": 40.3,
+   "end": 40.9,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Давно",
+   "start": 41.58,
+   "end": 41.88,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "ли",
+   "start": 41.9,
+   "end": 41.96,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "они",
+   "start": 42.02,
+   "end": 42.14,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "стали",
+   "start": 42.2,
+   "end": 42.44,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "вашими?",
+   "start": 42.5,
+   "end": 42.92,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Как",
+   "start": 43.58,
+   "end": 43.76,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "давно?",
+   "start": 43.82,
+   "end": 44.32,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Насколько",
+   "start": 44.74,
+   "end": 45.2,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "я",
+   "start": 45.26,
+   "end": 45.34,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "себя",
+   "start": 45.42,
+   "end": 45.68,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "помню,",
+   "start": 45.76,
+   "end": 46.04,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "они",
+   "start": 46.12,
+   "end": 46.3,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "всегда",
+   "start": 46.34,
+   "end": 46.82,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "были",
+   "start": 46.86,
+   "end": 47.08,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "нашими.",
+   "start": 47.14,
+   "end": 47.62,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Ну,",
+   "start": 48.06,
+   "end": 48.14,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "это,",
+   "start": 48.2,
+   "end": 48.32,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "положим,",
+   "start": 48.38,
+   "end": 48.72,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "извините.",
+   "start": 48.78,
+   "end": 49.48,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "И",
+   "start": 50.22,
+   "end": 50.32,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "из",
+   "start": 50.38,
+   "end": 50.5,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "бумаг",
+   "start": 50.56,
+   "end": 50.92,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "это",
+   "start": 50.98,
+   "end": 51.18,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "видно,",
+   "start": 51.26,
+   "end": 51.62,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "уважаемая",
+   "start": 51.84,
+   "end": 52.5,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Наталья",
+   "start": 52.54,
+   "end": 52.96,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Степановна.",
+   "start": 53.02,
+   "end": 53.66,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Воловьи",
+   "start": 54.22,
+   "end": 54.72,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "лужки",
+   "start": 54.76,
+   "end": 55.14,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "были",
+   "start": 55.18,
+   "end": 55.42,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "когда-то",
+   "start": 55.46,
+   "end": 55.92,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "спорными,",
+   "start": 55.98,
+   "end": 56.54,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "это",
+   "start": 56.6,
+   "end": 56.78,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "правда.",
+   "start": 56.82,
+   "end": 57.22,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Но",
+   "start": 57.88,
+   "end": 58.02,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "теперь",
+   "start": 58.08,
+   "end": 58.44,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "всем",
+   "start": 58.48,
+   "end": 58.74,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "известно,",
+   "start": 58.8,
+   "end": 59.28,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "что",
+   "start": 59.48,
+   "end": 59.6,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "они",
+   "start": 59.68,
+   "end": 59.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "мои,",
+   "start": 60.04,
+   "end": 60.42,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "и",
+   "start": 60.62,
+   "end": 60.7,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "спорить",
+   "start": 60.74,
+   "end": 61.1,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "тут",
+   "start": 61.16,
+   "end": 61.38,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "нечего.",
+   "start": 61.5,
+   "end": 61.96,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Изволите",
+   "start": 62.56,
+   "end": 63.12,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "ли",
+   "start": 63.14,
+   "end": 63.24,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "видеть,",
+   "start": 63.3,
+   "end": 63.62,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "бабушка",
+   "start": 63.96,
+   "end": 64.379,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "моей",
+   "start": 64.42,
+   "end": 64.66,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "тетушки",
+   "start": 64.7,
+   "end": 65.2,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "отдала",
+   "start": 65.28,
+   "end": 65.7,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "эти",
+   "start": 65.76,
+   "end": 65.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "лужки",
+   "start": 65.94,
+   "end": 66.32,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "в",
+   "start": 66.7,
+   "end": 66.74,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "бессрочное",
+   "start": 66.78,
+   "end": 67.54,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "и",
+   "start": 67.82,
+   "end": 67.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "в",
+   "start": 67.94,
+   "end": 67.98,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "безвозмездное",
+   "start": 68.02,
+   "end": 69.02,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "пользование",
+   "start": 69.16,
+   "end": 69.74,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "крестьянам",
+   "start": 69.78,
+   "end": 70.44,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "дедушки",
+   "start": 70.52,
+   "end": 70.94,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "вашего",
+   "start": 71.0,
+   "end": 71.38,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "батюшки",
+   "start": 71.44,
+   "end": 71.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "за",
+   "start": 72.28,
+   "end": 72.36,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "то,",
+   "start": 72.42,
+   "end": 72.5,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "что",
+   "start": 72.58,
+   "end": 72.7,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "они",
+   "start": 72.76,
+   "end": 72.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "жгли",
+   "start": 73.02,
+   "end": 73.3,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "для",
+   "start": 73.34,
+   "end": 73.46,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "нее",
+   "start": 73.5,
+   "end": 73.7,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "кирпич.",
+   "start": 73.74,
+   "end": 74.18,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Крестьяне",
+   "start": 74.8,
+   "end": 75.44,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "дедушки",
+   "start": 75.5,
+   "end": 75.94,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "вашего",
+   "start": 75.98,
+   "end": 76.38,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "батюшки",
+   "start": 76.44,
+   "end": 76.98,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "пользовались",
+   "start": 77.18,
+   "end": 77.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "безвозмездно",
+   "start": 78.02,
+   "end": 79.12,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "лужками",
+   "start": 79.5,
+   "end": 80.0,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "лет",
+   "start": 80.6,
+   "end": 80.82,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "сорок",
+   "start": 81.0,
+   "end": 81.4,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "и",
+   "start": 81.92,
+   "end": 81.98,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "привыкли",
+   "start": 82.06,
+   "end": 82.56,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "считать",
+   "start": 82.6,
+   "end": 83.02,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "их",
+   "start": 83.06,
+   "end": 83.18,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "как",
+   "start": 83.24,
+   "end": 83.42,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "бы",
+   "start": 83.46,
+   "end": 83.7,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "своими.",
+   "start": 83.76,
+   "end": 84.24,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "А",
+   "start": 84.98,
+   "end": 85.02,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "потом",
+   "start": 85.1,
+   "end": 86.04,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "же,",
+   "start": 86.08,
+   "end": 86.16,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "когда",
+   "start": 86.24,
+   "end": 86.56,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "вышло",
+   "start": 86.6,
+   "end": 86.94,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "положение-",
+   "start": 87.0,
+   "end": 88.4,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Совсем",
+   "start": 88.52,
+   "end": 88.74,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "не",
+   "start": 88.76,
+   "end": 88.82,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "так,",
+   "start": 88.9,
+   "end": 89.08,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "как",
+   "start": 89.2,
+   "end": 89.32,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "вы",
+   "start": 89.36,
+   "end": 89.42,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "рассказываете.",
+   "start": 89.44,
+   "end": 90.2,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "И",
+   "start": 90.64,
+   "end": 90.68,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "мой",
+   "start": 90.74,
+   "end": 90.9,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "дедушка,",
+   "start": 90.96,
+   "end": 91.44,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "и",
+   "start": 91.82,
+   "end": 91.88,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "прадедушка",
+   "start": 91.9,
+   "end": 92.44,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "считали,",
+   "start": 92.46,
+   "end": 92.8,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "что",
+   "start": 92.88,
+   "end": 93.02,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "ихняя",
+   "start": 93.08,
+   "end": 93.34,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "земля",
+   "start": 93.38,
+   "end": 93.6,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "доходила",
+   "start": 93.64,
+   "end": 94.1,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "до",
+   "start": 94.14,
+   "end": 94.22,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "горелого",
+   "start": 94.26,
+   "end": 94.66,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "болота.",
+   "start": 94.7,
+   "end": 95.06,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Значит,",
+   "start": 95.46,
+   "end": 95.66,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "воловьи",
+   "start": 95.72,
+   "end": 96.0,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "лужки",
+   "start": 96.04,
+   "end": 96.38,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "были",
+   "start": 96.58,
+   "end": 96.8,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "наши.",
+   "start": 96.86,
+   "end": 97.22,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Что",
+   "start": 97.88,
+   "end": 98.0,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "ж",
+   "start": 98.04,
+   "end": 98.06,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "тут",
+   "start": 98.1,
+   "end": 98.2,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "спорить?",
+   "start": 98.28,
+   "end": 98.66,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Не",
+   "start": 99.0,
+   "end": 99.06,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "понимаю,",
+   "start": 99.1,
+   "end": 99.52,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "даже",
+   "start": 99.78,
+   "end": 99.94,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "досадно.",
+   "start": 99.98,
+   "end": 100.48,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Я",
+   "start": 101.3,
+   "end": 101.46,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "вам",
+   "start": 101.52,
+   "end": 101.74,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "бумагу",
+   "start": 101.86,
+   "end": 102.52,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "покажу,",
+   "start": 102.6,
+   "end": 103.14,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Наталья",
+   "start": 103.24,
+   "end": 103.78,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Степановна.",
+   "start": 103.82,
+   "end": 104.76,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Нет,",
+   "start": 105.6,
+   "end": 105.9,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "вы",
+   "start": 106.0,
+   "end": 106.08,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "просто",
+   "start": 106.12,
+   "end": 106.44,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "шутите",
+   "start": 106.52,
+   "end": 106.9,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "или",
+   "start": 106.94,
+   "end": 107.06,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "дразните",
+   "start": 107.1,
+   "end": 107.48,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "меня.",
+   "start": 107.52,
+   "end": 107.76,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Сюрприз",
+   "start": 108.0,
+   "end": 108.34,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "какой!",
+   "start": 108.38,
+   "end": 108.7,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Владеем",
+   "start": 109.18,
+   "end": 109.52,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "землей",
+   "start": 109.56,
+   "end": 109.8,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "чуть",
+   "start": 109.86,
+   "end": 109.96,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "ли",
+   "start": 109.98,
+   "end": 110.04,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "не",
+   "start": 110.08,
+   "end": 110.16,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "триста",
+   "start": 110.22,
+   "end": 110.64,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "лет,",
+   "start": 110.68,
+   "end": 110.9,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "а",
+   "start": 111.22,
+   "end": 111.26,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "вдруг",
+   "start": 111.3,
+   "end": 111.44,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "нам",
+   "start": 111.48,
+   "end": 111.6,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "заявляют,",
+   "start": 111.64,
+   "end": 112.06,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "что",
+   "start": 112.14,
+   "end": 112.26,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "земля",
+   "start": 112.3,
+   "end": 112.5,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "не",
+   "start": 112.54,
+   "end": 112.62,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "наша.",
+   "start": 112.66,
+   "end": 112.94,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Иван",
+   "start": 113.72,
+   "end": 113.96,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Васильевич,",
+   "start": 114.0,
+   "end": 114.52,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "простите,",
+   "start": 114.76,
+   "end": 115.22,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "но",
+   "start": 115.94,
+   "end": 116.0,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "я",
+   "start": 116.04,
+   "end": 116.08,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "даже",
+   "start": 116.1,
+   "end": 116.28,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "ушам",
+   "start": 116.32,
+   "end": 116.56,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "своим",
+   "start": 116.62,
+   "end": 116.82,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "не",
+   "start": 116.84,
+   "end": 116.94,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "верю.",
+   "start": 116.98,
+   "end": 117.26,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Мне",
+   "start": 118.56,
+   "end": 118.68,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "недороги",
+   "start": 118.72,
+   "end": 119.2,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "эти",
+   "start": 119.24,
+   "end": 119.38,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "лужки,",
+   "start": 119.4,
+   "end": 119.84,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "там",
+   "start": 120.04,
+   "end": 120.14,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "всего",
+   "start": 120.2,
+   "end": 120.48,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "пять",
+   "start": 120.56,
+   "end": 120.72,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "десятин,",
+   "start": 120.76,
+   "end": 121.26,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "и",
+   "start": 121.5,
+   "end": 121.56,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "стоят",
+   "start": 121.6,
+   "end": 121.86,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "они",
+   "start": 121.92,
+   "end": 122.06,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "каких-нибудь",
+   "start": 122.1,
+   "end": 122.6,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "триста",
+   "start": 122.64,
+   "end": 122.92,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "рублей.",
+   "start": 122.96,
+   "end": 123.26,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Но",
+   "start": 123.8,
+   "end": 123.86,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "меня",
+   "start": 123.9,
+   "end": 124.04,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "возмущает",
+   "start": 124.06,
+   "end": 124.48,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "несправедливость.",
+   "start": 124.5,
+   "end": 125.26,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Говорите",
+   "start": 126.32,
+   "end": 126.74,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "что",
+   "start": 126.8,
+   "end": 126.96,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "угодно,",
+   "start": 127.02,
+   "end": 127.44,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "но",
+   "start": 127.74,
+   "end": 127.8,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "несправедливости",
+   "start": 127.84,
+   "end": 128.639,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "я",
+   "start": 128.68,
+   "end": 128.74,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "терпеть",
+   "start": 128.78,
+   "end": 129.08,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "не",
+   "start": 129.1,
+   "end": 129.18,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "могу.",
+   "start": 129.22,
+   "end": 129.38,
+   "speaker": "speaker_1"
+  }
+ ]
+}

@@ -21,4 +21,5 @@ Reproducible STT benchmark harness for the "STT landscape" article. Compares loc
 - [docs/environments.md](docs/environments.md) — why there are two venvs (Python 3.12 vs 3.11) and which models live where.
 - [docs/architecture.md](docs/architecture.md) — runner registry, caches, latency metric, how to add a model.
 - [docs/deepgram.md](docs/deepgram.md) — Deepgram key/env var, registered model IDs, and the raw-body API quirk.
+- [docs/dialogues-2027.md](docs/dialogues-2027.md) — 2027 dialogue bench: WER + cpWER + DER, data sources and licences, reference adjudication rule, engines not run and why. Runner is `bench/dialogue_bench.py`, separate from `stt_landscape_bench.py`; transcripts are cached in `results/dialogues_2027/raw/`, so `score` never calls an API.
 - [docs/path-caveat.md](docs/path-caveat.md) — **read before running**: `from experiments.wer_eval import ...` in `stt_landscape_bench.py` is broken and needs patching on a fresh clone.

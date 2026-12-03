@@ -1,0 +1,513 @@
+{
+ "engine": "elevenlabs-scribe-v3",
+ "sample": "ru-dlg-01-support",
+ "elapsed_s": 2.329,
+ "text": "Служба поддержки. Меня зовут Анна. Чем могу помочь? Здравствуйте. Я жду посылку уже вторую неделю, а в отслеживании она застряла на сортировочном центре. Понимаю. Продиктуйте, пожалуйста, номер заказа. Сейчас. 472901. Спасибо. Вижу ваш заказ. Его передали курьеру в пятницу, но адрес доставки указан без номера квартиры. Ох! Квартира 112, третий подъезд. Записала. Я оформлю повторную доставку на завтра с 10:00 до 02:00. Вам подходит? Да, подходит. А можно, чтобы курьер позвонил за полчаса? Конечно, я добавлю комментарий. Что-нибудь еще? Нет, спасибо. Вы очень помогли.",
+ "diarized": true,
+ "words": [
+  {
+   "text": "Служба",
+   "start": 0.5,
+   "end": 0.8,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "поддержки.",
+   "start": 0.86,
+   "end": 1.5,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Меня",
+   "start": 1.76,
+   "end": 1.96,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "зовут",
+   "start": 2.0,
+   "end": 2.24,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Анна.",
+   "start": 2.4,
+   "end": 2.72,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Чем",
+   "start": 3.1,
+   "end": 3.24,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "могу",
+   "start": 3.28,
+   "end": 3.48,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "помочь?",
+   "start": 3.54,
+   "end": 3.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Здравствуйте.",
+   "start": 4.64,
+   "end": 5.24,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Я",
+   "start": 5.84,
+   "end": 5.92,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "жду",
+   "start": 5.98,
+   "end": 6.14,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "посылку",
+   "start": 6.18,
+   "end": 6.62,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "уже",
+   "start": 6.68,
+   "end": 6.84,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "вторую",
+   "start": 6.88,
+   "end": 7.28,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "неделю,",
+   "start": 7.32,
+   "end": 7.82,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "а",
+   "start": 8.16,
+   "end": 8.2,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "в",
+   "start": 8.24,
+   "end": 8.26,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "отслеживании",
+   "start": 8.3,
+   "end": 9.06,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "она",
+   "start": 9.12,
+   "end": 9.26,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "застряла",
+   "start": 9.3,
+   "end": 9.78,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "на",
+   "start": 9.82,
+   "end": 9.9,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "сортировочном",
+   "start": 9.94,
+   "end": 10.58,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "центре.",
+   "start": 10.68,
+   "end": 11.08,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Понимаю.",
+   "start": 11.62,
+   "end": 12.18,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Продиктуйте,",
+   "start": 12.78,
+   "end": 13.28,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "пожалуйста,",
+   "start": 13.36,
+   "end": 13.98,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "номер",
+   "start": 14.22,
+   "end": 14.46,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "заказа.",
+   "start": 14.52,
+   "end": 15.02,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Сейчас.",
+   "start": 15.92,
+   "end": 16.44,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "472901.",
+   "start": 17.06,
+   "end": 20.08,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Спасибо.",
+   "start": 21.36,
+   "end": 21.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Вижу",
+   "start": 22.56,
+   "end": 22.78,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "ваш",
+   "start": 22.82,
+   "end": 22.96,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "заказ.",
+   "start": 23.0,
+   "end": 23.46,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Его",
+   "start": 23.88,
+   "end": 24.08,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "передали",
+   "start": 24.12,
+   "end": 24.56,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "курьеру",
+   "start": 24.58,
+   "end": 24.96,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "в",
+   "start": 25.0,
+   "end": 25.02,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "пятницу,",
+   "start": 25.1,
+   "end": 25.66,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "но",
+   "start": 26.18,
+   "end": 26.42,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "адрес",
+   "start": 26.48,
+   "end": 26.76,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "доставки",
+   "start": 26.8,
+   "end": 27.4,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "указан",
+   "start": 27.46,
+   "end": 27.88,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "без",
+   "start": 27.96,
+   "end": 28.12,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "номера",
+   "start": 28.18,
+   "end": 28.48,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "квартиры.",
+   "start": 28.5,
+   "end": 29.12,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Ох!",
+   "start": 29.94,
+   "end": 30.14,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Квартира",
+   "start": 30.82,
+   "end": 31.34,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "112,",
+   "start": 31.46,
+   "end": 32.24,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "третий",
+   "start": 32.56,
+   "end": 32.82,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "подъезд.",
+   "start": 32.88,
+   "end": 33.34,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Записала.",
+   "start": 34.06,
+   "end": 34.62,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Я",
+   "start": 35.36,
+   "end": 35.44,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "оформлю",
+   "start": 35.48,
+   "end": 35.92,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "повторную",
+   "start": 35.96,
+   "end": 36.44,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "доставку",
+   "start": 36.48,
+   "end": 36.98,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "на",
+   "start": 37.02,
+   "end": 37.12,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "завтра",
+   "start": 37.2,
+   "end": 37.62,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "с",
+   "start": 37.94,
+   "end": 37.98,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "10:00",
+   "start": 38.02,
+   "end": 38.46,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "до",
+   "start": 38.52,
+   "end": 38.6,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "02:00.",
+   "start": 38.66,
+   "end": 38.98,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Вам",
+   "start": 39.4,
+   "end": 39.56,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "подходит?",
+   "start": 39.64,
+   "end": 40.1,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Да,",
+   "start": 40.76,
+   "end": 40.96,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "подходит.",
+   "start": 41.16,
+   "end": 41.62,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "А",
+   "start": 42.26,
+   "end": 42.34,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "можно,",
+   "start": 42.46,
+   "end": 42.7,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "чтобы",
+   "start": 42.78,
+   "end": 43.04,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "курьер",
+   "start": 43.08,
+   "end": 43.4,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "позвонил",
+   "start": 43.46,
+   "end": 43.88,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "за",
+   "start": 43.94,
+   "end": 44.0,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "полчаса?",
+   "start": 44.08,
+   "end": 44.62,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Конечно,",
+   "start": 45.46,
+   "end": 46.0,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "я",
+   "start": 46.32,
+   "end": 46.4,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "добавлю",
+   "start": 46.44,
+   "end": 46.82,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "комментарий.",
+   "start": 46.86,
+   "end": 47.42,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Что-нибудь",
+   "start": 47.94,
+   "end": 48.36,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "еще?",
+   "start": 48.44,
+   "end": 48.68,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Нет,",
+   "start": 49.38,
+   "end": 49.66,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "спасибо.",
+   "start": 49.96,
+   "end": 50.48,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Вы",
+   "start": 50.94,
+   "end": 51.02,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "очень",
+   "start": 51.28,
+   "end": 51.52,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "помогли.",
+   "start": 51.56,
+   "end": 52.0,
+   "speaker": "speaker_1"
+  }
+ ]
+}

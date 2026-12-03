@@ -1,0 +1,8 @@
+{
+ "engine": "mlx-whisper-large-v3-turbo",
+ "sample": "en-dlg-02-clinic",
+ "elapsed_s": 1.418,
+ "text": "Good morning, Riverside Clinic. How can I help you? Hi, I'd like to book an appointment with Dr. Patel, please. It's about a follow-up on my blood test. Of course. Can I have your date of birth? March 14th, 1987. Thank you. Dr. Patel has an opening on Thursday at 9.15 or next Monday at half past three. Thursday works better. Should I bring anything? Just your insurance card and a list of any medication you're taking. And please arrive 10 minutes early to update your forms. Will do. Thanks so much. You're welcome. See you on Thursday.",
+ "diarized": false,
+ "words": []
+}

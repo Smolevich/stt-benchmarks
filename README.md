@@ -1,4 +1,75 @@
-# STT Benchmarks — 17 Models on Live Voice, RU + EN
+# STT Benchmarks — RU + EN, voice memos and dialogues
+
+## 2027 edition: 16 engines on two-speaker dialogues, WER + diarization (Dec 2026)
+
+New set, new question: not only *what* was said, but *who* said it. 8 dialogue clips (11.5 min):
+4 synthetic two-voice dialogues rendered with ElevenLabs TTS (exact text and speaker timeline),
+and 4 clips of **real human speech** — the LibriVox multi-voice readings of Chekhov's *The
+Proposal* in Russian and in English (public domain, a different volunteer per character, stage
+directions read by a narrator). Methodology, sources, licences and what was *not* run:
+[docs/dialogues-2027.md](docs/dialogues-2027.md).
+
+### TL;DR (2027)
+
+- **Text is nearly solved on clean dialogue; speakers are not.** On real read speech 10 of 16
+  engines land within 1.7–2.9% WER. The spread is in speaker attribution: cpWER (who said what)
+  ranges from 1.7% to 39%, DER (who spoke when) from 3.8% to 86%.
+- **ElevenLabs Scribe v2 and v3 lead on both axes**: 1.7% WER, 1.7% cpWER, ~3.9% DER on real
+  speech, speaker count right on every clip. v3 is not measurably better than v2 here
+  (v3 1.0% vs v2 1.8% on Russian, 2.2% vs 1.5% on English — inside the noise).
+- **AssemblyAI is the strong second for diarization** (cpWER ≈ WER, DER 10–14%), and STT-3.7 is
+  the best English model in the set (0.7% WER) — but 5.1% on Russian.
+- **Gemini knows who is speaking but not when.** Gemini 3.8 Flash / 4 Hydrogen / 4 Carbon get
+  speaker attribution perfect (cpWER = WER, ~2%), yet their self-reported timestamps drift so
+  far that DER is 27–79%. Use them for "who said what", not for timelines.
+- **Deepgram merges similar voices**: Nova-3 found the right number of speakers on 3 of 4 clips
+  per set; its cpWER is 10.5% (real) and 20.6% (synthetic) against a plain WER of 3–4%, so most
+  of its error is words given to the wrong person.
+- **Groq's hosted Whisper dropped whole passages on Russian** (17.6–18.3% WER on real RU), while
+  the *same weights* run locally via MLX gave 3.5%. Fastest engine in the set (0.06 s per 10 s),
+  but check long Russian audio for silent gaps.
+
+| Engine | WER real RU | WER real EN | WER synthetic | cpWER real | DER real | Speakers right (real) | s / 10 s audio | $ / hour |
+|---|---|---|---|---|---|---|---|---|
+| ElevenLabs Scribe v2 | 1.8% | 1.5% | 0.0% ⚠ | **1.7%** | **3.9%** | 4/4 | 0.36 | 0.20 |
+| ElevenLabs Scribe v3 | **1.0%** | 2.2% | 1.4% ⚠ | **1.7%** | **3.8%** | 4/4 | 0.58 | 0.20 |
+| Gemini 4 Hydrogen (prompted) | 1.6% | 2.2% | 0.9% | 1.9% | 68.2% | 4/4 | 1.84 | tokens |
+| Gemini 3.8 Flash (prompted) | 2.8% | 1.7% | 0.9% | 2.2% | 79.5% | 4/4 | 1.22 | tokens |
+| Gemini 4 Carbon (prompted) | 2.4% | 2.5% | 0.9% | 2.5% | 27.2% | 4/4 | 1.41 | tokens |
+| GPT Audio mini (prompted) | 3.2% | 2.0% | 0.9% | 20.3% | 86.2% | 2/4 | 0.65 | tokens |
+| AssemblyAI STT-3.7 | 5.1% | **0.7%** | 0.9% | 2.9% | 13.5% | 4/4 | 0.86 | 0.21 |
+| Whisper large-v3-turbo (MLX, local) | 3.5% | 2.2% | 1.4% | — | — | — | 0.51 | 0 |
+| Fish Audio transcribe-1 | 3.9% | 2.0% | 0.9% | — | — | — | 0.24 | 0.36 |
+| AssemblyAI Universal-2 | 3.2% | 2.5% | 1.4% | 2.9% | 10.1% | 4/4 | 0.59 | 0.15 |
+| Parakeet TDT 0.6B v3 (MLX, local) | 5.5% | 2.0% | 1.6% | — | — | — | 0.16 | 0 |
+| Deepgram Nova-3 | 4.1% | 3.7% | 3.3% | 10.5% | 21.1% | 3/4 | 0.19 | 0.46 |
+| Voxtral Small 24B (prompted) | 7.3% | 1.5% | 2.1% | 39.1% | 43.3% | 3/4 | 0.63 | tokens |
+| Deepgram Nova-2 | 6.7% | 3.7% | 3.3% | 12.4% | 17.7% | 2/4 | 0.16 | 0.26 |
+| Whisper large-v3-turbo (Groq) | 17.6% | 2.9% | 1.4% | — | — | — | 0.06 | 0.04 |
+| Whisper large-v3 (Groq) | 18.3% | 2.9% | 0.9% | — | — | — | 0.10 | 0.111 |
+
+Sorted by WER on all real clips. ⚠ = ElevenLabs Scribe on ElevenLabs TTS (vendor self-bias).
+"—" = the engine has no diarization. Full numbers: `results/dialogues_2027/summary.csv`,
+per clip: `per_clip.csv`, raw transcripts with word timings: `results/dialogues_2027/raw/`.
+
+![WER on dialogues](plots/dialogues_wer.png)
+![Speaker attribution](plots/dialogues_diarization.png)
+![Speed vs accuracy](plots/dialogues_latency_wer.png)
+
+Reproduce:
+
+```bash
+pip install -r requirements.txt  # + parakeet-mlx for the local Parakeet row
+python bench/generate_dialogues.py        # synthetic set (ELEVENLABS_API_KEY); audio is committed
+python bench/align_references.py          # real-set speaker timeline (local, no keys)
+ELEVENLABS_API_KEY=... ASSEMBLYAI_API_KEY=... DEEPGRAM_API_KEY=... GROQ_API_KEY=... \
+FISH_AUDIO_API_KEY=... OPENROUTER_API_KEY=... python bench/dialogue_bench.py run --engines all
+python bench/dialogue_bench.py score && python bench/plot_dialogues.py
+```
+
+---
+
+## 2026 edition: 17 models on live voice memos
 
 Hands-on benchmark of 17 speech-to-text models on 20 live voice memos (10 RU + 10 EN), recorded on iPhone Voice Memos and run on a Mac mini M4 Pro. Comparing local (mlx-whisper, GigaAM, Parakeet, Moonshine, Sense Voice, T-one) against cloud (Groq Whisper Turbo, ElevenLabs Scribe v1, ElevenLabs Scribe v1 experimental, Fish Audio `transcribe-1`, Deepgram Nova-3 and Nova-2).
 
