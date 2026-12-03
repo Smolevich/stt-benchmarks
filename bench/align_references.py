@@ -27,6 +27,12 @@ ALIGN_MODEL = "mlx-community/whisper-large-v3-turbo"
 MAX_GAP_S = 0.6
 SILENCE_DB = -35
 MIN_SILENCE_S = 0.25
+LIBRIVOX_NOTES = (
+    "Real human speech: LibriVox multi-voice dramatic readings of Chekhov's 'The Proposal' (RU original and "
+    "EN translation), public domain. Each character is a different volunteer reader, stage directions are read "
+    "by a narrator. Reference text is the book, adjudicated to what was actually read (see references.json). "
+    "Speaker timeline from forced alignment of the reference text."
+)
 
 
 def norm_token(token: str) -> str:
@@ -141,6 +147,9 @@ def main() -> None:
     parser.add_argument("--references", type=Path, default=Path("samples/dialogues/real/references.json"))
     parser.add_argument("--audio-dir", type=Path, default=Path("samples/dialogues/real"))
     parser.add_argument("--manifest", type=Path, default=Path("samples/manifest_dialogues_real.json"))
+    parser.add_argument("--set-id", default="librivox_proposal_2027")
+    parser.add_argument("--group", default="real", help="summary group the clips are pooled into")
+    parser.add_argument("--notes", default=LIBRIVOX_NOTES)
     args = parser.parse_args()
 
     refs = json.loads(args.references.read_text(encoding="utf-8"))
@@ -171,9 +180,9 @@ def main() -> None:
         print(f"{clip['id']}: {len(segments)} segments, {samples[-1]['num_speakers']} speakers")
 
     manifest = {
-        "audio_set_id": "librivox_proposal_2027",
-        "notes": "Real human speech: LibriVox multi-voice dramatic readings of Chekhov's 'The Proposal' (RU original and EN translation), public domain. Each character is a different volunteer reader, stage directions are read by a narrator. Reference text is the book, adjudicated to what was actually read (see references.json). Speaker timeline from forced alignment of the reference text.",
-        "sample_defaults": {"synthetic": False},
+        "audio_set_id": args.set_id,
+        "notes": args.notes,
+        "sample_defaults": {"synthetic": False, "group": args.group},
         "samples": samples,
     }
     args.manifest.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

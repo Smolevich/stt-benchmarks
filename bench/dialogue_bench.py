@@ -27,7 +27,8 @@ sys.path.append(str(Path(__file__).resolve().parent))
 from dialogue_engines import ENGINES, Transcript, Word, build  # noqa: E402
 from wer_eval import compute_cer, compute_wer  # noqa: E402
 
-MANIFESTS = [Path("samples/manifest_dialogues_synthetic.json"), Path("samples/manifest_dialogues_real.json")]
+MANIFESTS = [Path("samples/manifest_dialogues_synthetic.json"), Path("samples/manifest_dialogues_real.json"),
+             Path("samples/manifest_dialogues_video.json")]
 OUT_DIR = Path("results/dialogues_2027")
 # Collar forgives boundary jitter around each reference turn edge; 0.25 s is the common
 # choice in diarization papers and keeps the score about who spoke, not where a word ends.
@@ -53,6 +54,7 @@ NUMBER_FORMS: list[tuple[str, list[str]]] = [
     ("forty years", ["40 years"]), ("eighteen thousand dollars", ["18000 dollars", "18000"]),
     ("eleven weeks", ["11 weeks"]), ("three months", ["3 months"]), ("third month", ["3rd month"]),
     ("three hundred years", ["300 years"]), ("doctor", ["dr"]),
+    ("one hundred million", ["100 million", "100000000"]),
     ("четыре семь два девять ноль один", ["4 7 2 9 0 1", "472901", "47 29 01", "472 901"]),
     ("сто двенадцать", ["112"]), ("третий подъезд", ["3 подъезд", "3й подъезд", "3 й подъезд"]),
     ("с десяти до двух", ["с 10 до 2", "с 10 до 14", "с 10 00 до 14 00", "с 10 00 до 2"]),
@@ -76,17 +78,22 @@ def align_number_forms(ref: str, hyp: str) -> str:
     return ref
 
 
+# Hesitation sounds: some engines keep them, transcripts and the hearing record drop them.
+# Same rule as the Whisper English normalizer, so spontaneous speech is not scored on "uh".
+FILLERS = {"um", "uh", "uhm", "hmm", "mm", "mhm", "er", "erm", "ah", "эм", "мм", "ээ"}
+
+
 def normalize(text: str) -> str:
     text = text.lower().replace("ё", "е").replace("—", " ").replace("–", " ")
     words = re.sub(r"[^\w\s-]", " ", text).replace("-", " ").split()
-    return " ".join(SPELLING.get(w, w) for w in words)
+    return " ".join(SPELLING.get(w, w) for w in words if w not in FILLERS)
 
 
-REAL_REFERENCES = Path("samples/dialogues/real/references.json")
+REFERENCE_FILES = [Path("samples/dialogues/real/references.json"), Path("samples/dialogues/video/references.json")]
 
 
 def reference_turns() -> dict[str, list[tuple[str, str]]]:
-    clips = json.loads(REAL_REFERENCES.read_text(encoding="utf-8"))["clips"]
+    clips = [c for f in REFERENCE_FILES for c in json.loads(f.read_text(encoding="utf-8"))["clips"]]
     return {c["id"]: [(speaker, text) for speaker, text in c["turns"]] for c in clips}
 
 
@@ -221,6 +228,8 @@ def score_sample(sample: dict, cached: dict) -> dict:
     row = {
         "engine": cached["engine"], "sample": sample["id"], "set": sample["set"],
         "language": sample["language"], "synthetic": bool(sample.get("synthetic")),
+        # Filmed clips are pooled apart from the read play, or they would move its headline numbers.
+        "group": sample.get("group") or ("synthetic" if sample.get("synthetic") else "real"),
         "duration_s": sample["duration_s"], "ref_words": ref_words,
         "word_errors": round(wer * ref_words), "wer_pct": round(wer * 100, 2),
         "cer_pct": round(compute_cer(ref, hyp) * 100, 2),
@@ -251,7 +260,7 @@ def summarize(rows: list[dict]) -> list[dict]:
     """Pool per (engine, set, language): WER = all word errors / all reference words, DER = duration-weighted."""
     groups: dict[tuple, list[dict]] = {}
     for row in rows:
-        kind = "synthetic" if row["synthetic"] else "real"
+        kind = row["group"]
         groups.setdefault((row["engine"], kind, row["language"]), []).append(row)
         groups.setdefault((row["engine"], kind, "all"), []).append(row)
     summary = []

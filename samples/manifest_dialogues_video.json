@@ -1,0 +1,40 @@
+{
+  "audio_set_id": "senate_hearing_video_2027",
+  "notes": "Filmed speech, speaker on camera: U.S. Senate Judiciary subcommittee hearing on AI oversight, 16 May 2023, committee video feed (U.S. Government work, public domain). Reference text is the official hearing record S. Hrg. 118-37, adjudicated to what was said (see samples/dialogues/video/references.json). Speaker timeline from forced alignment of the reference text.",
+  "sample_defaults": {
+    "synthetic": false,
+    "group": "video"
+  },
+  "samples": [
+    {
+      "id": "en-video-01-hearing-rules",
+      "language": "en",
+      "path": "samples/dialogues/video/en-video-01-hearing-rules.mp3",
+      "rttm": "samples/dialogues/video/en-video-01-hearing-rules.rttm",
+      "num_speakers": 3,
+      "text": "We need to define the highest-risk uses of AI. Is there anything else? And then, of course, requiring things like impact assessments and transparency, requiring companies to show their work, protecting data that's used to train AI in the first place, as well. Professor Marcus, if you could be specific. This is your shot, man. Talk in plain English and tell me what, if any, rules we ought to implement. And please don't just use concepts. I'm looking for specificity. Number one, a safety review like we use with the FDA prior to widespread deployment. If you're going to introduce something to one hundred million people, somebody has to have their eyeballs on it. There you go. Okay. That's a good one. Number I'm not sure I agree with it, but that's a good one. What else? You didn't ask for three that you would agree with.",
+      "duration_s": 55.4,
+      "source_audio": "https://www.senate.gov/isvp/?comm=judiciary&type=arch&filename=judiciary051623",
+      "source_offset_s": [
+        6942.8,
+        6998.2
+      ],
+      "license": "Public domain (U.S. Government work, 17 U.S.C. 105)"
+    },
+    {
+      "id": "en-video-02-hearing-current-job",
+      "language": "en",
+      "path": "samples/dialogues/video/en-video-02-hearing-current-job.mp3",
+      "rttm": "samples/dialogues/video/en-video-02-hearing-current-job.rttm",
+      "num_speakers": 2,
+      "text": "Can you send me that information? We will do that. Would you be qualified to, to, to, if we promulgated those rules, to administer those rules? I love my current job. Cool. Are there people out there that would be qualified? We'd be happy to send you recommendations for people out there, yes. Okay. You make a lot of money, do you? I make, no. I'm paid enough for health insurance. I have no equity in OpenAI. Really? Yeah. That's interesting. You need a lawyer. I need a what? You need a lawyer or an agent. I, I'm doing this because I love it.",
+      "duration_s": 36.4,
+      "source_audio": "https://www.senate.gov/isvp/?comm=judiciary&type=arch&filename=judiciary051623",
+      "source_offset_s": [
+        7092.8,
+        7129.2
+      ],
+      "license": "Public domain (U.S. Government work, 17 U.S.C. 105)"
+    }
+  ]
+}

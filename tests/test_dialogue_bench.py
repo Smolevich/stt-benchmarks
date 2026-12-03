@@ -55,3 +55,17 @@ def test_long_pause_inside_a_turn_splits_the_segment():
     aligned = [{"start": 0.0, "end": 0.5}, {"start": 2.0, "end": 2.5}]
     segments = turn_segments([["A", "one two"]], aligned)
     assert [(s["start"], s["end"]) for s in segments] == [(0.0, 0.5), (2.0, 2.5)]
+
+
+def test_hesitation_sounds_are_not_scored():
+    # Spontaneous speech: the hearing record drops "um/uh", engines keep them.
+    assert normalize("Um, would you be qualified, uh, to") == normalize("Would you be qualified to")
+
+
+def test_filmed_clips_are_pooled_apart_from_read_speech():
+    from bench.dialogue_bench import summarize
+    base = {"engine": "elevenlabs-scribe-v3", "language": "en", "synthetic": False, "duration_s": 10.0,
+            "ref_words": 10, "cer_pct": 0.0, "elapsed_s": 1.0, "cpwer_pct": None, "der_pct": None}
+    rows = [{**base, "group": "real", "word_errors": 0}, {**base, "group": "video", "word_errors": 5}]
+    real = [r for r in summarize(rows) if r["data"] == "real" and r["language"] == "all"]
+    assert real[0]["wer_pct"] == 0.0

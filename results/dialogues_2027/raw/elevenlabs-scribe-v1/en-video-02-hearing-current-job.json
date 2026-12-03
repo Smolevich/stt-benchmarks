@@ -1,0 +1,657 @@
+{
+ "engine": "elevenlabs-scribe-v1",
+ "sample": "en-video-02-hearing-current-job",
+ "elapsed_s": 1.523,
+ "text": "Can you send me that information? We will do that. Um, would you be qualified to, uh, to, to, uh, if we promulgated those rules, to administer those rules? I love my current job. Cool. Are there people out there that would be qualified? We'd be happy to send you recommendations for people out there, yes. Okay. You make a lot of money, do you? I make... No. Uh, I'm paid enough for health insurance. I have no equity in OpenAI. Really? Yeah. That's interesting. You need a lawyer. I need a what? You need a lawyer or an agent. I, I'm doing this because I love it.",
+ "diarized": true,
+ "words": [
+  {
+   "text": "Can",
+   "start": 0.62,
+   "end": 0.76,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "you",
+   "start": 0.8,
+   "end": 0.88,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "send",
+   "start": 0.96,
+   "end": 1.14,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "me",
+   "start": 1.18,
+   "end": 1.36,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "that",
+   "start": 1.6,
+   "end": 1.74,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "information?",
+   "start": 1.78,
+   "end": 2.32,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "We",
+   "start": 2.4,
+   "end": 2.46,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "will",
+   "start": 2.48,
+   "end": 2.58,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "do",
+   "start": 2.62,
+   "end": 2.7,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "that.",
+   "start": 2.74,
+   "end": 2.92,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Um,",
+   "start": 3.84,
+   "end": 4.059,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "would",
+   "start": 4.74,
+   "end": 4.88,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "you",
+   "start": 4.92,
+   "end": 5.0,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "be",
+   "start": 5.06,
+   "end": 5.16,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "qualified",
+   "start": 5.22,
+   "end": 5.94,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "to,",
+   "start": 6.9,
+   "end": 7.16,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "uh,",
+   "start": 7.26,
+   "end": 7.38,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "to,",
+   "start": 7.92,
+   "end": 8.039,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "to,",
+   "start": 8.22,
+   "end": 8.46,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "uh,",
+   "start": 8.52,
+   "end": 8.64,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "if",
+   "start": 9.3,
+   "end": 9.38,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "we",
+   "start": 9.44,
+   "end": 9.54,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "promulgated",
+   "start": 9.6,
+   "end": 10.18,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "those",
+   "start": 10.24,
+   "end": 10.46,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "rules,",
+   "start": 10.56,
+   "end": 10.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "to",
+   "start": 11.0,
+   "end": 11.08,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "administer",
+   "start": 11.12,
+   "end": 11.62,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "those",
+   "start": 11.66,
+   "end": 11.88,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "rules?",
+   "start": 11.98,
+   "end": 12.26,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "I",
+   "start": 12.48,
+   "end": 12.54,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "love",
+   "start": 12.6,
+   "end": 12.74,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "my",
+   "start": 12.78,
+   "end": 12.86,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "current",
+   "start": 12.92,
+   "end": 13.12,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "job.",
+   "start": 13.2,
+   "end": 13.46,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Cool.",
+   "start": 16.0,
+   "end": 16.18,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Are",
+   "start": 16.36,
+   "end": 16.46,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "there",
+   "start": 16.48,
+   "end": 16.6,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "people",
+   "start": 16.66,
+   "end": 16.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "out",
+   "start": 17.02,
+   "end": 17.16,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "there",
+   "start": 17.2,
+   "end": 17.44,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "that",
+   "start": 17.48,
+   "end": 17.6,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "would",
+   "start": 17.66,
+   "end": 17.78,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "be",
+   "start": 17.82,
+   "end": 17.9,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "qualified?",
+   "start": 17.96,
+   "end": 18.16,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "We'd",
+   "start": 18.2,
+   "end": 18.34,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "be",
+   "start": 18.38,
+   "end": 18.48,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "happy",
+   "start": 18.54,
+   "end": 18.74,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "to",
+   "start": 18.78,
+   "end": 18.86,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "send",
+   "start": 18.9,
+   "end": 19.04,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "you",
+   "start": 19.06,
+   "end": 19.12,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "recommendations",
+   "start": 19.16,
+   "end": 19.74,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "for",
+   "start": 19.78,
+   "end": 19.86,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "people",
+   "start": 19.92,
+   "end": 20.1,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "out",
+   "start": 20.14,
+   "end": 20.24,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "there,",
+   "start": 20.28,
+   "end": 20.4,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "yes.",
+   "start": 20.5,
+   "end": 20.76,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Okay.",
+   "start": 21.18,
+   "end": 21.4,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "You",
+   "start": 22.68,
+   "end": 22.74,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "make",
+   "start": 22.78,
+   "end": 22.92,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "a",
+   "start": 22.98,
+   "end": 23.02,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "lot",
+   "start": 23.06,
+   "end": 23.14,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "of",
+   "start": 23.18,
+   "end": 23.22,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "money,",
+   "start": 23.28,
+   "end": 23.48,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "do",
+   "start": 23.56,
+   "end": 23.66,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "you?",
+   "start": 23.74,
+   "end": 23.84,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "I",
+   "start": 24.34,
+   "end": 24.38,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "make...",
+   "start": 24.44,
+   "end": 24.6,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "No.",
+   "start": 24.72,
+   "end": 24.82,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Uh,",
+   "start": 25.28,
+   "end": 25.34,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "I'm",
+   "start": 25.48,
+   "end": 25.72,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "paid",
+   "start": 25.78,
+   "end": 25.9,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "enough",
+   "start": 25.96,
+   "end": 26.1,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "for",
+   "start": 26.14,
+   "end": 26.22,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "health",
+   "start": 26.24,
+   "end": 26.36,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "insurance.",
+   "start": 26.38,
+   "end": 26.68,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "I",
+   "start": 26.76,
+   "end": 26.76,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "have",
+   "start": 26.78,
+   "end": 26.84,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "no",
+   "start": 26.88,
+   "end": 26.94,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "equity",
+   "start": 27.0,
+   "end": 27.2,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "in",
+   "start": 27.22,
+   "end": 27.26,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "OpenAI.",
+   "start": 27.3,
+   "end": 27.68,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "Really?",
+   "start": 28.06,
+   "end": 28.3,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "Yeah.",
+   "start": 28.46,
+   "end": 28.52,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "That's",
+   "start": 28.56,
+   "end": 28.68,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "interesting.",
+   "start": 28.76,
+   "end": 29.3,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "You",
+   "start": 29.82,
+   "end": 29.88,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "need",
+   "start": 29.92,
+   "end": 30.04,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "a",
+   "start": 30.08,
+   "end": 30.12,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "lawyer.",
+   "start": 30.2,
+   "end": 30.56,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "I",
+   "start": 31.24,
+   "end": 31.28,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "need",
+   "start": 31.32,
+   "end": 31.4,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "a",
+   "start": 31.44,
+   "end": 31.46,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "what?",
+   "start": 31.5,
+   "end": 31.68,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "You",
+   "start": 32.28,
+   "end": 32.32,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "need",
+   "start": 32.4,
+   "end": 32.54,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "a",
+   "start": 32.58,
+   "end": 32.6,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "lawyer",
+   "start": 32.68,
+   "end": 33.06,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "or",
+   "start": 33.12,
+   "end": 33.2,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "an",
+   "start": 33.24,
+   "end": 33.34,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "agent.",
+   "start": 33.44,
+   "end": 33.82,
+   "speaker": "speaker_0"
+  },
+  {
+   "text": "I,",
+   "start": 33.98,
+   "end": 34.08,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "I'm",
+   "start": 34.26,
+   "end": 34.38,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "doing",
+   "start": 34.42,
+   "end": 34.56,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "this",
+   "start": 34.6,
+   "end": 34.72,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "because",
+   "start": 34.74,
+   "end": 34.86,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "I",
+   "start": 34.94,
+   "end": 34.98,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "love",
+   "start": 35.0,
+   "end": 35.12,
+   "speaker": "speaker_1"
+  },
+  {
+   "text": "it.",
+   "start": 35.16,
+   "end": 35.32,
+   "speaker": "speaker_1"
+  }
+ ]
+}

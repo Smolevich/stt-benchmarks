@@ -1,0 +1,909 @@
+{
+ "engine": "gemini-4-carbon",
+ "sample": "en-video-01-hearing-rules",
+ "elapsed_s": 9.473,
+ "text": "We need to define the highest risk uses of AI. Is there anything else? Um and then, of course, uh requiring things like impact assessments and transparency, requiring companies to show their work, um protecting data that's used to train AI in the first place, as well. All right. Professor Marcus, if you could be specific. This is your shot, man. Talk in plain English and tell me what if any rules we ought to implement. And please don't just use concepts. I'm looking for specificity. Number one: a safety review like we use with the FDA prior to widespread deployment. You going to uh introduce something to 100 million people, somebody has to have their eyeballs on it. There you go. Okay, that's a good one. Not sure I agree with it, but that's a good one. What else? You didn't ask for three that you would agree with.",
+ "diarized": true,
+ "words": [
+  {
+   "text": "We",
+   "start": 0.4,
+   "end": 0.65,
+   "speaker": "S1"
+  },
+  {
+   "text": "need",
+   "start": 0.65,
+   "end": 0.9,
+   "speaker": "S1"
+  },
+  {
+   "text": "to",
+   "start": 0.9,
+   "end": 1.15,
+   "speaker": "S1"
+  },
+  {
+   "text": "define",
+   "start": 1.15,
+   "end": 1.4,
+   "speaker": "S1"
+  },
+  {
+   "text": "the",
+   "start": 1.4,
+   "end": 1.65,
+   "speaker": "S1"
+  },
+  {
+   "text": "highest",
+   "start": 1.65,
+   "end": 1.9,
+   "speaker": "S1"
+  },
+  {
+   "text": "risk",
+   "start": 1.9,
+   "end": 2.15,
+   "speaker": "S1"
+  },
+  {
+   "text": "uses",
+   "start": 2.15,
+   "end": 2.4,
+   "speaker": "S1"
+  },
+  {
+   "text": "of",
+   "start": 2.4,
+   "end": 2.65,
+   "speaker": "S1"
+  },
+  {
+   "text": "AI.",
+   "start": 2.65,
+   "end": 2.9,
+   "speaker": "S1"
+  },
+  {
+   "text": "Is",
+   "start": 2.4,
+   "end": 2.725,
+   "speaker": "S2"
+  },
+  {
+   "text": "there",
+   "start": 2.725,
+   "end": 3.05,
+   "speaker": "S2"
+  },
+  {
+   "text": "anything",
+   "start": 3.05,
+   "end": 3.375,
+   "speaker": "S2"
+  },
+  {
+   "text": "else?",
+   "start": 3.375,
+   "end": 3.7,
+   "speaker": "S2"
+  },
+  {
+   "text": "Um",
+   "start": 4.7,
+   "end": 5.166666666666667,
+   "speaker": "S1"
+  },
+  {
+   "text": "and",
+   "start": 5.166666666666667,
+   "end": 5.633333333333334,
+   "speaker": "S1"
+  },
+  {
+   "text": "then,",
+   "start": 5.633333333333334,
+   "end": 6.1000000000000005,
+   "speaker": "S1"
+  },
+  {
+   "text": "of",
+   "start": 6.1000000000000005,
+   "end": 6.566666666666667,
+   "speaker": "S1"
+  },
+  {
+   "text": "course,",
+   "start": 6.566666666666667,
+   "end": 7.033333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "uh",
+   "start": 7.033333333333333,
+   "end": 7.5,
+   "speaker": "S1"
+  },
+  {
+   "text": "requiring",
+   "start": 7.5,
+   "end": 7.966666666666667,
+   "speaker": "S1"
+  },
+  {
+   "text": "things",
+   "start": 7.966666666666667,
+   "end": 8.433333333333334,
+   "speaker": "S1"
+  },
+  {
+   "text": "like",
+   "start": 8.433333333333334,
+   "end": 8.9,
+   "speaker": "S1"
+  },
+  {
+   "text": "impact",
+   "start": 8.9,
+   "end": 9.366666666666667,
+   "speaker": "S1"
+  },
+  {
+   "text": "assessments",
+   "start": 9.366666666666667,
+   "end": 9.833333333333334,
+   "speaker": "S1"
+  },
+  {
+   "text": "and",
+   "start": 9.833333333333334,
+   "end": 10.3,
+   "speaker": "S1"
+  },
+  {
+   "text": "transparency,",
+   "start": 10.3,
+   "end": 10.766666666666667,
+   "speaker": "S1"
+  },
+  {
+   "text": "requiring",
+   "start": 10.766666666666667,
+   "end": 11.233333333333334,
+   "speaker": "S1"
+  },
+  {
+   "text": "companies",
+   "start": 11.233333333333334,
+   "end": 11.700000000000001,
+   "speaker": "S1"
+  },
+  {
+   "text": "to",
+   "start": 11.700000000000001,
+   "end": 12.166666666666668,
+   "speaker": "S1"
+  },
+  {
+   "text": "show",
+   "start": 12.166666666666668,
+   "end": 12.633333333333335,
+   "speaker": "S1"
+  },
+  {
+   "text": "their",
+   "start": 12.633333333333335,
+   "end": 13.100000000000001,
+   "speaker": "S1"
+  },
+  {
+   "text": "work,",
+   "start": 13.100000000000001,
+   "end": 13.566666666666666,
+   "speaker": "S1"
+  },
+  {
+   "text": "um",
+   "start": 13.566666666666666,
+   "end": 14.033333333333335,
+   "speaker": "S1"
+  },
+  {
+   "text": "protecting",
+   "start": 14.033333333333335,
+   "end": 14.5,
+   "speaker": "S1"
+  },
+  {
+   "text": "data",
+   "start": 14.5,
+   "end": 14.966666666666669,
+   "speaker": "S1"
+  },
+  {
+   "text": "that's",
+   "start": 14.966666666666669,
+   "end": 15.433333333333334,
+   "speaker": "S1"
+  },
+  {
+   "text": "used",
+   "start": 15.433333333333334,
+   "end": 15.900000000000002,
+   "speaker": "S1"
+  },
+  {
+   "text": "to",
+   "start": 15.900000000000002,
+   "end": 16.366666666666667,
+   "speaker": "S1"
+  },
+  {
+   "text": "train",
+   "start": 16.366666666666667,
+   "end": 16.833333333333336,
+   "speaker": "S1"
+  },
+  {
+   "text": "AI",
+   "start": 16.833333333333336,
+   "end": 17.3,
+   "speaker": "S1"
+  },
+  {
+   "text": "in",
+   "start": 17.3,
+   "end": 17.76666666666667,
+   "speaker": "S1"
+  },
+  {
+   "text": "the",
+   "start": 17.76666666666667,
+   "end": 18.233333333333334,
+   "speaker": "S1"
+  },
+  {
+   "text": "first",
+   "start": 18.233333333333334,
+   "end": 18.700000000000003,
+   "speaker": "S1"
+  },
+  {
+   "text": "place,",
+   "start": 18.700000000000003,
+   "end": 19.166666666666668,
+   "speaker": "S1"
+  },
+  {
+   "text": "as",
+   "start": 19.166666666666668,
+   "end": 19.633333333333336,
+   "speaker": "S1"
+  },
+  {
+   "text": "well.",
+   "start": 19.633333333333336,
+   "end": 20.1,
+   "speaker": "S1"
+  },
+  {
+   "text": "All",
+   "start": 19.6,
+   "end": 20.025641025641026,
+   "speaker": "S2"
+  },
+  {
+   "text": "right.",
+   "start": 20.025641025641026,
+   "end": 20.451282051282053,
+   "speaker": "S2"
+  },
+  {
+   "text": "Professor",
+   "start": 20.451282051282053,
+   "end": 20.876923076923077,
+   "speaker": "S2"
+  },
+  {
+   "text": "Marcus,",
+   "start": 20.876923076923077,
+   "end": 21.302564102564105,
+   "speaker": "S2"
+  },
+  {
+   "text": "if",
+   "start": 21.302564102564105,
+   "end": 21.72820512820513,
+   "speaker": "S2"
+  },
+  {
+   "text": "you",
+   "start": 21.72820512820513,
+   "end": 22.153846153846157,
+   "speaker": "S2"
+  },
+  {
+   "text": "could",
+   "start": 22.153846153846157,
+   "end": 22.57948717948718,
+   "speaker": "S2"
+  },
+  {
+   "text": "be",
+   "start": 22.57948717948718,
+   "end": 23.00512820512821,
+   "speaker": "S2"
+  },
+  {
+   "text": "specific.",
+   "start": 23.00512820512821,
+   "end": 23.430769230769233,
+   "speaker": "S2"
+  },
+  {
+   "text": "This",
+   "start": 23.430769230769233,
+   "end": 23.856410256410257,
+   "speaker": "S2"
+  },
+  {
+   "text": "is",
+   "start": 23.856410256410257,
+   "end": 24.282051282051285,
+   "speaker": "S2"
+  },
+  {
+   "text": "your",
+   "start": 24.282051282051285,
+   "end": 24.70769230769231,
+   "speaker": "S2"
+  },
+  {
+   "text": "shot,",
+   "start": 24.70769230769231,
+   "end": 25.133333333333336,
+   "speaker": "S2"
+  },
+  {
+   "text": "man.",
+   "start": 25.133333333333336,
+   "end": 25.55897435897436,
+   "speaker": "S2"
+  },
+  {
+   "text": "Talk",
+   "start": 25.55897435897436,
+   "end": 25.984615384615388,
+   "speaker": "S2"
+  },
+  {
+   "text": "in",
+   "start": 25.984615384615388,
+   "end": 26.410256410256412,
+   "speaker": "S2"
+  },
+  {
+   "text": "plain",
+   "start": 26.410256410256412,
+   "end": 26.835897435897436,
+   "speaker": "S2"
+  },
+  {
+   "text": "English",
+   "start": 26.835897435897436,
+   "end": 27.261538461538464,
+   "speaker": "S2"
+  },
+  {
+   "text": "and",
+   "start": 27.261538461538464,
+   "end": 27.687179487179492,
+   "speaker": "S2"
+  },
+  {
+   "text": "tell",
+   "start": 27.687179487179492,
+   "end": 28.112820512820516,
+   "speaker": "S2"
+  },
+  {
+   "text": "me",
+   "start": 28.112820512820516,
+   "end": 28.53846153846154,
+   "speaker": "S2"
+  },
+  {
+   "text": "what",
+   "start": 28.53846153846154,
+   "end": 28.964102564102568,
+   "speaker": "S2"
+  },
+  {
+   "text": "if",
+   "start": 28.964102564102568,
+   "end": 29.389743589743592,
+   "speaker": "S2"
+  },
+  {
+   "text": "any",
+   "start": 29.389743589743592,
+   "end": 29.815384615384616,
+   "speaker": "S2"
+  },
+  {
+   "text": "rules",
+   "start": 29.815384615384616,
+   "end": 30.241025641025644,
+   "speaker": "S2"
+  },
+  {
+   "text": "we",
+   "start": 30.241025641025644,
+   "end": 30.66666666666667,
+   "speaker": "S2"
+  },
+  {
+   "text": "ought",
+   "start": 30.66666666666667,
+   "end": 31.092307692307696,
+   "speaker": "S2"
+  },
+  {
+   "text": "to",
+   "start": 31.092307692307696,
+   "end": 31.51794871794872,
+   "speaker": "S2"
+  },
+  {
+   "text": "implement.",
+   "start": 31.51794871794872,
+   "end": 31.943589743589747,
+   "speaker": "S2"
+  },
+  {
+   "text": "And",
+   "start": 31.943589743589747,
+   "end": 32.36923076923077,
+   "speaker": "S2"
+  },
+  {
+   "text": "please",
+   "start": 32.36923076923077,
+   "end": 32.794871794871796,
+   "speaker": "S2"
+  },
+  {
+   "text": "don't",
+   "start": 32.794871794871796,
+   "end": 33.22051282051282,
+   "speaker": "S2"
+  },
+  {
+   "text": "just",
+   "start": 33.22051282051282,
+   "end": 33.64615384615385,
+   "speaker": "S2"
+  },
+  {
+   "text": "use",
+   "start": 33.64615384615385,
+   "end": 34.07179487179488,
+   "speaker": "S2"
+  },
+  {
+   "text": "concepts.",
+   "start": 34.07179487179488,
+   "end": 34.4974358974359,
+   "speaker": "S2"
+  },
+  {
+   "text": "I'm",
+   "start": 34.4974358974359,
+   "end": 34.92307692307693,
+   "speaker": "S2"
+  },
+  {
+   "text": "looking",
+   "start": 34.92307692307693,
+   "end": 35.34871794871795,
+   "speaker": "S2"
+  },
+  {
+   "text": "for",
+   "start": 35.34871794871795,
+   "end": 35.774358974358975,
+   "speaker": "S2"
+  },
+  {
+   "text": "specificity.",
+   "start": 35.774358974358975,
+   "end": 36.2,
+   "speaker": "S2"
+  },
+  {
+   "text": "Number",
+   "start": 36.5,
+   "end": 36.84848484848485,
+   "speaker": "S3"
+  },
+  {
+   "text": "one:",
+   "start": 36.84848484848485,
+   "end": 37.196969696969695,
+   "speaker": "S3"
+  },
+  {
+   "text": "a",
+   "start": 37.196969696969695,
+   "end": 37.54545454545455,
+   "speaker": "S3"
+  },
+  {
+   "text": "safety",
+   "start": 37.54545454545455,
+   "end": 37.89393939393939,
+   "speaker": "S3"
+  },
+  {
+   "text": "review",
+   "start": 37.89393939393939,
+   "end": 38.24242424242424,
+   "speaker": "S3"
+  },
+  {
+   "text": "like",
+   "start": 38.24242424242424,
+   "end": 38.59090909090909,
+   "speaker": "S3"
+  },
+  {
+   "text": "we",
+   "start": 38.59090909090909,
+   "end": 38.93939393939394,
+   "speaker": "S3"
+  },
+  {
+   "text": "use",
+   "start": 38.93939393939394,
+   "end": 39.28787878787879,
+   "speaker": "S3"
+  },
+  {
+   "text": "with",
+   "start": 39.28787878787879,
+   "end": 39.63636363636364,
+   "speaker": "S3"
+  },
+  {
+   "text": "the",
+   "start": 39.63636363636364,
+   "end": 39.984848484848484,
+   "speaker": "S3"
+  },
+  {
+   "text": "FDA",
+   "start": 39.984848484848484,
+   "end": 40.333333333333336,
+   "speaker": "S3"
+  },
+  {
+   "text": "prior",
+   "start": 40.333333333333336,
+   "end": 40.68181818181818,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 40.68181818181818,
+   "end": 41.03030303030303,
+   "speaker": "S3"
+  },
+  {
+   "text": "widespread",
+   "start": 41.03030303030303,
+   "end": 41.378787878787875,
+   "speaker": "S3"
+  },
+  {
+   "text": "deployment.",
+   "start": 41.378787878787875,
+   "end": 41.72727272727273,
+   "speaker": "S3"
+  },
+  {
+   "text": "You",
+   "start": 41.72727272727273,
+   "end": 42.07575757575758,
+   "speaker": "S3"
+  },
+  {
+   "text": "going",
+   "start": 42.07575757575758,
+   "end": 42.42424242424242,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 42.42424242424242,
+   "end": 42.77272727272727,
+   "speaker": "S3"
+  },
+  {
+   "text": "uh",
+   "start": 42.77272727272727,
+   "end": 43.121212121212125,
+   "speaker": "S3"
+  },
+  {
+   "text": "introduce",
+   "start": 43.121212121212125,
+   "end": 43.46969696969697,
+   "speaker": "S3"
+  },
+  {
+   "text": "something",
+   "start": 43.46969696969697,
+   "end": 43.81818181818182,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 43.81818181818182,
+   "end": 44.166666666666664,
+   "speaker": "S3"
+  },
+  {
+   "text": "100",
+   "start": 44.166666666666664,
+   "end": 44.515151515151516,
+   "speaker": "S3"
+  },
+  {
+   "text": "million",
+   "start": 44.515151515151516,
+   "end": 44.86363636363636,
+   "speaker": "S3"
+  },
+  {
+   "text": "people,",
+   "start": 44.86363636363636,
+   "end": 45.21212121212121,
+   "speaker": "S3"
+  },
+  {
+   "text": "somebody",
+   "start": 45.21212121212121,
+   "end": 45.56060606060606,
+   "speaker": "S3"
+  },
+  {
+   "text": "has",
+   "start": 45.56060606060606,
+   "end": 45.90909090909091,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 45.90909090909091,
+   "end": 46.25757575757576,
+   "speaker": "S3"
+  },
+  {
+   "text": "have",
+   "start": 46.25757575757576,
+   "end": 46.60606060606061,
+   "speaker": "S3"
+  },
+  {
+   "text": "their",
+   "start": 46.60606060606061,
+   "end": 46.95454545454545,
+   "speaker": "S3"
+  },
+  {
+   "text": "eyeballs",
+   "start": 46.95454545454545,
+   "end": 47.303030303030305,
+   "speaker": "S3"
+  },
+  {
+   "text": "on",
+   "start": 47.303030303030305,
+   "end": 47.651515151515156,
+   "speaker": "S3"
+  },
+  {
+   "text": "it.",
+   "start": 47.651515151515156,
+   "end": 48.0,
+   "speaker": "S3"
+  },
+  {
+   "text": "There",
+   "start": 48.3,
+   "end": 48.55714285714286,
+   "speaker": "S2"
+  },
+  {
+   "text": "you",
+   "start": 48.55714285714286,
+   "end": 48.81428571428571,
+   "speaker": "S2"
+  },
+  {
+   "text": "go.",
+   "start": 48.81428571428571,
+   "end": 49.07142857142857,
+   "speaker": "S2"
+  },
+  {
+   "text": "Okay,",
+   "start": 49.07142857142857,
+   "end": 49.32857142857143,
+   "speaker": "S2"
+  },
+  {
+   "text": "that's",
+   "start": 49.32857142857143,
+   "end": 49.58571428571428,
+   "speaker": "S2"
+  },
+  {
+   "text": "a",
+   "start": 49.58571428571428,
+   "end": 49.84285714285714,
+   "speaker": "S2"
+  },
+  {
+   "text": "good",
+   "start": 49.84285714285714,
+   "end": 50.1,
+   "speaker": "S2"
+  },
+  {
+   "text": "one.",
+   "start": 50.1,
+   "end": 50.357142857142854,
+   "speaker": "S2"
+  },
+  {
+   "text": "Not",
+   "start": 50.357142857142854,
+   "end": 50.614285714285714,
+   "speaker": "S2"
+  },
+  {
+   "text": "sure",
+   "start": 50.614285714285714,
+   "end": 50.871428571428574,
+   "speaker": "S2"
+  },
+  {
+   "text": "I",
+   "start": 50.871428571428574,
+   "end": 51.128571428571426,
+   "speaker": "S2"
+  },
+  {
+   "text": "agree",
+   "start": 51.128571428571426,
+   "end": 51.385714285714286,
+   "speaker": "S2"
+  },
+  {
+   "text": "with",
+   "start": 51.385714285714286,
+   "end": 51.642857142857146,
+   "speaker": "S2"
+  },
+  {
+   "text": "it,",
+   "start": 51.642857142857146,
+   "end": 51.9,
+   "speaker": "S2"
+  },
+  {
+   "text": "but",
+   "start": 51.9,
+   "end": 52.15714285714286,
+   "speaker": "S2"
+  },
+  {
+   "text": "that's",
+   "start": 52.15714285714286,
+   "end": 52.41428571428572,
+   "speaker": "S2"
+  },
+  {
+   "text": "a",
+   "start": 52.41428571428572,
+   "end": 52.67142857142857,
+   "speaker": "S2"
+  },
+  {
+   "text": "good",
+   "start": 52.67142857142857,
+   "end": 52.92857142857143,
+   "speaker": "S2"
+  },
+  {
+   "text": "one.",
+   "start": 52.92857142857143,
+   "end": 53.18571428571429,
+   "speaker": "S2"
+  },
+  {
+   "text": "What",
+   "start": 53.18571428571429,
+   "end": 53.44285714285714,
+   "speaker": "S2"
+  },
+  {
+   "text": "else?",
+   "start": 53.44285714285714,
+   "end": 53.7,
+   "speaker": "S2"
+  },
+  {
+   "text": "You",
+   "start": 53.7,
+   "end": 53.89,
+   "speaker": "S3"
+  },
+  {
+   "text": "didn't",
+   "start": 53.89,
+   "end": 54.080000000000005,
+   "speaker": "S3"
+  },
+  {
+   "text": "ask",
+   "start": 54.080000000000005,
+   "end": 54.27,
+   "speaker": "S3"
+  },
+  {
+   "text": "for",
+   "start": 54.27,
+   "end": 54.46,
+   "speaker": "S3"
+  },
+  {
+   "text": "three",
+   "start": 54.46,
+   "end": 54.650000000000006,
+   "speaker": "S3"
+  },
+  {
+   "text": "that",
+   "start": 54.650000000000006,
+   "end": 54.84,
+   "speaker": "S3"
+  },
+  {
+   "text": "you",
+   "start": 54.84,
+   "end": 55.03,
+   "speaker": "S3"
+  },
+  {
+   "text": "would",
+   "start": 55.03,
+   "end": 55.22,
+   "speaker": "S3"
+  },
+  {
+   "text": "agree",
+   "start": 55.22,
+   "end": 55.410000000000004,
+   "speaker": "S3"
+  },
+  {
+   "text": "with.",
+   "start": 55.410000000000004,
+   "end": 55.6,
+   "speaker": "S3"
+  }
+ ]
+}

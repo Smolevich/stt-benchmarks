@@ -34,6 +34,22 @@ there is no verified transcript of them — only machine subtitles. A benchmark 
 an engine's own output would grade engines against each other, not against the truth. A
 published play read aloud gives real human voices *and* an authoritative text.
 
+**Filmed set (added 04.12.2026).** Two clips (55 s and 36 s) from the U.S. Senate Judiciary
+subcommittee hearing *Oversight of A.I.: Rules for Artificial Intelligence* (16 May 2023):
+Senator Kennedy questioning Christina Montgomery, Gary Marcus and Sam Altman. Spontaneous speech
+with interruptions, laughter and room microphones, and every speaker is on camera with a name
+plate — which is why it was picked: a reader can *see* who is talking while the engines' speaker
+tracks play. Video: the committee's own feed
+([senate.gov ISVP](https://www.senate.gov/isvp/?comm=judiciary&type=arch&filename=judiciary051623),
+offsets 6942.8–6998.2 s and 7092.8–7129.2 s), a work of the U.S. Government (17 U.S.C. 105,
+public domain; not the C-SPAN copy). Reference: the official hearing record
+[S. Hrg. 118-37](https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm),
+same 3-of-5 adjudication rule — 7 changes, all false starts and repetitions the stenographer
+smoothed out ("to, to, to", "I make, no", "Cool"), listed in `samples/dialogues/video/references.json`.
+Speaker timeline: same alignment as the real set (`bench/align_references.py --group video`).
+Scored as its own group (`data = video`) so it does not move the read-speech numbers. Two clips
+are an illustration, not a ranking.
+
 **Reference adjudication.** Readers deviate from the book ("I've only come" for "I've come only").
 The book text is changed only where at least 3 of 5 engines agree on the same different reading;
 all 18 changes are listed in `references.json` → `adjudications`. One deliberate exception:
@@ -50,7 +66,9 @@ the cleaner choice; none of the available keys has that permission.
 ## Metrics
 
 - **WER / CER** — `bench/wer_eval.py` Levenshtein on normalized text (lowercase, no punctuation,
-  ё→е, British→American spelling, name transliteration variants). Numbers: references spell
+  ё→е, British→American spelling, name transliteration variants, hesitation sounds um/uh/hmm
+  dropped — added 04.12.2026 with the filmed set; real-EN WER moved 0.1–0.3 points for the
+  engines that write them out). Numbers: references spell
   numbers as spoken; when the engine wrote a listed spoken number as digits (`NUMBER_FORMS`),
   the reference takes the digit form. A wrong number is still an error. WER is pooled:
   all word errors / all reference words of the group.
@@ -103,6 +121,11 @@ the cleaner choice; none of the available keys has that permission.
 About $1.5 in total: ≈ $0.6 OpenRouter (all LLM engines, including retries), ≈ $0.5–0.8 cloud STT
 (16 engine × clip passes plus the adjudication passes), and 1 650 TTS characters inside the
 ElevenLabs Creator plan.
+
+## Cost of the filmed set
+
+17 engines × 2 clips (1.5 min): ≈ $0.05 cloud STT + ≈ $0.05 OpenRouter, plus ≈ $0.01 of Groq to
+locate the exchange in the 2 h 40 min hearing.
 
 ## Known limits
 
