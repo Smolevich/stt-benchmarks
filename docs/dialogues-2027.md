@@ -46,6 +46,11 @@ public domain; not the C-SPAN copy). Reference: the official hearing record
 [S. Hrg. 118-37](https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm),
 same 3-of-5 adjudication rule — 7 changes, all false starts and repetitions the stenographer
 smoothed out ("to, to, to", "I make, no", "Cool"), listed in `samples/dialogues/video/references.json`.
+Re-checked against the audio after a reader asked whether the clips hold more speech than the
+record: every word an engine added was played back in a short window through Whisper large-v3
+and Parakeet as two more listeners. None reaches 3 of 5 (Kennedy's "All right" under
+Montgomery, a Marcus "No-" that is Kennedy's "and at"), so the reference is complete; the five
+candidates are kept in `checked_unchanged` with who heard what.
 Speaker timeline: same alignment as the real set (`bench/align_references.py --group video`).
 Scored as its own group (`data = video`) so it does not move the read-speech numbers. Two clips
 are an illustration, not a ranking.

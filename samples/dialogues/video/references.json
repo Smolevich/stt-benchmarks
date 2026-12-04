@@ -173,5 +173,42 @@
       "count": 4,
       "why": "repetition omitted by the stenographer"
     }
+  ],
+  "checked_unchanged": [
+    {
+      "clip": "en-video-01-hearing-rules",
+      "at_s": 0.0,
+      "heard": "Fine.",
+      "count": 1,
+      "why": "only Gemini; Whisper large-v3 and Parakeet on a 2.5 s window hear nothing before 'We need'"
+    },
+    {
+      "clip": "en-video-01-hearing-rules",
+      "at_s": 18.7,
+      "heard": "All right. / Fine.",
+      "count": 2,
+      "why": "Scribe and Gemini hear two different words under Montgomery's last words; AssemblyAI, Deepgram, Whisper turbo, and Whisper large-v3 and Parakeet on a 3.5 s window hear nothing"
+    },
+    {
+      "clip": "en-video-01-hearing-rules",
+      "at_s": 31.2,
+      "heard": "Marcus: 'No-'",
+      "count": 2,
+      "why": "Scribe and Gemini only; Whisper large-v3 and Parakeet on a 3 s window hear Kennedy's 'and at least', so the sound is his"
+    },
+    {
+      "clip": "en-video-01-hearing-rules",
+      "at_s": 31.0,
+      "heard": "And at least don't",
+      "count": 2,
+      "why": "Deepgram and Whisper turbo (and Whisper large-v3, Parakeet); Scribe, AssemblyAI, Gemini keep the record's 'please'"
+    },
+    {
+      "clip": "en-video-02-hearing-current-job",
+      "at_s": 34.0,
+      "heard": "'cause",
+      "count": 2,
+      "why": "AssemblyAI and Gemini; Scribe, Deepgram, Whisper turbo keep 'because'"
+    }
   ]
 }
