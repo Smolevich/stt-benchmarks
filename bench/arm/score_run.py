@@ -1,4 +1,4 @@
-"""Score a whisper.cpp run on an ARM64 board: load time, recognition time, RTF, peak RSS, WER.
+"""Score a whisper.cpp run on an ARM64 board: load time, recognition time, RTF, peak RSS (MiB), WER.
 
     python3 bench/arm/score_run.py clips --manifest M --ids ID [ID ...]   # "id lang mp3" per line
     python3 bench/arm/score_run.py score --manifest M --run-dir DIR       # runs.jsonl + summary.csv
@@ -58,7 +58,7 @@ def parse_gnu_time(report: str) -> dict[str, float | int]:
     rss, wall, status = MAX_RSS.search(report), WALL.search(report), EXIT.search(report)
     if not (rss and wall):
         raise RunError("not a GNU `time -v` report (need GNU time, not busybox)")
-    return {"peak_rss_mb": round(int(rss.group(1)) / 1024, 1), "wall_s": wall_seconds(wall.group(1)),
+    return {"peak_rss_mib": round(int(rss.group(1)) / 1024, 1), "wall_s": wall_seconds(wall.group(1)),
             "exit_status": int(status.group(1)) if status else 0}
 
 
@@ -99,7 +99,7 @@ def score_run_dir(run: Path, sample: dict) -> dict:
         **{k: meta[k] for k in ("model", "clip", "language", "repetition", "threads")},
         "audio_s": round(audio_s, 2), "load_s": round(whisper["load_s"], 3),
         "recognize_s": round(whisper["recognize_s"], 3), "rtf": round(whisper["recognize_s"] / audio_s, 4),
-        "wall_s": timing["wall_s"], "peak_rss_mb": timing["peak_rss_mb"],
+        "wall_s": timing["wall_s"], "peak_rss_mib": timing["peak_rss_mib"],
         "ref_words": ref_words, "word_errors": errors, "wer_pct": round(errors / ref_words * 100, 2),
         "temp_start_c": meta.get("temp_start_c"), "temp_end_c": meta.get("temp_end_c"),
         "system_info": parse_system_info(log), "hypothesis": hypothesis,
@@ -114,7 +114,9 @@ def summarize(rows: list[dict]) -> list[dict]:
     summary = []
     for (model, clip), items in sorted(groups.items()):
         median = {k: round(statistics.median(r[k] for r in items), 3)
-                  for k in ("load_s", "recognize_s", "rtf", "wall_s", "peak_rss_mb")}
+                  for k in ("load_s", "recognize_s", "rtf", "wall_s", "peak_rss_mib")}
+        # Headroom against a memory limit is set by the worst repetition, not the median.
+        median["peak_rss_mib_max"] = max(r["peak_rss_mib"] for r in items)
         summary.append({"model": model, "clip": clip, "language": items[0]["language"],
                         "threads": items[0]["threads"], "runs": len(items), **median,
                         "rtf_min": min(r["rtf"] for r in items), "rtf_max": max(r["rtf"] for r in items),
@@ -149,7 +151,7 @@ def cmd_score(args: argparse.Namespace) -> None:
     write_csv(args.run_dir / "summary.csv", summary)
     for line in summary:
         print(f"{line['model']:28} {line['clip']:30} load {line['load_s']:6.2f}s  recog {line['recognize_s']:7.2f}s  "
-              f"RTF {line['rtf']:.3f}  RSS {line['peak_rss_mb']:7.1f} MB  WER {line['wer_pct']:6.2f}%")
+              f"RTF {line['rtf']:.3f}  RSS {line['peak_rss_mib']:7.1f} MiB (max {line['peak_rss_mib_max']:.1f})  WER {line['wer_pct']:6.2f}%")
 
 
 def main() -> None:

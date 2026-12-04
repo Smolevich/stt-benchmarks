@@ -17,6 +17,9 @@ WORK_DIR="${WORK_DIR:-$HOME/stt-arm-work}"
 MODEL_CACHE="${MODEL_CACHE:-$WORK_DIR/models}"
 OUT_DIR="${OUT_DIR:-results/arm/$(hostname -s)-$(date -u +%Y%m%dT%H%M%SZ)}"
 CMAKE_EXTRA="${CMAKE_EXTRA:-}"
+# all = prepare + run; prepare = build, weights, WAVs (no measuring); run = measure + score only.
+# Under a memory limit only `run` goes inside it, so a failed build says nothing about the model.
+MODE="${MODE:-all}"
 
 # Hugging Face LFS sha256 of ggerganov/whisper.cpp, same files the Mac run used.
 declare -A MODEL_SHA256=(
@@ -44,8 +47,20 @@ temp_c() {
   [[ -r "$zone" ]] && awk '{printf "%.1f", $1/1000}' "$zone" || echo null
 }
 
+# Limits of the cgroup this process is in (from /proc/self/cgroup), not the root /sys/fs/cgroup.
+cgroup_limits() {
+  local rel dir file
+  rel=$(awk -F: '$1 == "0" {print $3}' /proc/self/cgroup 2>/dev/null || true)
+  if [[ -z "$rel" ]]; then echo "--- cgroup: n/a (no cgroup v2 entry in /proc/self/cgroup)"; return; fi
+  dir="/sys/fs/cgroup$rel"
+  echo "--- cgroup scope: $rel"
+  for file in memory.max memory.swap.max; do
+    printf '%s: ' "$file"; cat "$dir/$file" 2>/dev/null || echo n/a
+  done
+}
+
 snapshot_env() {
-  local out="$OUT_DIR/env.txt"
+  local out="$OUT_DIR/${1:-env.txt}"
   {
     echo "date_utc: $(date -u +%FT%TZ)"
     echo "uname: $(uname -a)"
@@ -57,7 +72,7 @@ snapshot_env() {
     echo "--- device model"
     if [[ -r /proc/device-tree/model ]]; then tr -d '\0' </proc/device-tree/model; echo; else echo n/a; fi
     echo "--- memory"; grep -E '^(MemTotal|MemAvailable|SwapTotal)' /proc/meminfo
-    echo "--- cgroup memory.max"; cat /sys/fs/cgroup/memory.max 2>/dev/null || echo n/a
+    cgroup_limits
     echo "--- governor"; cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor 2>/dev/null || echo n/a
     echo "--- throttled (Pi)"; vcgencmd get_throttled 2>/dev/null || echo n/a
     echo "--- temp_c"; temp_c; echo
@@ -79,7 +94,6 @@ build_whisper() {
     || die "cmake configure failed, see $OUT_DIR/build.log"
   cmake --build "$src/build" --target whisper-cli -j "$(nproc)" >>"$OUT_DIR/build.log" 2>&1 \
     || die "build failed, see $OUT_DIR/build.log"
-  WHISPER_CLI="$src/build/bin/whisper-cli"
   grep -E '^(CMAKE_BUILD_TYPE|GGML_NATIVE|GGML_OPENMP|GGML_CPU_ARM_ARCH|BUILD_SHARED_LIBS):' \
     "$src/build/CMakeCache.txt" >>"$OUT_DIR/env.txt" || true
   log "whisper-cli built at $(git -C "$src" rev-parse --short HEAD)"
@@ -123,21 +137,43 @@ EOF
   log "done $model $clip r$rep"
 }
 
-main() {
-  preflight
-  mkdir -p "$OUT_DIR"
-  snapshot_env
+WHISPER_CLI="$WORK_DIR/whisper.cpp/build/bin/whisper-cli"
+
+prepare() {
   build_whisper
   local clips; clips=$(python3 bench/arm/score_run.py clips --manifest "$MANIFEST" --ids $CLIPS)
   for model in $MODELS; do
-    local weights; weights=$(fetch_model "$model")
+    fetch_model "$model" >/dev/null
+    while read -r clip lang mp3; do to_wav "$mp3" >/dev/null; done <<<"$clips"
+  done
+  log "prepared: whisper-cli, weights, WAVs (OUT_DIR=$OUT_DIR)"
+}
+
+measure() {
+  [[ -x "$WHISPER_CLI" ]] || die "no whisper-cli at $WHISPER_CLI: run MODE=prepare first (same WORK_DIR)"
+  local clips; clips=$(python3 bench/arm/score_run.py clips --manifest "$MANIFEST" --ids $CLIPS)
+  for model in $MODELS; do
+    local weights="$MODEL_CACHE/ggml-$model.bin"
+    [[ -f "$weights" ]] || die "no weights $weights: run MODE=prepare first"
     while read -r clip lang mp3; do
-      local wav; wav=$(to_wav "$mp3")
+      local wav="$OUT_DIR/audio/$(basename "${mp3%.*}").wav"
+      [[ -f "$wav" ]] || die "no $wav: run MODE=prepare first (same OUT_DIR)"
       for rep in $(seq 1 "$RUNS"); do run_one "$model" "$weights" "$clip" "$lang" "$wav" "$rep"; done
     done <<<"$clips"
   done
   python3 bench/arm/score_run.py score --manifest "$MANIFEST" --run-dir "$OUT_DIR"
   log "results -> $OUT_DIR (summary.csv, runs.jsonl, env.txt)"
+}
+
+main() {
+  preflight
+  mkdir -p "$OUT_DIR"
+  case "$MODE" in
+    prepare) snapshot_env; prepare ;;
+    run) snapshot_env env-run.txt; measure ;;
+    all) snapshot_env; prepare; measure ;;
+    *) die "MODE must be all, prepare or run" ;;
+  esac
 }
 
 main "$@"

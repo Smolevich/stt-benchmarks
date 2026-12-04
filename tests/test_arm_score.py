@@ -37,7 +37,7 @@ def test_missing_whisper_timings_is_an_error_not_zero():
 
 
 def test_peak_rss_and_wall_time_from_gnu_time():
-    assert parse_gnu_time(GNU_TIME) == {"peak_rss_mb": 457.0, "wall_s": 62.5, "exit_status": 0}
+    assert parse_gnu_time(GNU_TIME) == {"peak_rss_mib": 457.0, "wall_s": 62.5, "exit_status": 0}
 
 
 def test_busybox_time_report_is_rejected():
@@ -58,10 +58,10 @@ def test_board_wer_equals_dialogue_bench_wer():
     assert errors / ref_words == pytest.approx(expected)
 
 
-def row(rep: int, rtf: float, wer: float) -> dict:
+def row(rep: int, rtf: float, wer: float, rss: float = 450.0) -> dict:
     return {"model": "base", "clip": "ru-clip", "language": "ru", "threads": 4, "repetition": rep,
             "load_s": 1.0, "recognize_s": rtf * 100, "rtf": rtf, "wall_s": rtf * 100 + 1,
-            "peak_rss_mb": 450.0, "wer_pct": wer}
+            "peak_rss_mib": rss, "wer_pct": wer}
 
 
 def test_summary_reports_median_rtf_over_repetitions():
@@ -72,3 +72,12 @@ def test_summary_reports_median_rtf_over_repetitions():
 def test_summary_flags_wer_that_differs_between_repetitions():
     summary = summarize([row(1, 0.5, 20.0), row(2, 0.5, 21.0)])
     assert summary[0]["wer_varies"] is True
+
+
+def test_summary_reports_max_rss_next_to_median():
+    summary = summarize([row(1, 0.5, 20.0, 450.0), row(2, 0.5, 20.0, 470.0), row(3, 0.5, 20.0, 460.0)])
+    assert (summary[0]["peak_rss_mib"], summary[0]["peak_rss_mib_max"]) == (460.0, 470.0)
+
+
+def test_rss_is_kbytes_converted_to_mib():
+    assert parse_gnu_time(GNU_TIME.replace("467968", "1048576"))["peak_rss_mib"] == 1024.0
