@@ -109,6 +109,41 @@ the cleaner choice; none of the available keys has that permission.
 | Whisper large-v3-turbo, local | `mlx-community/whisper-large-v3-turbo` | no | 0 | Mac mini M4 Pro |
 | Parakeet TDT 0.6B v3, local | `mlx-community/parakeet-tdt-0.6b-v3` | no | 0 | Mac mini M4 Pro |
 
+### Small on-device models (added 04.12.2026)
+
+Size classes for the article: **small** = fits a phone or a smart speaker (weights up to ~600 MB,
+peak memory under 1 GB); **large** = a cloud API, or open weights that want a desktop or a
+server GPU (Whisper large-v3-turbo in MLX fp16, Parakeet TDT 0.6B v3 in fp32). Weights of the
+small models live in `.cache/models/` (gitignored), never in the shared Hugging Face cache;
+Moonshine downloads into `HF_HUB_CACHE=.cache/hf`.
+
+| Engine id | Weights | On disk | Peak memory, 2-min clip | Languages | Runtime |
+|---|---|---|---|---|---|
+| `whispercpp-tiny` | `ggml-tiny.bin` | 78 MB | 349 MB | ru, en | whisper.cpp 1.9.5 (`whisper-cli`, Metal), `-mc 0` |
+| `whispercpp-base` | `ggml-base.bin` | 148 MB | 457 MB | ru, en | same |
+| `whispercpp-small` | `ggml-small.bin` | 488 MB | 930 MB | ru, en | same |
+| `whispercpp-large-v3-turbo-q5` | `ggml-large-v3-turbo-q5_0.bin` | 574 MB | 923 MB | ru, en | same |
+| `moonshine-tiny` | `UsefulSensors/moonshine` onnx/merged/tiny/float | 104 MB | 531 MB* | en only | `useful-moonshine-onnx`, CPU, 20 s pause-cut chunks |
+| `moonshine-base` | same, base | 238 MB | 825 MB* | en only | same |
+| `vosk-small` | `vosk-model-small-ru-0.22` / `-en-us-0.15` | 87 / 68 MB | 342 / 329 MB* | ru, en | `vosk` 0.3.44, CPU |
+| `apple-speech` | system asset | not reported | system daemon | en (SpeechTranscriber), ru (DictationTranscriber) | `bench/apple_speech.swift`, macOS 26.6 |
+| `mlx-whisper-large-v3-turbo` (large) | fp16 | 1.6 GB | 2.4 GB (MLX peak) | ru, en | MLX |
+| `parakeet-tdt-0.6b-v3-mlx` (large) | fp32 | 2.3 GB | 3.0 GB (MLX peak) | ru, en | MLX |
+
+\* includes the Python process (~40 MB) and onnxruntime/Kaldi.
+
+- **whisper.cpp `-mc 0`**: with the previous window's text as prompt (the default) whisper.cpp
+  skipped whole 30 s windows on dialogue — turbo-q5 kept 153 of 216 words of a Russian scene
+  (32 % WER) against 210 words and 5 % with `-mc 0`. Silero VAD did not fix it and cut the
+  first line of some scenes, so it is off.
+- **Apple**: the new SpeechTranscriber model has no Russian on macOS 26 (30 locales, none
+  Slavic); Russian falls back to DictationTranscriber, the older on-device dictation model,
+  which returns no punctuation and no capitals.
+- **Moonshine** has no Russian model.
+- **Telegram voice-to-text** is not an on-device model: the client asks the server
+  (`messages.transcribeAudio`) and the text arrives later as `updateTranscribedAudio`
+  (core.telegram.org/api/transcribe). Not benchmarked.
+
 **Not run, and why** — so a reader does not mistake absence for a result:
 
 - **OpenAI `gpt-transcribe` / `gpt-4o-transcribe-diarize`** (the dedicated transcription

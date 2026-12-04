@@ -1,4 +1,12 @@
 engine,label,vendor,kind,data,language,clips,wer_pct,cer_pct,cpwer_pct,der_pct,speaker_count_exact,latency_per_10s,usd_per_hour,diarization
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,real,all,4,18.74,13.68,,,,0.139,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,real,en,2,5.08,2.33,,,,0.119,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,real,ru,2,35.09,24.67,,,,0.159,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,synthetic,all,4,3.55,3.62,,,,0.137,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,synthetic,en,2,2.06,2.78,,,,0.123,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,synthetic,ru,2,5.56,4.45,,,,0.151,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,video,all,2,7.95,5.53,,,,0.141,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,video,en,2,7.95,5.53,,,,0.141,0.0,False
 assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,real,all,4,2.68,0.83,2.87,13.52,4/4,0.859,0.21,True
 assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,real,en,2,0.68,0.25,0.68,9.25,2/2,0.935,0.21,True
 assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,real,ru,2,5.07,1.38,5.48,17.66,2/2,0.786,0.21,True
@@ -119,6 +127,18 @@ mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,
 mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,synthetic,ru,2,1.11,1.21,,,,0.44,0.0,False
 mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,video,all,2,3.8,2.37,,,,0.428,0.0,False
 mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,video,en,2,3.8,2.37,,,,0.428,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,real,all,2,7.8,3.93,,,,0.137,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,real,en,2,7.8,3.93,,,,0.137,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,synthetic,all,2,2.06,2.11,,,,0.143,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,synthetic,en,2,2.06,2.11,,,,0.143,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,video,all,2,7.95,4.25,,,,0.152,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,video,en,2,7.95,4.25,,,,0.152,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,real,all,2,14.92,6.98,,,,0.083,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,real,en,2,14.92,6.98,,,,0.083,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,synthetic,all,2,1.65,0.33,,,,0.088,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,synthetic,en,2,1.65,0.33,,,,0.088,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,video,all,2,14.83,8.54,,,,0.09,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,video,en,2,14.83,8.54,,,,0.09,0.0,False
 parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,real,all,4,3.6,1.25,,,,0.157,0.0,False
 parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,real,en,2,2.03,1.01,,,,0.131,0.0,False
 parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,real,ru,2,5.48,1.5,,,,0.182,0.0,False
@@ -127,6 +147,14 @@ parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,loca
 parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,synthetic,ru,2,1.11,1.18,,,,0.327,0.0,False
 parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,video,all,2,5.68,3.55,,,,0.267,0.0,False
 parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,video,en,2,5.68,3.55,,,,0.267,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,real,all,4,21.79,9.8,,,,0.254,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,real,en,2,21.19,11.57,,,,0.283,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,real,ru,2,22.52,8.09,,,,0.226,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,synthetic,all,4,5.57,2.02,,,,0.358,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,synthetic,en,2,5.31,2.52,,,,0.412,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,synthetic,ru,2,5.91,1.53,,,,0.304,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,video,all,2,22.73,11.82,,,,0.471,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,video,en,2,22.73,11.82,,,,0.471,0.0,False
 voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,real,all,4,4.16,1.66,39.09,43.34,3/4,0.633,,True
 voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,real,en,2,1.53,0.74,26.32,30.98,2/2,0.654,,True
 voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,real,ru,2,7.3,2.55,54.36,55.3,1/2,0.612,,True
@@ -135,3 +163,35 @@ voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,synthetic,en,2,1.65,2.35,
 voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,synthetic,ru,2,2.78,1.76,11.67,11.19,2/2,1.039,,True
 voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,video,all,2,2.28,1.3,34.6,69.95,1/2,1.22,,True
 voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,video,en,2,2.28,1.3,34.6,69.95,1/2,1.22,,True
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,real,all,4,27.61,18.32,,,,0.109,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,real,en,2,17.12,14.26,,,,0.103,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,real,ru,2,40.16,22.26,,,,0.115,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,synthetic,all,4,25.81,25.37,,,,0.129,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,synthetic,en,2,18.37,20.0,,,,0.125,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,synthetic,ru,2,35.68,30.65,,,,0.134,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,video,all,2,7.98,4.34,,,,0.155,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,video,en,2,7.98,4.34,,,,0.155,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,real,all,4,7.76,6.02,,,,0.365,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,real,en,2,7.46,6.46,,,,0.344,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,real,ru,2,8.11,5.6,,,,0.386,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,synthetic,all,4,5.2,5.02,,,,0.422,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,synthetic,en,2,8.23,8.9,,,,0.405,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,synthetic,ru,2,1.11,1.21,,,,0.439,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,video,all,2,10.65,8.68,,,,0.438,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,video,en,2,10.65,8.68,,,,0.438,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,real,all,4,17.08,11.23,,,,0.247,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,real,en,2,16.1,15.01,,,,0.212,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,real,ru,2,18.26,7.57,,,,0.282,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,synthetic,all,4,5.35,4.97,,,,0.304,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,synthetic,en,2,8.16,9.01,,,,0.264,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,synthetic,ru,2,1.62,1.01,,,,0.343,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,video,all,2,6.84,3.96,,,,0.299,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,video,en,2,6.84,3.96,,,,0.299,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,real,all,4,35.77,25.19,,,,0.084,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,real,en,2,20.03,12.79,,,,0.079,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,real,ru,2,54.56,37.19,,,,0.09,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,synthetic,all,4,36.05,30.52,,,,0.104,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,synthetic,en,2,53.88,54.16,,,,0.084,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,synthetic,ru,2,12.43,7.29,,,,0.123,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,video,all,2,11.41,6.48,,,,0.118,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,video,en,2,11.41,6.48,,,,0.118,0.0,False

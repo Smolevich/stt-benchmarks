@@ -12,6 +12,7 @@ import json
 import mimetypes
 import os
 import re
+import subprocess
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -25,6 +26,10 @@ DEEPGRAM_URL = "https://api.deepgram.com/v1/listen"
 GROQ_URL = "https://api.groq.com/openai/v1/audio/transcriptions"
 FISH_AUDIO_URL = "https://api.fish.audio/v1/asr"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+# Weights of the small on-device models live here, outside the shared Hugging Face cache.
+MODELS_DIR = Path(".cache/models")
+SAMPLE_RATE = 16000
+MOONSHINE_MAX_S = 20.0
 
 
 @dataclass(frozen=True)
@@ -258,6 +263,86 @@ def parakeet_mlx(model: str) -> Callable[[str, str], Transcript]:
     return run
 
 
+def pcm16k(path: str) -> bytes:
+    """Mono 16 kHz signed 16-bit PCM, the input every small on-device model expects."""
+    return subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", str(SAMPLE_RATE), "-"],
+                          capture_output=True, check=True).stdout
+
+
+def whisper_cpp(model: str) -> Callable[[str, str], Transcript]:
+    """-mc 0: no previous-window text as prompt. With it whisper.cpp jumps past whole windows on
+    dialogue (turbo kept 153 of 216 words of a Russian scene, 32 % WER against 5 % without)."""
+    weights = MODELS_DIR / "whispercpp" / model
+
+    def run(path: str, language: str) -> Transcript:
+        out = subprocess.run(["whisper-cli", "-m", str(weights), "-l", language, "-nt", "-np", "-mc", "0", "-f", path],
+                             capture_output=True, text=True, check=True).stdout
+        return Transcript(" ".join(line.strip() for line in out.splitlines() if line.strip()))
+
+    return run
+
+
+def vosk_small(model: str) -> Callable[[str, str], Transcript]:
+    from vosk import KaldiRecognizer, Model, SetLogLevel
+
+    SetLogLevel(-1)
+    models: dict[str, Model] = {}
+
+    def run(path: str, language: str) -> Transcript:
+        name = model.format(lang="ru-0.22" if language == "ru" else "en-us-0.15")
+        loaded = models.setdefault(language, Model(str(MODELS_DIR / "vosk" / name)))
+        recognizer = KaldiRecognizer(loaded, SAMPLE_RATE)
+        pcm, parts = pcm16k(path), []
+        for k in range(0, len(pcm), 8000):
+            if recognizer.AcceptWaveform(pcm[k:k + 8000]):
+                parts.append(json.loads(recognizer.Result())["text"])
+        parts.append(json.loads(recognizer.FinalResult())["text"])
+        return Transcript(" ".join(p for p in parts if p))
+
+    return run
+
+
+def quiet_cuts(samples, max_s: float) -> list[int]:
+    """Cut points no further apart than max_s, each at the quietest 0.1 s in the last third of
+    the window, so a chunk boundary lands in a pause rather than inside a word."""
+    import numpy as np
+
+    frame, cuts, start = SAMPLE_RATE // 10, [0], 0
+    limit = int(max_s * SAMPLE_RATE)
+    while len(samples) - start > limit:
+        lo, hi = start + limit * 2 // 3, start + limit
+        energy = [float(np.abs(samples[k:k + frame]).mean()) for k in range(lo, hi - frame, frame)]
+        start = lo + frame * int(np.argmin(energy)) + frame // 2
+        cuts.append(start)
+    return cuts + [len(samples)]
+
+
+def moonshine(model: str) -> Callable[[str, str], Transcript]:
+    """Moonshine is trained on short utterances: long files go in pause-cut chunks."""
+    import numpy as np
+    from moonshine_onnx import MoonshineOnnxModel, load_tokenizer
+
+    loaded, tokenizer = MoonshineOnnxModel(model_name=model), load_tokenizer()
+
+    def run(path: str, language: str) -> Transcript:
+        samples = np.frombuffer(pcm16k(path), dtype=np.int16).astype(np.float32) / 32768.0
+        cuts = quiet_cuts(samples, MOONSHINE_MAX_S)
+        texts = [tokenizer.decode_batch(loaded.generate(samples[a:b][None, :]))[0] for a, b in zip(cuts, cuts[1:])]
+        return Transcript(" ".join(t.strip() for t in texts if t.strip()))
+
+    return run
+
+
+def apple_speech(binary: str) -> Callable[[str, str], Transcript]:
+    locales = {"ru": "ru-RU", "en": "en-US"}
+
+    def run(path: str, language: str) -> Transcript:
+        out = subprocess.run([binary, locales[language], path], capture_output=True, text=True, check=True).stdout
+        return Transcript(out.strip())
+
+    return run
+
+
 ENGINES: dict[str, tuple[Engine, Callable[[str], Callable[[str, str], Transcript]]]] = {}
 
 
@@ -303,6 +388,20 @@ register(Engine("mlx-whisper-large-v3-turbo", "Whisper large-v3-turbo (MLX, loca
                 "mlx-community/whisper-large-v3-turbo", False, 0.0, "local, Mac mini M4 Pro"), mlx_whisper)
 register(Engine("parakeet-tdt-0.6b-v3-mlx", "Parakeet TDT 0.6B v3 (MLX, local)", "NVIDIA weights", "local",
                 "mlx-community/parakeet-tdt-0.6b-v3", False, 0.0, "local, Mac mini M4 Pro"), parakeet_mlx)
+
+# Small on-device models (phones, speakers): weights in .cache/models, run on the Mac mini CPU/GPU.
+for size, file in [("tiny", "ggml-tiny.bin"), ("base", "ggml-base.bin"), ("small", "ggml-small.bin"),
+                   ("large-v3-turbo-q5", "ggml-large-v3-turbo-q5_0.bin")]:
+    register(Engine(f"whispercpp-{size}", f"Whisper {size} (whisper.cpp, local)", "OpenAI weights", "local", file,
+                    False, 0.0, "local, Mac mini M4 Pro"), whisper_cpp)
+register(Engine("vosk-small", "Vosk small (local)", "Alpha Cephei", "local", "vosk-model-small-{lang}", False, 0.0,
+                "local, Mac mini M4 Pro"), vosk_small)
+register(Engine("moonshine-base", "Moonshine base (ONNX, local)", "Useful Sensors", "local", "moonshine/base", False,
+                0.0, "local, Mac mini M4 Pro", languages=("en",)), moonshine)
+register(Engine("moonshine-tiny", "Moonshine tiny (ONNX, local)", "Useful Sensors", "local", "moonshine/tiny", False,
+                0.0, "local, Mac mini M4 Pro", languages=("en",)), moonshine)
+register(Engine("apple-speech", "Apple SpeechAnalyzer (macOS 26, local)", "Apple", "local", ".cache/apple-speech",
+                False, 0.0, "local, Mac mini M4 Pro"), apple_speech)
 
 
 def build(engine_id: str) -> tuple[Engine, Callable[[str, str], Transcript]]:
