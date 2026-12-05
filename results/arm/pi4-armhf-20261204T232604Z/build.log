@@ -1,0 +1,57 @@
+-- whisper.cpp version: 1.9.5-dev
+-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+-- CMAKE_SYSTEM_PROCESSOR: aarch64
+-- GGML_SYSTEM_ARCH: ARM
+-- Including CPU backend
+-- ARM detected
+-- ARM detected flags: -march=armv8-a+crc+simd
+-- Checking for ARM features using flags:
+--   -mfp16-format=ieee
+--   -march=armv8-a+crc+simd
+-- Adding CPU backend variant ggml-cpu: -mfp16-format=ieee;-march=armv8-a+crc+simd 
+-- ggml version: 0.26.0
+-- ggml commit:  d1be6fde
+-- Configuring done
+-- Generating done
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_C_STANDARD_LIBRARIES
+
+
+-- Build files have been written to: /root/bench/stt-arm-work/whisper.cpp/build
+gmake: Warning: File 'Makefile' has modification time 0.46 s in the future
+gmake[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 0.83 s in the future
+gmake[2]: Warning: File 'CMakeFiles/Makefile2' has modification time 0.72 s in the future
+gmake[3]: Warning: File 'ggml/src/CMakeFiles/ggml-base.dir/progress.make' has modification time 0.68 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[3]: Warning: File 'ggml/src/CMakeFiles/ggml-base.dir/progress.make' has modification time 0.59 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 25%] Built target ggml-base
+gmake[3]: Warning: File 'ggml/src/CMakeFiles/ggml-cpu.dir/progress.make' has modification time 0.51 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[3]: Warning: File 'ggml/src/CMakeFiles/ggml-cpu.dir/progress.make' has modification time 0.39 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 67%] Built target ggml-cpu
+gmake[3]: Warning: File 'ggml/src/CMakeFiles/ggml.dir/progress.make' has modification time 0.32 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[3]: Warning: File 'ggml/src/CMakeFiles/ggml.dir/progress.make' has modification time 0.25 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 75%] Built target ggml
+gmake[3]: Warning: File 'src/CMakeFiles/whisper.dir/progress.make' has modification time 0.2 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[3]: Warning: File 'src/CMakeFiles/whisper.dir/progress.make' has modification time 0.14 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 82%] Built target whisper
+gmake[3]: Warning: File 'examples/CMakeFiles/common.dir/progress.make' has modification time 0.062 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[3]: Warning: File 'examples/CMakeFiles/common.dir/compiler_depend.make' has modification time 0.95 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 95%] Built target common
+gmake[3]: Warning: File 'examples/cli/CMakeFiles/whisper-cli.dir/compiler_depend.make' has modification time 0.95 s in the future
+[ 97%] Linking CXX executable ../../bin/whisper-cli
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+[100%] Built target whisper-cli
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[1]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake: warning:  Clock skew detected.  Your build may be incomplete.

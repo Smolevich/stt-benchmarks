@@ -57,6 +57,18 @@ CMAKE_EXTRA="-DGGML_NATIVE=OFF -DGGML_CPU_ARM_ARCH=armv8-a" bench/arm/run_whispe
 CMAKE_EXTRA="-DGGML_NATIVE=OFF -DGGML_CPU_ARM_ARCH=armv8.2-a+dotprod+fp16" bench/arm/run_whispercpp.sh   # Neoverse N1 (Ampere Altra)
 ```
 
+### 32-bit userland (Raspberry Pi OS / Raspbian armhf)
+
+A 64-bit kernel with an armhf userland (`dpkg --print-architecture` → `armhf`) fails the link with
+`undefined reference to __atomic_load_8`. Link libatomic after the objects:
+
+```bash
+CMAKE_EXTRA="-DCMAKE_C_STANDARD_LIBRARIES=-latomic -DCMAKE_CXX_STANDARD_LIBRARIES=-latomic" bench/arm/run_whispercpp.sh
+```
+
+That gives 32-bit numbers. For ARM64 numbers on such a board, run a static aarch64 `whisper-cli`
+(recipe in `results/arm/pi4-aarch64-static-*/`) with `MODE=run`. Pi 4 results: `results/arm/README.md`.
+
 ### Memory-limited second run
 
 To see whether a model fits a 1 GB device on a bigger board, run **only the model** under a

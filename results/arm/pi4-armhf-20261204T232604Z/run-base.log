@@ -1,0 +1,13 @@
+BENCH_START_2026-12-05T01:25:58Z
+[01:25:59] environment -> results/arm/pi4-armhf-20261204T232604Z/env-run.txt
+[01:28:14] done base ru-real-01-proposal-opening r1
+[01:30:29] done base ru-real-01-proposal-opening r2
+[01:32:43] done base ru-real-01-proposal-opening r3
+[01:34:36] done base en-real-01-proposal-opening r1
+[01:36:33] done base en-real-01-proposal-opening r2
+[01:38:29] done base en-real-01-proposal-opening r3
+base                         en-real-01-proposal-opening    load   0.41s  recog  115.22s  RTF 0.899  RSS   288.6 MiB (max 288.6)  WER  12.12%
+base                         ru-real-01-proposal-opening    load   0.41s  recog  133.70s  RTF 1.091  RSS   288.1 MiB (max 288.1)  WER  22.22%
+[01:38:30] results -> results/arm/pi4-armhf-20261204T232604Z (summary.csv, runs.jsonl, env.txt)
+BENCH_EXIT=0
+BENCH_END_2026-12-05T01:38:30Z

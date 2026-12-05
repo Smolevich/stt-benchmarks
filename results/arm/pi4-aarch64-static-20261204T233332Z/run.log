@@ -1,0 +1,21 @@
+BENCH_START_2026-12-04T23:33:32Z
+[23:33:32] environment -> results/arm/pi4-aarch64-static-20261204T233332Z/env-run.txt
+[23:35:27] done base ru-real-01-proposal-opening r1
+[23:37:24] done base ru-real-01-proposal-opening r2
+[23:39:19] done base ru-real-01-proposal-opening r3
+[23:41:02] done base en-real-01-proposal-opening r1
+[23:42:42] done base en-real-01-proposal-opening r2
+[23:44:26] done base en-real-01-proposal-opening r3
+[00:00:51] done large-v3-turbo-q5_0 ru-real-01-proposal-opening r1
+[00:17:28] done large-v3-turbo-q5_0 ru-real-01-proposal-opening r2
+[00:34:06] done large-v3-turbo-q5_0 ru-real-01-proposal-opening r3
+[00:50:28] done large-v3-turbo-q5_0 en-real-01-proposal-opening r1
+[01:07:04] done large-v3-turbo-q5_0 en-real-01-proposal-opening r2
+[01:23:25] done large-v3-turbo-q5_0 en-real-01-proposal-opening r3
+base                         en-real-01-proposal-opening    load   0.40s  recog  102.08s  RTF 0.796  RSS   292.2 MiB (max 292.3)  WER  12.12%
+base                         ru-real-01-proposal-opening    load   0.40s  recog  114.55s  RTF 0.934  RSS   291.5 MiB (max 291.6)  WER  23.15%
+large-v3-turbo-q5_0          en-real-01-proposal-opening    load   1.22s  recog  980.33s  RTF 7.647  RSS   803.4 MiB (max 803.5)  WER   3.70%
+large-v3-turbo-q5_0          ru-real-01-proposal-opening    load   1.21s  recog  995.39s  RTF 8.119  RSS   802.8 MiB (max 802.9)  WER   5.09%
+[01:23:26] results -> results/arm/pi4-aarch64-static-20261204T233332Z (summary.csv, runs.jsonl, env.txt)
+BENCH_EXIT=0
+BENCH_END_2026-12-05T01:23:26Z

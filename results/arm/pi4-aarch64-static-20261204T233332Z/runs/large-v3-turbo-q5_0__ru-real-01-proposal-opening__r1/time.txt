@@ -1,0 +1,23 @@
+	Command being timed: "/root/bench/a64work/whisper.cpp/build/bin/whisper-cli -m /root/bench/stt-arm-work/models/ggml-large-v3-turbo-q5_0.bin -l ru -t 4 -nt -mc 0 -f results/arm/pi4-aarch64-static-20261204T233332Z/audio/ru-real-01-proposal-opening.wav"
+	User time (seconds): 3870.41
+	System time (seconds): 4.82
+	Percent of CPU this job got: 393%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 16:25.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 821872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 241324
+	Voluntary context switches: 9336
+	Involuntary context switches: 139774
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

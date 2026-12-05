@@ -1,0 +1,4 @@
+model,clip,language,threads,runs,load_s,recognize_s,rtf,wall_s,peak_rss_mib,peak_rss_mib_max,rtf_min,rtf_max,wer_pct,wer_varies
+base,en-real-01-proposal-opening,en,4,3,0.413,115.22,0.899,115.72,288.6,288.6,0.8808,0.9075,12.12,False
+base,ru-real-01-proposal-opening,ru,4,3,0.413,133.7,1.091,134.2,288.1,288.1,1.0902,1.1006,22.22,False
+large-v3-turbo-q5_0,ru-real-01-proposal-opening,ru,4,1,1.233,1438.56,11.734,1439.97,799.0,799.0,11.7338,11.7338,5.56,False
