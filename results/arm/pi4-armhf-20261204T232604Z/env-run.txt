@@ -1,0 +1,57 @@
+date_utc: 2026-12-05T01:38:34Z
+uname: Linux rpi-bookworm-armhf 6.1.21-v8+ #1642 SMP PREEMPT Mon Apr  3 17:24:16 BST 2023 aarch64 GNU/Linux
+PRETTY_NAME="Raspbian GNU/Linux 12 (bookworm)"
+threads: 4   runs: 1   models: large-v3-turbo-q5_0
+whisper_cpp_ref: d1be6fde11ac6e0407606b4e42fe72d34add8037   cmake_extra: 
+--- lscpu
+Architecture:                    aarch64
+Byte Order:                      Little Endian
+CPU(s):                          4
+On-line CPU(s) list:             0-3
+Vendor ID:                       ARM
+Model name:                      Cortex-A72
+Model:                           3
+Thread(s) per core:              1
+Core(s) per cluster:             4
+Socket(s):                       -
+Cluster(s):                      1
+Stepping:                        r0p3
+CPU(s) scaling MHz:              67%
+CPU max MHz:                     1500.0000
+CPU min MHz:                     600.0000
+BogoMIPS:                        108.00
+Flags:                           fp asimd evtstrm crc32 cpuid
+L1d cache:                       128 KiB (4 instances)
+L1i cache:                       192 KiB (4 instances)
+L2 cache:                        1 MiB (1 instance)
+Vulnerability Itlb multihit:     Not affected
+Vulnerability L1tf:              Not affected
+Vulnerability Mds:               Not affected
+Vulnerability Meltdown:          Not affected
+Vulnerability Mmio stale data:   Not affected
+Vulnerability Retbleed:          Not affected
+Vulnerability Spec store bypass: Vulnerable
+Vulnerability Spectre v1:        Mitigation; __user pointer sanitization
+Vulnerability Spectre v2:        Vulnerable
+Vulnerability Srbds:             Not affected
+Vulnerability Tsx async abort:   Not affected
+--- cpu features
+Features	: fp asimd evtstrm crc32 cpuid
+--- device model
+Raspberry Pi 4 Model B Rev 1.1
+--- memory
+MemTotal:        3885388 kB
+MemAvailable:    3737256 kB
+SwapTotal:             0 kB
+--- cgroup scope: /user.slice/user-0.slice/session-86.scope
+memory.max: n/a
+memory.swap.max: n/a
+--- governor
+ondemand
+--- throttled (Pi)
+throttled=0x0
+--- temp_c
+46.3
+--- compiler
+c++ (Raspbian 12.2.0-14+rpi1+deb12u1) 12.2.0
+cmake version 3.25.1

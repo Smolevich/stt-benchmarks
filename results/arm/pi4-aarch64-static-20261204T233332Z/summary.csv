@@ -1,0 +1,5 @@
+model,clip,language,threads,runs,load_s,recognize_s,rtf,wall_s,peak_rss_mib,peak_rss_mib_max,rtf_min,rtf_max,wer_pct,wer_varies
+base,en-real-01-proposal-opening,en,4,3,0.399,102.078,0.796,102.57,292.2,292.3,0.7819,0.8013,12.12,False
+base,ru-real-01-proposal-opening,ru,4,3,0.401,114.548,0.934,115.03,291.5,291.6,0.9316,0.9485,23.15,False
+large-v3-turbo-q5_0,en-real-01-proposal-opening,en,4,3,1.216,980.327,7.647,981.72,803.4,803.5,7.6417,7.7562,3.7,False
+large-v3-turbo-q5_0,ru-real-01-proposal-opening,ru,4,3,1.214,995.387,8.119,996.78,802.8,802.9,8.0265,8.128,5.09,False

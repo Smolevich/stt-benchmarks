@@ -1,0 +1,5 @@
+BENCH_START_2026-12-04T23:26:04Z
+[23:26:05] environment -> results/arm/pi4-armhf-20261204T232604Z/env.txt
+[23:31:27] ERROR: build failed, see results/arm/pi4-armhf-20261204T232604Z/build.log
+BENCH_EXIT=1
+BENCH_END_2026-12-04T23:31:27Z

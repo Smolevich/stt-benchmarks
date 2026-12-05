@@ -1,0 +1,2 @@
+{"model": "large-v3-turbo-q5_0", "clip": "ru-real-01-proposal-opening", "language": "ru", "repetition": 2, "threads": 4,
+ "wav": "results/arm/pi4-aarch64-static-20261204T233332Z/audio/ru-real-01-proposal-opening.wav", "weights": "ggml-large-v3-turbo-q5_0.bin", "temp_start_c": 55.5, "temp_end_c": 55.0}

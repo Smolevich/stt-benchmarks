@@ -1,0 +1,566 @@
+-- The C compiler identification is GNU 12.2.0
+-- The CXX compiler identification is GNU 12.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- whisper.cpp version: 1.9.5-dev
+-- Found Git: /usr/bin/git (found version "2.39.5") 
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/cc
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+-- CMAKE_SYSTEM_PROCESSOR: aarch64
+-- GGML_SYSTEM_ARCH: ARM
+-- Found OpenMP_C: -fopenmp (found version "4.5") 
+-- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+-- Found OpenMP: TRUE (found version "4.5")  
+-- Including CPU backend
+-- ARM detected
+-- Performing Test GGML_COMPILER_SUPPORTS_FP16_FORMAT_I3E
+-- Performing Test GGML_COMPILER_SUPPORTS_FP16_FORMAT_I3E - Success
+-- ARM detected flags: -march=armv8-a+crc+simd
+-- Performing Test GGML_MACHINE_SUPPORTS_dotprod
+-- Performing Test GGML_MACHINE_SUPPORTS_dotprod - Failed
+-- Performing Test GGML_MACHINE_SUPPORTS_nodotprod
+-- Performing Test GGML_MACHINE_SUPPORTS_nodotprod - Failed
+-- Performing Test GGML_MACHINE_SUPPORTS_i8mm
+-- Performing Test GGML_MACHINE_SUPPORTS_i8mm - Failed
+-- Performing Test GGML_MACHINE_SUPPORTS_noi8mm
+-- Performing Test GGML_MACHINE_SUPPORTS_noi8mm - Failed
+-- Performing Test GGML_MACHINE_SUPPORTS_sve
+-- Performing Test GGML_MACHINE_SUPPORTS_sve - Failed
+-- Performing Test GGML_MACHINE_SUPPORTS_nosve
+-- Performing Test GGML_MACHINE_SUPPORTS_nosve - Failed
+-- Performing Test GGML_MACHINE_SUPPORTS_sme
+-- Performing Test GGML_MACHINE_SUPPORTS_sme - Failed
+-- Performing Test GGML_MACHINE_SUPPORTS_nosme
+-- Performing Test GGML_MACHINE_SUPPORTS_nosme - Failed
+-- Checking for ARM features using flags:
+--   -mfp16-format=ieee
+--   -march=armv8-a+crc+simd
+-- Performing Test HAVE_DOTPROD
+-- Performing Test HAVE_DOTPROD - Failed
+-- Performing Test HAVE_SVE
+-- Performing Test HAVE_SVE - Failed
+-- Performing Test HAVE_MATMUL_INT8
+-- Performing Test HAVE_MATMUL_INT8 - Failed
+-- Performing Test HAVE_FMA
+-- Performing Test HAVE_FMA - Success
+-- Performing Test HAVE_FP16_VECTOR_ARITHMETIC
+-- Performing Test HAVE_FP16_VECTOR_ARITHMETIC - Failed
+-- Performing Test HAVE_SME
+-- Performing Test HAVE_SME - Failed
+-- Adding CPU backend variant ggml-cpu: -mfp16-format=ieee;-march=armv8-a+crc+simd 
+-- ggml version: 0.26.0
+-- ggml commit:  d1be6fde
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/bench/stt-arm-work/whisper.cpp/build
+gmake: Warning: File 'Makefile' has modification time 0.43 s in the future
+gmake[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 0.83 s in the future
+gmake[2]: Warning: File 'CMakeFiles/Makefile2' has modification time 0.72 s in the future
+gmake[3]: Warning: File 'ggml/src/CMakeFiles/ggml-base.dir/flags.make' has modification time 0.29 s in the future
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[3]: Warning: File 'ggml/src/CMakeFiles/ggml-base.dir/flags.make' has modification time 0.23 s in the future
+[  5%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+[  5%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+[  7%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+[ 10%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+[ 12%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o
+[ 15%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+In file included from /usr/include/c++/12/algorithm:61,
+                 from /root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-opt.cpp:8:
+/usr/include/c++/12/bits/stl_algo.h: In function ‘void std::shuffle(_RAIter, _RAIter, _UGenerator&&) [with _RAIter = __gnu_cxx::__normal_iterator<long long int*, vector<long long int> >; _UGenerator = mersenne_twister_engine<unsigned int, 32, 624, 397, 31, 2567483615, 11, 4294967295, 7, 2636928640, 15, 4022730752, 18, 1812433253>&]’:
+/usr/include/c++/12/bits/stl_algo.h:3696:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<long long int*, std::vector<long long int> >’ changed in GCC 7.1
+ 3696 |     shuffle(_RandomAccessIterator __first, _RandomAccessIterator __last,
+      |     ^~~~~~~
+/usr/include/c++/12/bits/stl_algo.h:3696:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<long long int*, std::vector<long long int> >’ changed in GCC 7.1
+/root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-opt.cpp: In function ‘void ggml_opt_dataset_shuffle(ggml_opt_context_t, ggml_opt_dataset_t, int64_t)’:
+/root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-opt.cpp:154:21: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<long long int*, std::vector<long long int> >’ changed in GCC 7.1
+  154 |         std::shuffle(dataset->permutation.begin(), dataset->permutation.end(), opt_ctx->rng);
+      |         ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-opt.cpp:160:17: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<long long int*, std::vector<long long int> >’ changed in GCC 7.1
+  160 |     std::shuffle(dataset->permutation.begin(), dataset->permutation.begin() + ishard_max, opt_ctx->rng);
+      |     ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function ‘void ggml_opt_dataset_shuffle(ggml_opt_context_t, ggml_opt_dataset_t, int64_t)’,
+    inlined from ‘void ggml_opt_fit(ggml_backend_sched_t, ggml_context*, ggml_tensor*, ggml_tensor*, ggml_opt_dataset_t, ggml_opt_loss_type, ggml_opt_optimizer_type, ggml_opt_get_optimizer_params, int64_t, int64_t, float, bool)’ at /root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-opt.cpp:1042:33:
+/root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-opt.cpp:154:21: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<long long int*, std::vector<long long int> >’ changed in GCC 7.1
+  154 |         std::shuffle(dataset->permutation.begin(), dataset->permutation.end(), opt_ctx->rng);
+      |         ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 17%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+[ 20%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+[ 22%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+In file included from /usr/include/c++/12/map:60,
+                 from /root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-backend-meta.cpp:14:
+/usr/include/c++/12/bits/stl_tree.h: In function ‘std::_Rb_tree<_Key, _Val, _KeyOfValue, _Compare, _Alloc>::iterator std::_Rb_tree<_Key, _Val, _KeyOfValue, _Compare, _Alloc>::_M_emplace_hint_unique(const_iterator, _Args&& ...) [with _Args = {const std::piecewise_construct_t&, std::tuple<const std::pair<const ggml_tensor*, bool>&>, std::tuple<>}; _Key = std::pair<const ggml_tensor*, bool>; _Val = std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> >; _KeyOfValue = std::_Select1st<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >; _Compare = std::less<std::pair<const ggml_tensor*, bool> >; _Alloc = std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >]’:
+/usr/include/c++/12/bits/stl_tree.h:2457:7: note: parameter passing for argument of type ‘std::_Rb_tree<std::pair<const ggml_tensor*, bool>, std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> >, std::_Select1st<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >, std::less<std::pair<const ggml_tensor*, bool> >, std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > > >::const_iterator’ changed in GCC 7.1
+ 2457 |       _Rb_tree<_Key, _Val, _KeyOfValue, _Compare, _Alloc>::
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/map:61:
+In member function ‘std::map<_Key, _Tp, _Compare, _Alloc>::mapped_type& std::map<_Key, _Tp, _Compare, _Alloc>::operator[](const key_type&) [with _Key = std::pair<const ggml_tensor*, bool>; _Tp = std::pair<ggml_backend_meta_split_state, char [248]>; _Compare = std::less<std::pair<const ggml_tensor*, bool> >; _Alloc = std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >]’,
+    inlined from ‘ggml_backend_meta_split_state ggml_backend_meta_get_split_state(ggml_backend_meta_simple_tensor_container&, const ggml_tensor*, bool)’ at /root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-backend-meta.cpp:1121:39:
+/usr/include/c++/12/bits/stl_map.h:511:44: note: parameter passing for argument of type ‘std::_Rb_tree<std::pair<const ggml_tensor*, bool>, std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> >, std::_Select1st<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >, std::less<std::pair<const ggml_tensor*, bool> >, std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > > >::const_iterator’ changed in GCC 7.1
+  511 |           __i = _M_t._M_emplace_hint_unique(__i, std::piecewise_construct,
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  512 |                                             std::tuple<const key_type&>(__k),
+      |                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  513 |                                             std::tuple<>());
+      |                                             ~~~~~~~~~~~~~~~
+In member function ‘std::map<_Key, _Tp, _Compare, _Alloc>::mapped_type& std::map<_Key, _Tp, _Compare, _Alloc>::operator[](const key_type&) [with _Key = std::pair<const ggml_tensor*, bool>; _Tp = std::pair<ggml_backend_meta_split_state, char [248]>; _Compare = std::less<std::pair<const ggml_tensor*, bool> >; _Alloc = std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >]’,
+    inlined from ‘ggml_backend_meta_split_state ggml_backend_meta_get_split_state(ggml_backend_meta_simple_tensor_container&, const ggml_tensor*, bool)’ at /root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-backend-meta.cpp:1122:46:
+/usr/include/c++/12/bits/stl_map.h:511:44: note: parameter passing for argument of type ‘std::_Rb_tree<std::pair<const ggml_tensor*, bool>, std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> >, std::_Select1st<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >, std::less<std::pair<const ggml_tensor*, bool> >, std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > > >::const_iterator’ changed in GCC 7.1
+  511 |           __i = _M_t._M_emplace_hint_unique(__i, std::piecewise_construct,
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  512 |                                             std::tuple<const key_type&>(__k),
+      |                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  513 |                                             std::tuple<>());
+      |                                             ~~~~~~~~~~~~~~~
+In member function ‘std::map<_Key, _Tp, _Compare, _Alloc>::mapped_type& std::map<_Key, _Tp, _Compare, _Alloc>::operator[](const key_type&) [with _Key = std::pair<const ggml_tensor*, bool>; _Tp = std::pair<ggml_backend_meta_split_state, char [248]>; _Compare = std::less<std::pair<const ggml_tensor*, bool> >; _Alloc = std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >]’,
+    inlined from ‘ggml_backend_meta_split_state ggml_backend_meta_get_split_state(ggml_backend_meta_simple_tensor_container&, const ggml_tensor*, bool)’ at /root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-backend-meta.cpp:1150:90:
+/usr/include/c++/12/bits/stl_map.h:511:44: note: parameter passing for argument of type ‘std::_Rb_tree<std::pair<const ggml_tensor*, bool>, std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> >, std::_Select1st<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >, std::less<std::pair<const ggml_tensor*, bool> >, std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > > >::const_iterator’ changed in GCC 7.1
+  511 |           __i = _M_t._M_emplace_hint_unique(__i, std::piecewise_construct,
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  512 |                                             std::tuple<const key_type&>(__k),
+      |                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  513 |                                             std::tuple<>());
+      |                                             ~~~~~~~~~~~~~~~
+In member function ‘std::map<_Key, _Tp, _Compare, _Alloc>::mapped_type& std::map<_Key, _Tp, _Compare, _Alloc>::operator[](const key_type&) [with _Key = std::pair<const ggml_tensor*, bool>; _Tp = std::pair<ggml_backend_meta_split_state, char [248]>; _Compare = std::less<std::pair<const ggml_tensor*, bool> >; _Alloc = std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >]’,
+    inlined from ‘ggml_backend_meta_split_state ggml_backend_meta_get_split_state(ggml_backend_meta_simple_tensor_container&, const ggml_tensor*, bool)’ at /root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-backend-meta.cpp:1153:13:
+/usr/include/c++/12/bits/stl_map.h:511:44: note: parameter passing for argument of type ‘std::_Rb_tree<std::pair<const ggml_tensor*, bool>, std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> >, std::_Select1st<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >, std::less<std::pair<const ggml_tensor*, bool> >, std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > > >::const_iterator’ changed in GCC 7.1
+  511 |           __i = _M_t._M_emplace_hint_unique(__i, std::piecewise_construct,
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  512 |                                             std::tuple<const key_type&>(__k),
+      |                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  513 |                                             std::tuple<>());
+      |                                             ~~~~~~~~~~~~~~~
+In member function ‘std::map<_Key, _Tp, _Compare, _Alloc>::mapped_type& std::map<_Key, _Tp, _Compare, _Alloc>::operator[](const key_type&) [with _Key = std::pair<const ggml_tensor*, bool>; _Tp = std::pair<ggml_backend_meta_split_state, char [248]>; _Compare = std::less<std::pair<const ggml_tensor*, bool> >; _Alloc = std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >]’,
+    inlined from ‘ggml_backend_meta_split_state ggml_backend_meta_get_split_state(ggml_backend_meta_simple_tensor_container&, const ggml_tensor*, bool)’ at /root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-backend-meta.cpp:1158:71:
+/usr/include/c++/12/bits/stl_map.h:511:44: note: parameter passing for argument of type ‘std::_Rb_tree<std::pair<const ggml_tensor*, bool>, std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> >, std::_Select1st<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > >, std::less<std::pair<const ggml_tensor*, bool> >, std::allocator<std::pair<const std::pair<const ggml_tensor*, bool>, std::pair<ggml_backend_meta_split_state, char [248]> > > >::const_iterator’ changed in GCC 7.1
+  511 |           __i = _M_t._M_emplace_hint_unique(__i, std::piecewise_construct,
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  512 |                                             std::tuple<const key_type&>(__k),
+      |                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  513 |                                             std::tuple<>());
+      |                                             ~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/vector:70,
+                 from /root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-impl.h:763,
+                 from /root/bench/stt-arm-work/whisper.cpp/ggml/src/gguf.cpp:3:
+/usr/include/c++/12/bits/vector.tcc: In member function ‘void std::vector<_Tp, _Alloc>::_M_realloc_insert(iterator, _Args&& ...) [with _Args = {const gguf_tensor_info&}; _Tp = gguf_tensor_info; _Alloc = std::allocator<gguf_tensor_info>]’:
+/usr/include/c++/12/bits/vector.tcc:439:7: note: parameter passing for argument of type ‘std::vector<gguf_tensor_info>::iterator’ changed in GCC 7.1
+  439 |       vector<_Tp, _Alloc>::
+      |       ^~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/vector:64:
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = gguf_tensor_info; _Alloc = std::allocator<gguf_tensor_info>]’,
+    inlined from ‘void gguf_add_tensor(gguf_context*, const ggml_tensor*)’ at /root/bench/stt-arm-work/whisper.cpp/ggml/src/gguf.cpp:1421:24:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<gguf_tensor_info*, std::vector<gguf_tensor_info> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = gguf_tensor_info; _Alloc = std::allocator<gguf_tensor_info>]’,
+    inlined from ‘gguf_context* gguf_init_from_reader(const gguf_reader&, gguf_init_params)’ at /root/bench/stt-arm-work/whisper.cpp/ggml/src/gguf.cpp:770:28:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<gguf_tensor_info*, std::vector<gguf_tensor_info> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+[ 25%] Linking CXX static library libggml-base.a
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 25%] Built target ggml-base
+[ 32%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
+[ 32%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
+[ 32%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
+[ 35%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
+[ 37%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
+/root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-cpu/ggml-cpu.c: In function ‘ggml_thread_apply_affinity’:
+/root/bench/stt-arm-work/whisper.cpp/ggml/src/ggml-cpu/ggml-cpu.c:2666:81: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+ 2666 |         fprintf(stderr, "warn: failed to set affinity mask 0x%llx : %s (%d)\n", (unsigned long long)mask, strerror(err), err);
+      |                                                                                 ^
+[ 40%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
+[ 42%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
+[ 45%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
+[ 47%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o
+[ 50%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o
+[ 52%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
+[ 55%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
+[ 57%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
+[ 60%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
+[ 62%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/quants.c.o
+[ 65%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/repack.cpp.o
+[ 67%] Linking CXX static library libggml-cpu.a
+[ 67%] Built target ggml-cpu
+[ 72%] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o
+[ 72%] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o
+[ 75%] Linking CXX static library libggml.a
+[ 75%] Built target ggml
+[ 77%] Building CXX object src/CMakeFiles/whisper.dir/whisper.cpp.o
+[ 80%] Building CXX object src/CMakeFiles/whisper.dir/aneforge/whisper-aneforge.cpp.o
+/root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp: In function ‘whisper_state* whisper_init_state(whisper_context*)’:
+/root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:3517:26: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 4 has type ‘unsigned int’ [-Wformat=]
+ 3517 |         WHISPER_LOG_INFO("%s: alignment heads masks size = %ld B\n", __func__, memory_size);
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~            ~~~~~~~~~~~
+      |                                                                                |
+      |                                                                                unsigned int
+/root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:129:75: note: in definition of macro ‘WHISPER_LOG_INFO’
+  129 | #define WHISPER_LOG_INFO(...)  whisper_log_internal(GGML_LOG_LEVEL_INFO , __VA_ARGS__)
+      |                                                                           ^~~~~~~~~~~
+/root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:3517:62: note: format string is defined here
+ 3517 |         WHISPER_LOG_INFO("%s: alignment heads masks size = %ld B\n", __func__, memory_size);
+      |                                                            ~~^
+      |                                                              |
+      |                                                              long int
+      |                                                            %d
+In file included from /usr/include/c++/12/bits/stl_algo.h:60,
+                 from /usr/include/c++/12/algorithm:61,
+                 from /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:24:
+/usr/include/c++/12/bits/stl_heap.h: In function ‘void std::__adjust_heap(_RandomAccessIterator, _Distance, _Distance, _Tp, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<vad_time_mapping*, vector<vad_time_mapping> >; _Distance = int; _Tp = vad_time_mapping; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_vad(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)::<lambda(const vad_time_mapping&, const vad_time_mapping&)> >]’:
+/usr/include/c++/12/bits/stl_heap.h:224:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+  224 |     __adjust_heap(_RandomAccessIterator __first, _Distance __holeIndex,
+      |     ^~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_heap.h: In function ‘void std::__adjust_heap(_RandomAccessIterator, _Distance, _Distance, _Tp, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_pair<double, int>*, vector<whisper_pair<double, int> > >; _Distance = int; _Tp = whisper_pair<double, int>; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)::<lambda(const pair_type&, const pair_type&)> >]’:
+/usr/include/c++/12/bits/stl_heap.h:224:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+/usr/include/c++/12/bits/stl_heap.h: In function ‘void std::__adjust_heap(_RandomAccessIterator, _Distance, _Distance, _Tp, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_pair<double, int>*, vector<whisper_pair<double, int> > >; _Distance = int; _Tp = whisper_pair<double, int>; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_sample_token_topk(whisper_context&, whisper_decoder&, int)::<lambda(const pair_type&, const pair_type&)> >]’:
+/usr/include/c++/12/bits/stl_heap.h:224:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+/usr/include/c++/12/bits/stl_algo.h: In function ‘void std::__insertion_sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_pair<double, int>*, vector<whisper_pair<double, int> > >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)::<lambda(const pair_type&, const pair_type&)> >]’:
+/usr/include/c++/12/bits/stl_algo.h:1802:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+ 1802 |     __insertion_sort(_RandomAccessIterator __first,
+      |     ^~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h:1802:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+/usr/include/c++/12/bits/stl_algo.h: In function ‘void std::__insertion_sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<vad_time_mapping*, vector<vad_time_mapping> >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_vad(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)::<lambda(const vad_time_mapping&, const vad_time_mapping&)> >]’:
+/usr/include/c++/12/bits/stl_algo.h:1802:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+/usr/include/c++/12/bits/stl_algo.h:1802:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+/usr/include/c++/12/bits/stl_algo.h: In function ‘void std::__introsort_loop(_RandomAccessIterator, _RandomAccessIterator, _Size, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_pair<double, int>*, vector<whisper_pair<double, int> > >; _Size = int; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)::<lambda(const pair_type&, const pair_type&)> >]’:
+/usr/include/c++/12/bits/stl_algo.h:1908:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+ 1908 |     __introsort_loop(_RandomAccessIterator __first,
+      |     ^~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h:1908:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+/usr/include/c++/12/bits/stl_algo.h:1922:32: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+ 1922 |           std::__introsort_loop(__cut, __last, __depth_limit, __comp);
+      |           ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h: In function ‘void std::__introsort_loop(_RandomAccessIterator, _RandomAccessIterator, _Size, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<vad_time_mapping*, vector<vad_time_mapping> >; _Size = int; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_vad(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)::<lambda(const vad_time_mapping&, const vad_time_mapping&)> >]’:
+/usr/include/c++/12/bits/stl_algo.h:1908:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+ 1908 |     __introsort_loop(_RandomAccessIterator __first,
+      |     ^~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h:1908:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+/usr/include/c++/12/bits/stl_algo.h:1922:32: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+ 1922 |           std::__introsort_loop(__cut, __last, __depth_limit, __comp);
+      |           ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h: In function ‘void std::__unguarded_linear_insert(_RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Compare = __gnu_cxx::__ops::_Val_comp_iter<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::<lambda(const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&, const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&)> >]’:
+/usr/include/c++/12/bits/stl_algo.h:1782:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+ 1782 |     __unguarded_linear_insert(_RandomAccessIterator __last,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h: In function ‘void std::__insertion_sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::<lambda(const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&, const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&)> >]’:
+/usr/include/c++/12/bits/stl_algo.h:1802:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+ 1802 |     __insertion_sort(_RandomAccessIterator __first,
+      |     ^~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h:1802:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+/usr/include/c++/12/bits/stl_heap.h: In function ‘void std::__adjust_heap(_RandomAccessIterator, _Distance, _Distance, _Tp, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Distance = int; _Tp = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::<lambda(const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&, const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&)> >]’:
+/usr/include/c++/12/bits/stl_heap.h:224:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+  224 |     __adjust_heap(_RandomAccessIterator __first, _Distance __holeIndex,
+      |     ^~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h: In function ‘void std::__introsort_loop(_RandomAccessIterator, _RandomAccessIterator, _Size, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Size = int; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::<lambda(const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&, const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&)> >]’:
+/usr/include/c++/12/bits/stl_algo.h:1908:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+ 1908 |     __introsort_loop(_RandomAccessIterator __first,
+      |     ^~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h:1908:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+/usr/include/c++/12/bits/stl_algo.h:1922:32: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+ 1922 |           std::__introsort_loop(__cut, __last, __depth_limit, __comp);
+      |           ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/vector:70,
+                 from /usr/include/c++/12/functional:62,
+                 from /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:34:
+/usr/include/c++/12/bits/vector.tcc: In member function ‘void std::vector<_Tp, _Alloc>::_M_realloc_insert(iterator, _Args&& ...) [with _Args = {float&, const int&}; _Tp = whisper_pair<double, int>; _Alloc = std::allocator<whisper_pair<double, int> >]’:
+/usr/include/c++/12/bits/vector.tcc:439:7: note: parameter passing for argument of type ‘std::vector<whisper_pair<double, int> >::iterator’ changed in GCC 7.1
+  439 |       vector<_Tp, _Alloc>::
+      |       ^~~~~~~~~~~~~~~~~~~
+In member function ‘std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {float&, const int&}; _Tp = whisper_pair<double, int>; _Alloc = std::allocator<whisper_pair<double, int> >]’,
+    inlined from ‘int whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:4198:31:
+/usr/include/c++/12/bits/vector.tcc:123:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+  123 |           _M_realloc_insert(end(), std::forward<_Args>(__args)...);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function ‘void std::__sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_pair<double, int>*, vector<whisper_pair<double, int> > >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)::<lambda(const pair_type&, const pair_type&)> >]’,
+    inlined from ‘void std::sort(_RAIter, _RAIter, _Compare) [with _RAIter = __gnu_cxx::__normal_iterator<whisper_pair<double, int>*, vector<whisper_pair<double, int> > >; _Compare = whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)::<lambda(const pair_type&, const pair_type&)>]’ at /usr/include/c++/12/bits/stl_algo.h:4853:18,
+    inlined from ‘int whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:4204:18:
+/usr/include/c++/12/bits/stl_algo.h:1937:32: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+ 1937 |           std::__introsort_loop(__first, __last,
+      |           ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+ 1938 |                                 std::__lg(__last - __first) * 2,
+      |                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1939 |                                 __comp);
+      |                                 ~~~~~~~
+In function ‘void std::__final_insertion_sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_pair<double, int>*, vector<whisper_pair<double, int> > >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)::<lambda(const pair_type&, const pair_type&)> >]’,
+    inlined from ‘void std::__sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_pair<double, int>*, vector<whisper_pair<double, int> > >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)::<lambda(const pair_type&, const pair_type&)> >]’ at /usr/include/c++/12/bits/stl_algo.h:1940:31,
+    inlined from ‘void std::sort(_RAIter, _RAIter, _Compare) [with _RAIter = __gnu_cxx::__normal_iterator<whisper_pair<double, int>*, vector<whisper_pair<double, int> > >; _Compare = whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)::<lambda(const pair_type&, const pair_type&)>]’ at /usr/include/c++/12/bits/stl_algo.h:4853:18,
+    inlined from ‘int whisper_lang_auto_detect_internal(whisper_context*, whisper_state*, int, int, float*, ggml_abort_callback, void*)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:4204:18:
+/usr/include/c++/12/bits/stl_algo.h:1849:32: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+ 1849 |           std::__insertion_sort(__first, __first + int(_S_threshold), __comp);
+      |           ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h:1854:30: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_pair<double, int>*, std::vector<whisper_pair<double, int> > >’ changed in GCC 7.1
+ 1854 |         std::__insertion_sort(__first, __last, __comp);
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/vector.tcc: In member function ‘void std::vector<_Tp, _Alloc>::_M_realloc_insert(iterator, _Args&& ...) [with _Args = {const vad_time_mapping&}; _Tp = vad_time_mapping; _Alloc = std::allocator<vad_time_mapping>]’:
+/usr/include/c++/12/bits/vector.tcc:439:7: note: parameter passing for argument of type ‘std::vector<vad_time_mapping>::iterator’ changed in GCC 7.1
+  439 |       vector<_Tp, _Alloc>::
+      |       ^~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/vector.tcc: In member function ‘void std::vector<_Tp, _Alloc>::_M_realloc_insert(iterator, _Args&& ...) [with _Args = {const whisper_state::vad_segment_info&}; _Tp = whisper_state::vad_segment_info; _Alloc = std::allocator<whisper_state::vad_segment_info>]’:
+/usr/include/c++/12/bits/vector.tcc:439:7: note: parameter passing for argument of type ‘std::vector<whisper_state::vad_segment_info>::iterator’ changed in GCC 7.1
+/usr/include/c++/12/bits/vector.tcc: In member function ‘void std::vector<_Tp, _Alloc>::_M_realloc_insert(iterator, _Args&& ...) [with _Args = {const whisper_token_data&}; _Tp = whisper_token_data; _Alloc = std::allocator<whisper_token_data>]’:
+/usr/include/c++/12/bits/vector.tcc:439:7: note: parameter passing for argument of type ‘std::vector<whisper_token_data>::iterator’ changed in GCC 7.1
+/usr/include/c++/12/bits/vector.tcc: In member function ‘void std::vector<_Tp, _Alloc>::_M_realloc_insert(iterator, _Args&& ...) [with _Args = {whisper_segment}; _Tp = whisper_segment; _Alloc = std::allocator<whisper_segment>]’:
+/usr/include/c++/12/bits/vector.tcc:439:7: note: parameter passing for argument of type ‘std::vector<whisper_segment>::iterator’ changed in GCC 7.1
+/usr/include/c++/12/bits/vector.tcc: In function ‘std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {whisper_segment}; _Tp = whisper_segment; _Alloc = std::allocator<whisper_segment>]’:
+/usr/include/c++/12/bits/vector.tcc:123:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_segment*, std::vector<whisper_segment> >’ changed in GCC 7.1
+  123 |           _M_realloc_insert(end(), std::forward<_Args>(__args)...);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/vector.tcc: In member function ‘void std::vector<_Tp, _Alloc>::_M_realloc_insert(iterator, _Args&& ...) [with _Args = {vad_time_mapping}; _Tp = vad_time_mapping; _Alloc = std::allocator<vad_time_mapping>]’:
+/usr/include/c++/12/bits/vector.tcc:439:7: note: parameter passing for argument of type ‘std::vector<vad_time_mapping>::iterator’ changed in GCC 7.1
+  439 |       vector<_Tp, _Alloc>::
+      |       ^~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/vector:64:
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = vad_time_mapping; _Alloc = std::allocator<vad_time_mapping>]’,
+    inlined from ‘bool whisper_vad.constprop(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:6915:51:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = vad_time_mapping; _Alloc = std::allocator<vad_time_mapping>]’,
+    inlined from ‘bool whisper_vad.constprop(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:6916:51:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = whisper_state::vad_segment_info; _Alloc = std::allocator<whisper_state::vad_segment_info>]’,
+    inlined from ‘bool whisper_vad.constprop(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:6920:51:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_state::vad_segment_info*, std::vector<whisper_state::vad_segment_info> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {vad_time_mapping}; _Tp = vad_time_mapping; _Alloc = std::allocator<vad_time_mapping>]’,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(value_type&&) [with _Tp = vad_time_mapping; _Alloc = std::allocator<vad_time_mapping>]’ at /usr/include/c++/12/bits/stl_vector.h:1294:21,
+    inlined from ‘bool whisper_vad.constprop(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:6936:55:
+/usr/include/c++/12/bits/vector.tcc:123:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+  123 |           _M_realloc_insert(end(), std::forward<_Args>(__args)...);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In member function ‘std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {vad_time_mapping}; _Tp = vad_time_mapping; _Alloc = std::allocator<vad_time_mapping>]’,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(value_type&&) [with _Tp = vad_time_mapping; _Alloc = std::allocator<vad_time_mapping>]’ at /usr/include/c++/12/bits/stl_vector.h:1294:21,
+    inlined from ‘bool whisper_vad.constprop(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:6937:55:
+/usr/include/c++/12/bits/vector.tcc:123:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+  123 |           _M_realloc_insert(end(), std::forward<_Args>(__args)...);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function ‘void std::__sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<vad_time_mapping*, vector<vad_time_mapping> >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_vad(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)::<lambda(const vad_time_mapping&, const vad_time_mapping&)> >]’,
+    inlined from ‘void std::sort(_RAIter, _RAIter, _Compare) [with _RAIter = __gnu_cxx::__normal_iterator<vad_time_mapping*, vector<vad_time_mapping> >; _Compare = whisper_vad(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)::<lambda(const vad_time_mapping&, const vad_time_mapping&)>]’ at /usr/include/c++/12/bits/stl_algo.h:4853:18,
+    inlined from ‘bool whisper_vad.constprop(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:6947:18:
+/usr/include/c++/12/bits/stl_algo.h:1937:32: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+ 1937 |           std::__introsort_loop(__first, __last,
+      |           ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+ 1938 |                                 std::__lg(__last - __first) * 2,
+      |                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1939 |                                 __comp);
+      |                                 ~~~~~~~
+In function ‘void std::__final_insertion_sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<vad_time_mapping*, vector<vad_time_mapping> >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_vad(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)::<lambda(const vad_time_mapping&, const vad_time_mapping&)> >]’,
+    inlined from ‘void std::__sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<vad_time_mapping*, vector<vad_time_mapping> >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_vad(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)::<lambda(const vad_time_mapping&, const vad_time_mapping&)> >]’ at /usr/include/c++/12/bits/stl_algo.h:1940:31,
+    inlined from ‘void std::sort(_RAIter, _RAIter, _Compare) [with _RAIter = __gnu_cxx::__normal_iterator<vad_time_mapping*, vector<vad_time_mapping> >; _Compare = whisper_vad(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)::<lambda(const vad_time_mapping&, const vad_time_mapping&)>]’ at /usr/include/c++/12/bits/stl_algo.h:4853:18,
+    inlined from ‘bool whisper_vad.constprop(whisper_context*, whisper_state*, whisper_full_params, const float*, int, std::vector<float>&)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:6947:18:
+/usr/include/c++/12/bits/stl_algo.h:1849:32: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+ 1849 |           std::__insertion_sort(__first, __first + int(_S_threshold), __comp);
+      |           ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h:1854:30: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<vad_time_mapping*, std::vector<vad_time_mapping> >’ changed in GCC 7.1
+ 1854 |         std::__insertion_sort(__first, __last, __comp);
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/memory:66,
+                 from /root/bench/stt-arm-work/whisper.cpp/ggml/src/../include/ggml-cpp.h:11,
+                 from /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:5:
+/usr/include/c++/12/bits/stl_uninitialized.h: In function ‘_ForwardIterator std::__do_uninit_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _ForwardIterator = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*]’:
+/usr/include/c++/12/bits/stl_uninitialized.h:113:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+  113 |     __do_uninit_copy(_InputIterator __first, _InputIterator __last,
+      |     ^~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_uninitialized.h:113:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+/usr/include/c++/12/bits/vector.tcc: In function ‘void std::vector<_Tp, _Alloc>::_M_range_insert(iterator, _ForwardIterator, _ForwardIterator, std::forward_iterator_tag) [with _ForwardIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Tp = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate; _Alloc = std::allocator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate>]’:
+/usr/include/c++/12/bits/vector.tcc:739:7: note: parameter passing for argument of type ‘std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate>::iterator’ changed in GCC 7.1
+  739 |       vector<_Tp, _Alloc>::
+      |       ^~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/vector.tcc:739:7: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+/usr/include/c++/12/bits/vector.tcc:739:7: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+In static member function ‘static _ForwardIterator std::__uninitialized_copy<_TrivialValueTypes>::__uninit_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _ForwardIterator = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*; bool _TrivialValueTypes = false]’,
+    inlined from ‘_ForwardIterator std::uninitialized_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _ForwardIterator = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*]’ at /usr/include/c++/12/bits/stl_uninitialized.h:185:15,
+    inlined from ‘_ForwardIterator std::__uninitialized_copy_a(_InputIterator, _InputIterator, _ForwardIterator, allocator<_Tp>&) [with _InputIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _ForwardIterator = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*; _Tp = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate]’ at /usr/include/c++/12/bits/stl_uninitialized.h:372:37,
+    inlined from ‘void std::vector<_Tp, _Alloc>::_M_range_insert(iterator, _ForwardIterator, _ForwardIterator, std::forward_iterator_tag) [with _ForwardIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Tp = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate; _Alloc = std::allocator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate>]’ at /usr/include/c++/12/bits/vector.tcc:769:34:
+/usr/include/c++/12/bits/stl_uninitialized.h:137:39: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+  137 |         { return std::__do_uninit_copy(__first, __last, __result); }
+      |                  ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+In static member function ‘static _ForwardIterator std::__uninitialized_copy<_TrivialValueTypes>::__uninit_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _ForwardIterator = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*; bool _TrivialValueTypes = false]’,
+    inlined from ‘_ForwardIterator std::uninitialized_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _ForwardIterator = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*]’ at /usr/include/c++/12/bits/stl_uninitialized.h:185:15,
+    inlined from ‘_ForwardIterator std::__uninitialized_copy_a(_InputIterator, _InputIterator, _ForwardIterator, allocator<_Tp>&) [with _InputIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _ForwardIterator = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*; _Tp = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate]’ at /usr/include/c++/12/bits/stl_uninitialized.h:372:37,
+    inlined from ‘void std::vector<_Tp, _Alloc>::_M_range_insert(iterator, _ForwardIterator, _ForwardIterator, std::forward_iterator_tag) [with _ForwardIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Tp = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate; _Alloc = std::allocator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate>]’ at /usr/include/c++/12/bits/vector.tcc:796:38:
+/usr/include/c++/12/bits/stl_uninitialized.h:137:39: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+  137 |         { return std::__do_uninit_copy(__first, __last, __result); }
+      |                  ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/vector.tcc: In member function ‘void std::vector<_Tp, _Alloc>::_M_realloc_insert(iterator, _Args&& ...) [with _Args = {const double&}; _Tp = double; _Alloc = std::allocator<double>]’:
+/usr/include/c++/12/bits/vector.tcc:439:7: note: parameter passing for argument of type ‘std::vector<double>::iterator’ changed in GCC 7.1
+  439 |       vector<_Tp, _Alloc>::
+      |       ^~~~~~~~~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = double; _Alloc = std::allocator<double>]’,
+    inlined from ‘std::back_insert_iterator<_Container>& std::back_insert_iterator<_Container>::operator=(const typename _Container::value_type&) [with _Container = std::vector<double>]’ at /usr/include/c++/12/bits/stl_iterator.h:735:22,
+    inlined from ‘_OutputIterator std::partial_sum(_InputIterator, _InputIterator, _OutputIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<double*, vector<double> >; _OutputIterator = back_insert_iterator<vector<double> >]’ at /usr/include/c++/12/bits/stl_numeric.h:270:17,
+    inlined from ‘void std::discrete_distribution<_IntType>::param_type::_M_initialize() [with _IntType = int]’ at /usr/include/c++/12/bits/random.tcc:2679:23:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<double*, std::vector<double> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = double; _Alloc = std::allocator<double>]’,
+    inlined from ‘std::back_insert_iterator<_Container>& std::back_insert_iterator<_Container>::operator=(const typename _Container::value_type&) [with _Container = std::vector<double>]’ at /usr/include/c++/12/bits/stl_iterator.h:735:22,
+    inlined from ‘_OutputIterator std::partial_sum(_InputIterator, _InputIterator, _OutputIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<double*, vector<double> >; _OutputIterator = back_insert_iterator<vector<double> >]’ at /usr/include/c++/12/bits/stl_numeric.h:274:16,
+    inlined from ‘void std::discrete_distribution<_IntType>::param_type::_M_initialize() [with _IntType = int]’ at /usr/include/c++/12/bits/random.tcc:2679:23:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<double*, std::vector<double> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = whisper_token_data; _Alloc = std::allocator<whisper_token_data>]’,
+    inlined from ‘whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::<lambda()>’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:7424:91:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_token_data*, std::vector<whisper_token_data> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::_M_insert_dispatch(iterator, _InputIterator, _InputIterator, std::__false_type) [with _InputIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Tp = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate; _Alloc = std::allocator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate>]’,
+    inlined from ‘std::vector<_Tp, _Alloc>::iterator std::vector<_Tp, _Alloc>::insert(const_iterator, _InputIterator, _InputIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; <template-parameter-2-2> = void; _Tp = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate; _Alloc = std::allocator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate>]’ at /usr/include/c++/12/bits/stl_vector.h:1481:22,
+    inlined from ‘int whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:7453:43:
+/usr/include/c++/12/bits/stl_vector.h:1779:26: note: parameter passing for argument of type ‘std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate>::iterator’ changed in GCC 7.1
+ 1779 |           _M_range_insert(__pos, __first, __last,
+      |           ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+ 1780 |                           std::__iterator_category(__first));
+      |                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_vector.h:1779:26: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+In function ‘void std::__sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::<lambda(const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&, const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&)> >]’,
+    inlined from ‘void std::sort(_RAIter, _RAIter, _Compare) [with _RAIter = __gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Compare = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::<lambda(const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&, const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&)>]’ at /usr/include/c++/12/bits/stl_algo.h:4853:18,
+    inlined from ‘int whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:7462:30:
+/usr/include/c++/12/bits/stl_algo.h:1937:32: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+ 1937 |           std::__introsort_loop(__first, __last,
+      |           ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+ 1938 |                                 std::__lg(__last - __first) * 2,
+      |                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1939 |                                 __comp);
+      |                                 ~~~~~~~
+In function ‘void std::__final_insertion_sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::<lambda(const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&, const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&)> >]’,
+    inlined from ‘void std::__sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::<lambda(const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&, const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&)> >]’ at /usr/include/c++/12/bits/stl_algo.h:1940:31,
+    inlined from ‘void std::sort(_RAIter, _RAIter, _Compare) [with _RAIter = __gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >; _Compare = whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::<lambda(const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&, const whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate&)>]’ at /usr/include/c++/12/bits/stl_algo.h:4853:18,
+    inlined from ‘int whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:7462:30:
+/usr/include/c++/12/bits/stl_algo.h:1849:32: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+ 1849 |           std::__insertion_sort(__first, __first + int(_S_threshold), __comp);
+      |           ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_algo.h:1854:30: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate*, std::vector<whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)::beam_candidate> >’ changed in GCC 7.1
+ 1854 |         std::__insertion_sort(__first, __last, __comp);
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = whisper_token_data; _Alloc = std::allocator<whisper_token_data>]’,
+    inlined from ‘int whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:7839:67:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_token_data*, std::vector<whisper_token_data> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = whisper_token_data; _Alloc = std::allocator<whisper_token_data>]’,
+    inlined from ‘int whisper_full_with_state(whisper_context*, whisper_state*, whisper_full_params, const float*, int)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:7887:59:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_token_data*, std::vector<whisper_token_data> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {whisper_segment}; _Tp = whisper_segment; _Alloc = std::allocator<whisper_segment>]’,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(value_type&&) [with _Tp = whisper_segment; _Alloc = std::allocator<whisper_segment>]’ at /usr/include/c++/12/bits/stl_vector.h:1294:21,
+    inlined from ‘int whisper_full_parallel(whisper_context*, whisper_full_params, const float*, int, int)’ at /root/bench/stt-arm-work/whisper.cpp/src/whisper.cpp:8061:45:
+/usr/include/c++/12/bits/vector.tcc:123:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<whisper_segment*, std::vector<whisper_segment> >’ changed in GCC 7.1
+  123 |           _M_realloc_insert(end(), std::forward<_Args>(__args)...);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 82%] Linking CXX static library libwhisper.a
+[ 82%] Built target whisper
+[ 85%] Building CXX object examples/CMakeFiles/common.dir/common.cpp.o
+[ 87%] Building CXX object examples/CMakeFiles/common.dir/common-ggml.cpp.o
+[ 90%] Building CXX object examples/CMakeFiles/common.dir/common-whisper.cpp.o
+[ 92%] Building CXX object examples/CMakeFiles/common.dir/grammar-parser.cpp.o
+In file included from /usr/include/c++/12/bits/stl_algo.h:60,
+                 from /usr/include/c++/12/regex:50,
+                 from /root/bench/stt-arm-work/whisper.cpp/examples/common.cpp:10:
+/usr/include/c++/12/bits/stl_heap.h: In function ‘void std::__adjust_heap(_RandomAccessIterator, _Distance, _Distance, _Tp, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<pair<double, int>*, vector<pair<double, int> > >; _Distance = int; _Tp = pair<double, int>; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<gpt_sample_top_k_top_p(const gpt_vocab&, const float*, int, double, double, std::mt19937&)::<lambda(const pair<double, int>&, const pair<double, int>&)> >]’:
+/usr/include/c++/12/bits/stl_heap.h:224:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<std::pair<double, int>*, std::vector<std::pair<double, int> > >’ changed in GCC 7.1
+  224 |     __adjust_heap(_RandomAccessIterator __first, _Distance __holeIndex,
+      |     ^~~~~~~~~~~~~
+/usr/include/c++/12/bits/stl_heap.h: In function ‘void std::__adjust_heap(_RandomAccessIterator, _Distance, _Distance, _Tp, _Compare) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator<pair<double, int>*, vector<pair<double, int> > >; _Distance = int; _Tp = pair<double, int>; _Compare = __gnu_cxx::__ops::_Iter_comp_iter<gpt_sample_top_k_top_p_repeat(const gpt_vocab&, const float*, const int32_t*, size_t, int, double, double, int, float, std::mt19937&)::<lambda(const pair<double, int>&, const pair<double, int>&)> >]’:
+/usr/include/c++/12/bits/stl_heap.h:224:5: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<std::pair<double, int>*, std::vector<std::pair<double, int> > >’ changed in GCC 7.1
+In file included from /usr/include/c++/12/vector:70,
+                 from /root/bench/stt-arm-work/whisper.cpp/examples/common.h:7,
+                 from /root/bench/stt-arm-work/whisper.cpp/examples/common.cpp:3:
+/usr/include/c++/12/bits/vector.tcc: In member function ‘void std::vector<_Tp, _Alloc>::_M_realloc_insert(iterator, _Args&& ...) [with _Args = {const double&}; _Tp = double; _Alloc = std::allocator<double>]’:
+/usr/include/c++/12/bits/vector.tcc:439:7: note: parameter passing for argument of type ‘std::vector<double>::iterator’ changed in GCC 7.1
+  439 |       vector<_Tp, _Alloc>::
+      |       ^~~~~~~~~~~~~~~~~~~
+/usr/include/c++/12/bits/vector.tcc: In member function ‘void std::vector<_Tp, _Alloc>::_M_realloc_insert(iterator, _Args&& ...) [with _Args = {std::pair<double, int>}; _Tp = std::pair<double, int>; _Alloc = std::allocator<std::pair<double, int> >]’:
+/usr/include/c++/12/bits/vector.tcc:439:7: note: parameter passing for argument of type ‘std::vector<std::pair<double, int> >::iterator’ changed in GCC 7.1
+In file included from /usr/include/c++/12/vector:64:
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = double; _Alloc = std::allocator<double>]’,
+    inlined from ‘std::back_insert_iterator<_Container>& std::back_insert_iterator<_Container>::operator=(const typename _Container::value_type&) [with _Container = std::vector<double>]’ at /usr/include/c++/12/bits/stl_iterator.h:735:22,
+    inlined from ‘_OutputIterator std::partial_sum(_InputIterator, _InputIterator, _OutputIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<double*, vector<double> >; _OutputIterator = back_insert_iterator<vector<double> >]’ at /usr/include/c++/12/bits/stl_numeric.h:270:17,
+    inlined from ‘void std::discrete_distribution<_IntType>::param_type::_M_initialize() [with _IntType = int]’ at /usr/include/c++/12/bits/random.tcc:2679:23:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<double*, std::vector<double> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = double; _Alloc = std::allocator<double>]’,
+    inlined from ‘std::back_insert_iterator<_Container>& std::back_insert_iterator<_Container>::operator=(const typename _Container::value_type&) [with _Container = std::vector<double>]’ at /usr/include/c++/12/bits/stl_iterator.h:735:22,
+    inlined from ‘_OutputIterator std::partial_sum(_InputIterator, _InputIterator, _OutputIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<double*, vector<double> >; _OutputIterator = back_insert_iterator<vector<double> >]’ at /usr/include/c++/12/bits/stl_numeric.h:274:16,
+    inlined from ‘void std::discrete_distribution<_IntType>::param_type::_M_initialize() [with _IntType = int]’ at /usr/include/c++/12/bits/random.tcc:2679:23:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<double*, std::vector<double> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {std::pair<double, int>}; _Tp = std::pair<double, int>; _Alloc = std::allocator<std::pair<double, int> >]’,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(value_type&&) [with _Tp = std::pair<double, int>; _Alloc = std::allocator<std::pair<double, int> >]’ at /usr/include/c++/12/bits/stl_vector.h:1294:21,
+    inlined from ‘gpt_vocab::id gpt_sample_top_k_top_p_repeat(const gpt_vocab&, const float*, const int32_t*, size_t, int, double, double, int, float, std::mt19937&)’ at /root/bench/stt-arm-work/whisper.cpp/examples/common.cpp:532:36:
+/usr/include/c++/12/bits/vector.tcc:123:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<std::pair<double, int>*, std::vector<std::pair<double, int> > >’ changed in GCC 7.1
+  123 |           _M_realloc_insert(end(), std::forward<_Args>(__args)...);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In member function ‘std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {std::pair<double, int>}; _Tp = std::pair<double, int>; _Alloc = std::allocator<std::pair<double, int> >]’,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(value_type&&) [with _Tp = std::pair<double, int>; _Alloc = std::allocator<std::pair<double, int> >]’ at /usr/include/c++/12/bits/stl_vector.h:1294:21,
+    inlined from ‘gpt_vocab::id gpt_sample_top_k_top_p_repeat(const gpt_vocab&, const float*, const int32_t*, size_t, int, double, double, int, float, std::mt19937&)’ at /root/bench/stt-arm-work/whisper.cpp/examples/common.cpp:527:40:
+/usr/include/c++/12/bits/vector.tcc:123:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<std::pair<double, int>*, std::vector<std::pair<double, int> > >’ changed in GCC 7.1
+  123 |           _M_realloc_insert(end(), std::forward<_Args>(__args)...);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In member function ‘std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {std::pair<double, int>}; _Tp = std::pair<double, int>; _Alloc = std::allocator<std::pair<double, int> >]’,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(value_type&&) [with _Tp = std::pair<double, int>; _Alloc = std::allocator<std::pair<double, int> >]’ at /usr/include/c++/12/bits/stl_vector.h:1294:21,
+    inlined from ‘gpt_vocab::id gpt_sample_top_k_top_p_repeat(const gpt_vocab&, const float*, const int32_t*, size_t, int, double, double, int, float, std::mt19937&)’ at /root/bench/stt-arm-work/whisper.cpp/examples/common.cpp:529:40:
+/usr/include/c++/12/bits/vector.tcc:123:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<std::pair<double, int>*, std::vector<std::pair<double, int> > >’ changed in GCC 7.1
+  123 |           _M_realloc_insert(end(), std::forward<_Args>(__args)...);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = double; _Alloc = std::allocator<double>]’,
+    inlined from ‘gpt_vocab::id gpt_sample_top_k_top_p_repeat(const gpt_vocab&, const float*, const int32_t*, size_t, int, double, double, int, float, std::mt19937&)’ at /root/bench/stt-arm-work/whisper.cpp/examples/common.cpp:559:24:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<double*, std::vector<double> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In member function ‘std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {std::pair<double, int>}; _Tp = std::pair<double, int>; _Alloc = std::allocator<std::pair<double, int> >]’,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(value_type&&) [with _Tp = std::pair<double, int>; _Alloc = std::allocator<std::pair<double, int> >]’ at /usr/include/c++/12/bits/stl_vector.h:1294:21,
+    inlined from ‘gpt_vocab::id gpt_sample_top_k_top_p(const gpt_vocab&, const float*, int, double, double, std::mt19937&)’ at /root/bench/stt-arm-work/whisper.cpp/examples/common.cpp:417:32:
+/usr/include/c++/12/bits/vector.tcc:123:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<std::pair<double, int>*, std::vector<std::pair<double, int> > >’ changed in GCC 7.1
+  123 |           _M_realloc_insert(end(), std::forward<_Args>(__args)...);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In member function ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = double; _Alloc = std::allocator<double>]’,
+    inlined from ‘gpt_vocab::id gpt_sample_top_k_top_p(const gpt_vocab&, const float*, int, double, double, std::mt19937&)’ at /root/bench/stt-arm-work/whisper.cpp/examples/common.cpp:443:24:
+/usr/include/c++/12/bits/stl_vector.h:1287:28: note: parameter passing for argument of type ‘__gnu_cxx::__normal_iterator<double*, std::vector<double> >’ changed in GCC 7.1
+ 1287 |           _M_realloc_insert(end(), __x);
+      |           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+[ 95%] Linking CXX static library libcommon.a
+[ 95%] Built target common
+gmake[3]: Warning: File 'examples/libcommon.a' has modification time 0.85 s in the future
+[ 97%] Building CXX object examples/cli/CMakeFiles/whisper-cli.dir/cli.cpp.o
+[100%] Linking CXX executable ../../bin/whisper-cli
+/usr/bin/ld: ../libcommon.a(common-whisper.cpp.o): in function `ma_job_queue_post':
+common-whisper.cpp:(.text+0x15824): undefined reference to `__atomic_load_8'
+/usr/bin/ld: common-whisper.cpp:(.text+0x1584c): undefined reference to `__atomic_load_8'
+/usr/bin/ld: common-whisper.cpp:(.text+0x15864): undefined reference to `__atomic_load_8'
+/usr/bin/ld: common-whisper.cpp:(.text+0x158b8): undefined reference to `__atomic_compare_exchange_8'
+/usr/bin/ld: common-whisper.cpp:(.text+0x158f0): undefined reference to `__atomic_compare_exchange_8'
+/usr/bin/ld: common-whisper.cpp:(.text+0x1591c): undefined reference to `__atomic_compare_exchange_8'
+/usr/bin/ld: ../libcommon.a(common-whisper.cpp.o): in function `ma_job_queue_next':
+common-whisper.cpp:(.text+0x15974): undefined reference to `__atomic_load_8'
+/usr/bin/ld: common-whisper.cpp:(.text+0x15988): undefined reference to `__atomic_load_8'
+/usr/bin/ld: common-whisper.cpp:(.text+0x159b0): undefined reference to `__atomic_load_8'
+/usr/bin/ld: common-whisper.cpp:(.text+0x159c0): undefined reference to `__atomic_load_8'
+/usr/bin/ld: common-whisper.cpp:(.text+0x15a1c): undefined reference to `__atomic_compare_exchange_8'
+/usr/bin/ld: common-whisper.cpp:(.text+0x15a5c): undefined reference to `__atomic_compare_exchange_8'
+/usr/bin/ld: ../../ggml/src/libggml-base.a(ggml.c.o): in function `ggml_graph_next_uid':
+ggml.c:(.text+0x4e8): undefined reference to `__atomic_fetch_add_8'
+collect2: error: ld returned 1 exit status
+gmake[3]: *** [examples/cli/CMakeFiles/whisper-cli.dir/build.make:104: bin/whisper-cli] Error 1
+gmake[2]: *** [CMakeFiles/Makefile2:485: examples/cli/CMakeFiles/whisper-cli.dir/all] Error 2
+gmake[1]: *** [CMakeFiles/Makefile2:492: examples/cli/CMakeFiles/whisper-cli.dir/rule] Error 2
+gmake: *** [Makefile:247: whisper-cli] Error 2

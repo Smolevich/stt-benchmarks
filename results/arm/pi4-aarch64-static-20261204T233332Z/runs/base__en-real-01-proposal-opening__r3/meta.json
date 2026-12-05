@@ -1,0 +1,2 @@
+{"model": "base", "clip": "en-real-01-proposal-opening", "language": "en", "repetition": 3, "threads": 4,
+ "wav": "results/arm/pi4-aarch64-static-20261204T233332Z/audio/en-real-01-proposal-opening.wav", "weights": "ggml-base.bin", "temp_start_c": 53.6, "temp_end_c": 52.6}
