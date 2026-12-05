@@ -1,0 +1,1725 @@
+{
+ "engine": "gemini-4-hydrogen",
+ "sample": "en-real-01-proposal-opening",
+ "elapsed_s": 17.156,
+ "text": "Lomov enters, wearing a dress jacket and white gloves. Chubukov rises to meet him. My dear fellow, whom do I see? Ivan Vassiliyevitch! I am extremely glad. Squeezes his hand. Now this is a surprise, my darling! How are you? Thank you. And how may you be getting on? Uh, we just get along somehow, my angel, to your prayers, and so on. Sit down, please do! Now, you know, you shouldn't forget all about your neighbours, my darling. My dear fellow, why are you so formal in your get-up? Evening dress, gloves, and so on! Can you be going anywhere, my treasure? No, I've only come to see you, honoured Stepan Stepanovitch. Then why are you in evening dress, my precious? As if you're paying a New Year's Eve visit! Well, you see, it's like this. Takes his arm. I've come to you, honoured Stepan Stepanovitch, to trouble you with a request. Not once or twice have I already had the privilege of applying to you for help, and you have always, so to speak... I must ask your pardon, I am getting excited. I shall drink some water, honoured Stepan Stepanovitch. Aside. Mm, he's come to borrow money. Nah, shan't give him any. Aloud. What is it, my beauty? You see, honoured Stepanitch... I—I beg pardon, Stepan Honouritch... I mean, I'm awfully excited, as you will please notice. In short, you alone can help me, though I don't deserve it, of course, and haven't any right to count on your assistance. Oh, don't go round and round it, darling! Spit it out! Well? One moment... this very minute. The fact is, I've come to ask the hand of your daughter, Natalya Stepanova, in marriage.",
+ "diarized": true,
+ "words": [
+  {
+   "text": "Lomov",
+   "start": 0.0,
+   "end": 0.34285714285714286,
+   "speaker": "S1"
+  },
+  {
+   "text": "enters,",
+   "start": 0.34285714285714286,
+   "end": 0.6857142857142857,
+   "speaker": "S1"
+  },
+  {
+   "text": "wearing",
+   "start": 0.6857142857142857,
+   "end": 1.0285714285714285,
+   "speaker": "S1"
+  },
+  {
+   "text": "a",
+   "start": 1.0285714285714285,
+   "end": 1.3714285714285714,
+   "speaker": "S1"
+  },
+  {
+   "text": "dress",
+   "start": 1.3714285714285714,
+   "end": 1.7142857142857144,
+   "speaker": "S1"
+  },
+  {
+   "text": "jacket",
+   "start": 1.7142857142857144,
+   "end": 2.057142857142857,
+   "speaker": "S1"
+  },
+  {
+   "text": "and",
+   "start": 2.057142857142857,
+   "end": 2.4,
+   "speaker": "S1"
+  },
+  {
+   "text": "white",
+   "start": 2.4,
+   "end": 2.742857142857143,
+   "speaker": "S1"
+  },
+  {
+   "text": "gloves.",
+   "start": 2.742857142857143,
+   "end": 3.085714285714286,
+   "speaker": "S1"
+  },
+  {
+   "text": "Chubukov",
+   "start": 3.085714285714286,
+   "end": 3.428571428571429,
+   "speaker": "S1"
+  },
+  {
+   "text": "rises",
+   "start": 3.428571428571429,
+   "end": 3.7714285714285714,
+   "speaker": "S1"
+  },
+  {
+   "text": "to",
+   "start": 3.7714285714285714,
+   "end": 4.114285714285714,
+   "speaker": "S1"
+  },
+  {
+   "text": "meet",
+   "start": 4.114285714285714,
+   "end": 4.457142857142857,
+   "speaker": "S1"
+  },
+  {
+   "text": "him.",
+   "start": 4.457142857142857,
+   "end": 4.8,
+   "speaker": "S1"
+  },
+  {
+   "text": "My",
+   "start": 5.4,
+   "end": 6.176923076923077,
+   "speaker": "S2"
+  },
+  {
+   "text": "dear",
+   "start": 6.176923076923077,
+   "end": 6.953846153846154,
+   "speaker": "S2"
+  },
+  {
+   "text": "fellow,",
+   "start": 6.953846153846154,
+   "end": 7.730769230769232,
+   "speaker": "S2"
+  },
+  {
+   "text": "whom",
+   "start": 7.730769230769232,
+   "end": 8.507692307692308,
+   "speaker": "S2"
+  },
+  {
+   "text": "do",
+   "start": 8.507692307692308,
+   "end": 9.284615384615385,
+   "speaker": "S2"
+  },
+  {
+   "text": "I",
+   "start": 9.284615384615385,
+   "end": 10.061538461538461,
+   "speaker": "S2"
+  },
+  {
+   "text": "see?",
+   "start": 10.061538461538461,
+   "end": 10.838461538461539,
+   "speaker": "S2"
+  },
+  {
+   "text": "Ivan",
+   "start": 10.838461538461539,
+   "end": 11.615384615384617,
+   "speaker": "S2"
+  },
+  {
+   "text": "Vassiliyevitch!",
+   "start": 11.615384615384617,
+   "end": 12.392307692307693,
+   "speaker": "S2"
+  },
+  {
+   "text": "I",
+   "start": 12.392307692307693,
+   "end": 13.169230769230769,
+   "speaker": "S2"
+  },
+  {
+   "text": "am",
+   "start": 13.169230769230769,
+   "end": 13.946153846153846,
+   "speaker": "S2"
+  },
+  {
+   "text": "extremely",
+   "start": 13.946153846153846,
+   "end": 14.723076923076924,
+   "speaker": "S2"
+  },
+  {
+   "text": "glad.",
+   "start": 14.723076923076924,
+   "end": 15.5,
+   "speaker": "S2"
+  },
+  {
+   "text": "Squeezes",
+   "start": 15.6,
+   "end": 16.03333333333333,
+   "speaker": "S1"
+  },
+  {
+   "text": "his",
+   "start": 16.03333333333333,
+   "end": 16.466666666666665,
+   "speaker": "S1"
+  },
+  {
+   "text": "hand.",
+   "start": 16.466666666666665,
+   "end": 16.9,
+   "speaker": "S1"
+  },
+  {
+   "text": "Now",
+   "start": 17.0,
+   "end": 17.41,
+   "speaker": "S2"
+  },
+  {
+   "text": "this",
+   "start": 17.41,
+   "end": 17.82,
+   "speaker": "S2"
+  },
+  {
+   "text": "is",
+   "start": 17.82,
+   "end": 18.23,
+   "speaker": "S2"
+  },
+  {
+   "text": "a",
+   "start": 18.23,
+   "end": 18.64,
+   "speaker": "S2"
+  },
+  {
+   "text": "surprise,",
+   "start": 18.64,
+   "end": 19.05,
+   "speaker": "S2"
+  },
+  {
+   "text": "my",
+   "start": 19.05,
+   "end": 19.46,
+   "speaker": "S2"
+  },
+  {
+   "text": "darling!",
+   "start": 19.46,
+   "end": 19.87,
+   "speaker": "S2"
+  },
+  {
+   "text": "How",
+   "start": 19.87,
+   "end": 20.28,
+   "speaker": "S2"
+  },
+  {
+   "text": "are",
+   "start": 20.28,
+   "end": 20.69,
+   "speaker": "S2"
+  },
+  {
+   "text": "you?",
+   "start": 20.69,
+   "end": 21.1,
+   "speaker": "S2"
+  },
+  {
+   "text": "Thank",
+   "start": 21.5,
+   "end": 21.822222222222223,
+   "speaker": "S3"
+  },
+  {
+   "text": "you.",
+   "start": 21.822222222222223,
+   "end": 22.144444444444446,
+   "speaker": "S3"
+  },
+  {
+   "text": "And",
+   "start": 22.144444444444446,
+   "end": 22.466666666666665,
+   "speaker": "S3"
+  },
+  {
+   "text": "how",
+   "start": 22.466666666666665,
+   "end": 22.788888888888888,
+   "speaker": "S3"
+  },
+  {
+   "text": "may",
+   "start": 22.788888888888888,
+   "end": 23.11111111111111,
+   "speaker": "S3"
+  },
+  {
+   "text": "you",
+   "start": 23.11111111111111,
+   "end": 23.433333333333334,
+   "speaker": "S3"
+  },
+  {
+   "text": "be",
+   "start": 23.433333333333334,
+   "end": 23.755555555555553,
+   "speaker": "S3"
+  },
+  {
+   "text": "getting",
+   "start": 23.755555555555553,
+   "end": 24.077777777777776,
+   "speaker": "S3"
+  },
+  {
+   "text": "on?",
+   "start": 24.077777777777776,
+   "end": 24.4,
+   "speaker": "S3"
+  },
+  {
+   "text": "Uh,",
+   "start": 24.6,
+   "end": 25.08703703703704,
+   "speaker": "S2"
+  },
+  {
+   "text": "we",
+   "start": 25.08703703703704,
+   "end": 25.574074074074076,
+   "speaker": "S2"
+  },
+  {
+   "text": "just",
+   "start": 25.574074074074076,
+   "end": 26.061111111111114,
+   "speaker": "S2"
+  },
+  {
+   "text": "get",
+   "start": 26.061111111111114,
+   "end": 26.54814814814815,
+   "speaker": "S2"
+  },
+  {
+   "text": "along",
+   "start": 26.54814814814815,
+   "end": 27.035185185185185,
+   "speaker": "S2"
+  },
+  {
+   "text": "somehow,",
+   "start": 27.035185185185185,
+   "end": 27.522222222222222,
+   "speaker": "S2"
+  },
+  {
+   "text": "my",
+   "start": 27.522222222222222,
+   "end": 28.00925925925926,
+   "speaker": "S2"
+  },
+  {
+   "text": "angel,",
+   "start": 28.00925925925926,
+   "end": 28.496296296296297,
+   "speaker": "S2"
+  },
+  {
+   "text": "to",
+   "start": 28.496296296296297,
+   "end": 28.983333333333334,
+   "speaker": "S2"
+  },
+  {
+   "text": "your",
+   "start": 28.983333333333334,
+   "end": 29.47037037037037,
+   "speaker": "S2"
+  },
+  {
+   "text": "prayers,",
+   "start": 29.47037037037037,
+   "end": 29.95740740740741,
+   "speaker": "S2"
+  },
+  {
+   "text": "and",
+   "start": 29.95740740740741,
+   "end": 30.444444444444446,
+   "speaker": "S2"
+  },
+  {
+   "text": "so",
+   "start": 30.444444444444446,
+   "end": 30.931481481481484,
+   "speaker": "S2"
+  },
+  {
+   "text": "on.",
+   "start": 30.931481481481484,
+   "end": 31.418518518518518,
+   "speaker": "S2"
+  },
+  {
+   "text": "Sit",
+   "start": 31.418518518518518,
+   "end": 31.905555555555555,
+   "speaker": "S2"
+  },
+  {
+   "text": "down,",
+   "start": 31.905555555555555,
+   "end": 32.39259259259259,
+   "speaker": "S2"
+  },
+  {
+   "text": "please",
+   "start": 32.39259259259259,
+   "end": 32.87962962962963,
+   "speaker": "S2"
+  },
+  {
+   "text": "do!",
+   "start": 32.87962962962963,
+   "end": 33.36666666666667,
+   "speaker": "S2"
+  },
+  {
+   "text": "Now,",
+   "start": 33.36666666666667,
+   "end": 33.8537037037037,
+   "speaker": "S2"
+  },
+  {
+   "text": "you",
+   "start": 33.8537037037037,
+   "end": 34.34074074074074,
+   "speaker": "S2"
+  },
+  {
+   "text": "know,",
+   "start": 34.34074074074074,
+   "end": 34.827777777777776,
+   "speaker": "S2"
+  },
+  {
+   "text": "you",
+   "start": 34.827777777777776,
+   "end": 35.31481481481482,
+   "speaker": "S2"
+  },
+  {
+   "text": "shouldn't",
+   "start": 35.31481481481482,
+   "end": 35.80185185185185,
+   "speaker": "S2"
+  },
+  {
+   "text": "forget",
+   "start": 35.80185185185185,
+   "end": 36.28888888888889,
+   "speaker": "S2"
+  },
+  {
+   "text": "all",
+   "start": 36.28888888888889,
+   "end": 36.775925925925925,
+   "speaker": "S2"
+  },
+  {
+   "text": "about",
+   "start": 36.775925925925925,
+   "end": 37.26296296296296,
+   "speaker": "S2"
+  },
+  {
+   "text": "your",
+   "start": 37.26296296296296,
+   "end": 37.75,
+   "speaker": "S2"
+  },
+  {
+   "text": "neighbours,",
+   "start": 37.75,
+   "end": 38.23703703703704,
+   "speaker": "S2"
+  },
+  {
+   "text": "my",
+   "start": 38.23703703703704,
+   "end": 38.724074074074075,
+   "speaker": "S2"
+  },
+  {
+   "text": "darling.",
+   "start": 38.724074074074075,
+   "end": 39.21111111111111,
+   "speaker": "S2"
+  },
+  {
+   "text": "My",
+   "start": 39.21111111111111,
+   "end": 39.69814814814815,
+   "speaker": "S2"
+  },
+  {
+   "text": "dear",
+   "start": 39.69814814814815,
+   "end": 40.18518518518518,
+   "speaker": "S2"
+  },
+  {
+   "text": "fellow,",
+   "start": 40.18518518518518,
+   "end": 40.67222222222222,
+   "speaker": "S2"
+  },
+  {
+   "text": "why",
+   "start": 40.67222222222222,
+   "end": 41.15925925925926,
+   "speaker": "S2"
+  },
+  {
+   "text": "are",
+   "start": 41.15925925925926,
+   "end": 41.6462962962963,
+   "speaker": "S2"
+  },
+  {
+   "text": "you",
+   "start": 41.6462962962963,
+   "end": 42.13333333333333,
+   "speaker": "S2"
+  },
+  {
+   "text": "so",
+   "start": 42.13333333333333,
+   "end": 42.62037037037037,
+   "speaker": "S2"
+  },
+  {
+   "text": "formal",
+   "start": 42.62037037037037,
+   "end": 43.10740740740741,
+   "speaker": "S2"
+  },
+  {
+   "text": "in",
+   "start": 43.10740740740741,
+   "end": 43.59444444444445,
+   "speaker": "S2"
+  },
+  {
+   "text": "your",
+   "start": 43.59444444444445,
+   "end": 44.08148148148148,
+   "speaker": "S2"
+  },
+  {
+   "text": "get-up?",
+   "start": 44.08148148148148,
+   "end": 44.568518518518516,
+   "speaker": "S2"
+  },
+  {
+   "text": "Evening",
+   "start": 44.568518518518516,
+   "end": 45.05555555555556,
+   "speaker": "S2"
+  },
+  {
+   "text": "dress,",
+   "start": 45.05555555555556,
+   "end": 45.54259259259259,
+   "speaker": "S2"
+  },
+  {
+   "text": "gloves,",
+   "start": 45.54259259259259,
+   "end": 46.029629629629625,
+   "speaker": "S2"
+  },
+  {
+   "text": "and",
+   "start": 46.029629629629625,
+   "end": 46.516666666666666,
+   "speaker": "S2"
+  },
+  {
+   "text": "so",
+   "start": 46.516666666666666,
+   "end": 47.00370370370371,
+   "speaker": "S2"
+  },
+  {
+   "text": "on!",
+   "start": 47.00370370370371,
+   "end": 47.49074074074074,
+   "speaker": "S2"
+  },
+  {
+   "text": "Can",
+   "start": 47.49074074074074,
+   "end": 47.977777777777774,
+   "speaker": "S2"
+  },
+  {
+   "text": "you",
+   "start": 47.977777777777774,
+   "end": 48.464814814814815,
+   "speaker": "S2"
+  },
+  {
+   "text": "be",
+   "start": 48.464814814814815,
+   "end": 48.951851851851856,
+   "speaker": "S2"
+  },
+  {
+   "text": "going",
+   "start": 48.951851851851856,
+   "end": 49.43888888888888,
+   "speaker": "S2"
+  },
+  {
+   "text": "anywhere,",
+   "start": 49.43888888888888,
+   "end": 49.925925925925924,
+   "speaker": "S2"
+  },
+  {
+   "text": "my",
+   "start": 49.925925925925924,
+   "end": 50.412962962962965,
+   "speaker": "S2"
+  },
+  {
+   "text": "treasure?",
+   "start": 50.412962962962965,
+   "end": 50.9,
+   "speaker": "S2"
+  },
+  {
+   "text": "No,",
+   "start": 51.0,
+   "end": 51.36,
+   "speaker": "S3"
+  },
+  {
+   "text": "I've",
+   "start": 51.36,
+   "end": 51.72,
+   "speaker": "S3"
+  },
+  {
+   "text": "only",
+   "start": 51.72,
+   "end": 52.08,
+   "speaker": "S3"
+  },
+  {
+   "text": "come",
+   "start": 52.08,
+   "end": 52.44,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 52.44,
+   "end": 52.8,
+   "speaker": "S3"
+  },
+  {
+   "text": "see",
+   "start": 52.8,
+   "end": 53.160000000000004,
+   "speaker": "S3"
+  },
+  {
+   "text": "you,",
+   "start": 53.160000000000004,
+   "end": 53.52,
+   "speaker": "S3"
+  },
+  {
+   "text": "honoured",
+   "start": 53.52,
+   "end": 53.88,
+   "speaker": "S3"
+  },
+  {
+   "text": "Stepan",
+   "start": 53.88,
+   "end": 54.24,
+   "speaker": "S3"
+  },
+  {
+   "text": "Stepanovitch.",
+   "start": 54.24,
+   "end": 54.6,
+   "speaker": "S3"
+  },
+  {
+   "text": "Then",
+   "start": 55.1,
+   "end": 55.55555555555556,
+   "speaker": "S2"
+  },
+  {
+   "text": "why",
+   "start": 55.55555555555556,
+   "end": 56.01111111111111,
+   "speaker": "S2"
+  },
+  {
+   "text": "are",
+   "start": 56.01111111111111,
+   "end": 56.46666666666667,
+   "speaker": "S2"
+  },
+  {
+   "text": "you",
+   "start": 56.46666666666667,
+   "end": 56.922222222222224,
+   "speaker": "S2"
+  },
+  {
+   "text": "in",
+   "start": 56.922222222222224,
+   "end": 57.37777777777778,
+   "speaker": "S2"
+  },
+  {
+   "text": "evening",
+   "start": 57.37777777777778,
+   "end": 57.833333333333336,
+   "speaker": "S2"
+  },
+  {
+   "text": "dress,",
+   "start": 57.833333333333336,
+   "end": 58.28888888888889,
+   "speaker": "S2"
+  },
+  {
+   "text": "my",
+   "start": 58.28888888888889,
+   "end": 58.74444444444445,
+   "speaker": "S2"
+  },
+  {
+   "text": "precious?",
+   "start": 58.74444444444445,
+   "end": 59.2,
+   "speaker": "S2"
+  },
+  {
+   "text": "As",
+   "start": 59.2,
+   "end": 59.65555555555555,
+   "speaker": "S2"
+  },
+  {
+   "text": "if",
+   "start": 59.65555555555555,
+   "end": 60.11111111111111,
+   "speaker": "S2"
+  },
+  {
+   "text": "you're",
+   "start": 60.11111111111111,
+   "end": 60.56666666666666,
+   "speaker": "S2"
+  },
+  {
+   "text": "paying",
+   "start": 60.56666666666666,
+   "end": 61.02222222222222,
+   "speaker": "S2"
+  },
+  {
+   "text": "a",
+   "start": 61.02222222222222,
+   "end": 61.477777777777774,
+   "speaker": "S2"
+  },
+  {
+   "text": "New",
+   "start": 61.477777777777774,
+   "end": 61.93333333333333,
+   "speaker": "S2"
+  },
+  {
+   "text": "Year's",
+   "start": 61.93333333333333,
+   "end": 62.388888888888886,
+   "speaker": "S2"
+  },
+  {
+   "text": "Eve",
+   "start": 62.388888888888886,
+   "end": 62.84444444444444,
+   "speaker": "S2"
+  },
+  {
+   "text": "visit!",
+   "start": 62.84444444444444,
+   "end": 63.3,
+   "speaker": "S2"
+  },
+  {
+   "text": "Well,",
+   "start": 63.7,
+   "end": 64.05,
+   "speaker": "S3"
+  },
+  {
+   "text": "you",
+   "start": 64.05,
+   "end": 64.4,
+   "speaker": "S3"
+  },
+  {
+   "text": "see,",
+   "start": 64.4,
+   "end": 64.75,
+   "speaker": "S3"
+  },
+  {
+   "text": "it's",
+   "start": 64.75,
+   "end": 65.1,
+   "speaker": "S3"
+  },
+  {
+   "text": "like",
+   "start": 65.1,
+   "end": 65.45,
+   "speaker": "S3"
+  },
+  {
+   "text": "this.",
+   "start": 65.45,
+   "end": 65.8,
+   "speaker": "S3"
+  },
+  {
+   "text": "Takes",
+   "start": 66.2,
+   "end": 66.60000000000001,
+   "speaker": "S1"
+  },
+  {
+   "text": "his",
+   "start": 66.60000000000001,
+   "end": 67.0,
+   "speaker": "S1"
+  },
+  {
+   "text": "arm.",
+   "start": 67.0,
+   "end": 67.4,
+   "speaker": "S1"
+  },
+  {
+   "text": "I've",
+   "start": 67.6,
+   "end": 67.94339622641509,
+   "speaker": "S3"
+  },
+  {
+   "text": "come",
+   "start": 67.94339622641509,
+   "end": 68.28679245283018,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 68.28679245283018,
+   "end": 68.63018867924528,
+   "speaker": "S3"
+  },
+  {
+   "text": "you,",
+   "start": 68.63018867924528,
+   "end": 68.97358490566037,
+   "speaker": "S3"
+  },
+  {
+   "text": "honoured",
+   "start": 68.97358490566037,
+   "end": 69.31698113207547,
+   "speaker": "S3"
+  },
+  {
+   "text": "Stepan",
+   "start": 69.31698113207547,
+   "end": 69.66037735849056,
+   "speaker": "S3"
+  },
+  {
+   "text": "Stepanovitch,",
+   "start": 69.66037735849056,
+   "end": 70.00377358490566,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 70.00377358490566,
+   "end": 70.34716981132075,
+   "speaker": "S3"
+  },
+  {
+   "text": "trouble",
+   "start": 70.34716981132075,
+   "end": 70.69056603773585,
+   "speaker": "S3"
+  },
+  {
+   "text": "you",
+   "start": 70.69056603773585,
+   "end": 71.03396226415094,
+   "speaker": "S3"
+  },
+  {
+   "text": "with",
+   "start": 71.03396226415094,
+   "end": 71.37735849056604,
+   "speaker": "S3"
+  },
+  {
+   "text": "a",
+   "start": 71.37735849056604,
+   "end": 71.72075471698113,
+   "speaker": "S3"
+  },
+  {
+   "text": "request.",
+   "start": 71.72075471698113,
+   "end": 72.06415094339621,
+   "speaker": "S3"
+  },
+  {
+   "text": "Not",
+   "start": 72.06415094339621,
+   "end": 72.40754716981131,
+   "speaker": "S3"
+  },
+  {
+   "text": "once",
+   "start": 72.40754716981131,
+   "end": 72.7509433962264,
+   "speaker": "S3"
+  },
+  {
+   "text": "or",
+   "start": 72.7509433962264,
+   "end": 73.0943396226415,
+   "speaker": "S3"
+  },
+  {
+   "text": "twice",
+   "start": 73.0943396226415,
+   "end": 73.4377358490566,
+   "speaker": "S3"
+  },
+  {
+   "text": "have",
+   "start": 73.4377358490566,
+   "end": 73.78113207547169,
+   "speaker": "S3"
+  },
+  {
+   "text": "I",
+   "start": 73.78113207547169,
+   "end": 74.12452830188678,
+   "speaker": "S3"
+  },
+  {
+   "text": "already",
+   "start": 74.12452830188678,
+   "end": 74.46792452830188,
+   "speaker": "S3"
+  },
+  {
+   "text": "had",
+   "start": 74.46792452830188,
+   "end": 74.81132075471697,
+   "speaker": "S3"
+  },
+  {
+   "text": "the",
+   "start": 74.81132075471697,
+   "end": 75.15471698113207,
+   "speaker": "S3"
+  },
+  {
+   "text": "privilege",
+   "start": 75.15471698113207,
+   "end": 75.49811320754716,
+   "speaker": "S3"
+  },
+  {
+   "text": "of",
+   "start": 75.49811320754716,
+   "end": 75.84150943396226,
+   "speaker": "S3"
+  },
+  {
+   "text": "applying",
+   "start": 75.84150943396226,
+   "end": 76.18490566037735,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 76.18490566037735,
+   "end": 76.52830188679245,
+   "speaker": "S3"
+  },
+  {
+   "text": "you",
+   "start": 76.52830188679245,
+   "end": 76.87169811320754,
+   "speaker": "S3"
+  },
+  {
+   "text": "for",
+   "start": 76.87169811320754,
+   "end": 77.21509433962264,
+   "speaker": "S3"
+  },
+  {
+   "text": "help,",
+   "start": 77.21509433962264,
+   "end": 77.55849056603773,
+   "speaker": "S3"
+  },
+  {
+   "text": "and",
+   "start": 77.55849056603773,
+   "end": 77.90188679245283,
+   "speaker": "S3"
+  },
+  {
+   "text": "you",
+   "start": 77.90188679245283,
+   "end": 78.24528301886792,
+   "speaker": "S3"
+  },
+  {
+   "text": "have",
+   "start": 78.24528301886792,
+   "end": 78.58867924528302,
+   "speaker": "S3"
+  },
+  {
+   "text": "always,",
+   "start": 78.58867924528302,
+   "end": 78.93207547169811,
+   "speaker": "S3"
+  },
+  {
+   "text": "so",
+   "start": 78.93207547169811,
+   "end": 79.27547169811321,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 79.27547169811321,
+   "end": 79.6188679245283,
+   "speaker": "S3"
+  },
+  {
+   "text": "speak...",
+   "start": 79.6188679245283,
+   "end": 79.9622641509434,
+   "speaker": "S3"
+  },
+  {
+   "text": "I",
+   "start": 79.9622641509434,
+   "end": 80.30566037735849,
+   "speaker": "S3"
+  },
+  {
+   "text": "must",
+   "start": 80.30566037735849,
+   "end": 80.64905660377357,
+   "speaker": "S3"
+  },
+  {
+   "text": "ask",
+   "start": 80.64905660377357,
+   "end": 80.99245283018868,
+   "speaker": "S3"
+  },
+  {
+   "text": "your",
+   "start": 80.99245283018868,
+   "end": 81.33584905660376,
+   "speaker": "S3"
+  },
+  {
+   "text": "pardon,",
+   "start": 81.33584905660376,
+   "end": 81.67924528301886,
+   "speaker": "S3"
+  },
+  {
+   "text": "I",
+   "start": 81.67924528301886,
+   "end": 82.02264150943395,
+   "speaker": "S3"
+  },
+  {
+   "text": "am",
+   "start": 82.02264150943395,
+   "end": 82.36603773584905,
+   "speaker": "S3"
+  },
+  {
+   "text": "getting",
+   "start": 82.36603773584905,
+   "end": 82.70943396226414,
+   "speaker": "S3"
+  },
+  {
+   "text": "excited.",
+   "start": 82.70943396226414,
+   "end": 83.05283018867924,
+   "speaker": "S3"
+  },
+  {
+   "text": "I",
+   "start": 83.05283018867924,
+   "end": 83.39622641509433,
+   "speaker": "S3"
+  },
+  {
+   "text": "shall",
+   "start": 83.39622641509433,
+   "end": 83.73962264150943,
+   "speaker": "S3"
+  },
+  {
+   "text": "drink",
+   "start": 83.73962264150943,
+   "end": 84.08301886792452,
+   "speaker": "S3"
+  },
+  {
+   "text": "some",
+   "start": 84.08301886792452,
+   "end": 84.42641509433962,
+   "speaker": "S3"
+  },
+  {
+   "text": "water,",
+   "start": 84.42641509433962,
+   "end": 84.76981132075471,
+   "speaker": "S3"
+  },
+  {
+   "text": "honoured",
+   "start": 84.76981132075471,
+   "end": 85.11320754716981,
+   "speaker": "S3"
+  },
+  {
+   "text": "Stepan",
+   "start": 85.11320754716981,
+   "end": 85.4566037735849,
+   "speaker": "S3"
+  },
+  {
+   "text": "Stepanovitch.",
+   "start": 85.4566037735849,
+   "end": 85.8,
+   "speaker": "S3"
+  },
+  {
+   "text": "Aside.",
+   "start": 88.9,
+   "end": 89.8,
+   "speaker": "S1"
+  },
+  {
+   "text": "Mm,",
+   "start": 90.0,
+   "end": 90.39090909090909,
+   "speaker": "S2"
+  },
+  {
+   "text": "he's",
+   "start": 90.39090909090909,
+   "end": 90.78181818181818,
+   "speaker": "S2"
+  },
+  {
+   "text": "come",
+   "start": 90.78181818181818,
+   "end": 91.17272727272727,
+   "speaker": "S2"
+  },
+  {
+   "text": "to",
+   "start": 91.17272727272727,
+   "end": 91.56363636363636,
+   "speaker": "S2"
+  },
+  {
+   "text": "borrow",
+   "start": 91.56363636363636,
+   "end": 91.95454545454545,
+   "speaker": "S2"
+  },
+  {
+   "text": "money.",
+   "start": 91.95454545454545,
+   "end": 92.34545454545454,
+   "speaker": "S2"
+  },
+  {
+   "text": "Nah,",
+   "start": 92.34545454545454,
+   "end": 92.73636363636363,
+   "speaker": "S2"
+  },
+  {
+   "text": "shan't",
+   "start": 92.73636363636363,
+   "end": 93.12727272727273,
+   "speaker": "S2"
+  },
+  {
+   "text": "give",
+   "start": 93.12727272727273,
+   "end": 93.51818181818182,
+   "speaker": "S2"
+  },
+  {
+   "text": "him",
+   "start": 93.51818181818182,
+   "end": 93.9090909090909,
+   "speaker": "S2"
+  },
+  {
+   "text": "any.",
+   "start": 93.9090909090909,
+   "end": 94.3,
+   "speaker": "S2"
+  },
+  {
+   "text": "Aloud.",
+   "start": 94.5,
+   "end": 95.3,
+   "speaker": "S1"
+  },
+  {
+   "text": "What",
+   "start": 95.6,
+   "end": 96.0,
+   "speaker": "S2"
+  },
+  {
+   "text": "is",
+   "start": 96.0,
+   "end": 96.39999999999999,
+   "speaker": "S2"
+  },
+  {
+   "text": "it,",
+   "start": 96.39999999999999,
+   "end": 96.8,
+   "speaker": "S2"
+  },
+  {
+   "text": "my",
+   "start": 96.8,
+   "end": 97.19999999999999,
+   "speaker": "S2"
+  },
+  {
+   "text": "beauty?",
+   "start": 97.19999999999999,
+   "end": 97.6,
+   "speaker": "S2"
+  },
+  {
+   "text": "You",
+   "start": 98.1,
+   "end": 98.51666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "see,",
+   "start": 98.51666666666667,
+   "end": 98.93333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "honoured",
+   "start": 98.93333333333332,
+   "end": 99.35,
+   "speaker": "S3"
+  },
+  {
+   "text": "Stepanitch...",
+   "start": 99.35,
+   "end": 99.76666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "I—I",
+   "start": 99.76666666666667,
+   "end": 100.18333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "beg",
+   "start": 100.18333333333332,
+   "end": 100.6,
+   "speaker": "S3"
+  },
+  {
+   "text": "pardon,",
+   "start": 100.6,
+   "end": 101.01666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "Stepan",
+   "start": 101.01666666666667,
+   "end": 101.43333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "Honouritch...",
+   "start": 101.43333333333332,
+   "end": 101.85,
+   "speaker": "S3"
+  },
+  {
+   "text": "I",
+   "start": 101.85,
+   "end": 102.26666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "mean,",
+   "start": 102.26666666666667,
+   "end": 102.68333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "I'm",
+   "start": 102.68333333333332,
+   "end": 103.1,
+   "speaker": "S3"
+  },
+  {
+   "text": "awfully",
+   "start": 103.1,
+   "end": 103.51666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "excited,",
+   "start": 103.51666666666667,
+   "end": 103.93333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "as",
+   "start": 103.93333333333332,
+   "end": 104.35,
+   "speaker": "S3"
+  },
+  {
+   "text": "you",
+   "start": 104.35,
+   "end": 104.76666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "will",
+   "start": 104.76666666666667,
+   "end": 105.18333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "please",
+   "start": 105.18333333333332,
+   "end": 105.6,
+   "speaker": "S3"
+  },
+  {
+   "text": "notice.",
+   "start": 105.6,
+   "end": 106.01666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "In",
+   "start": 106.01666666666667,
+   "end": 106.43333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "short,",
+   "start": 106.43333333333332,
+   "end": 106.85,
+   "speaker": "S3"
+  },
+  {
+   "text": "you",
+   "start": 106.85,
+   "end": 107.26666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "alone",
+   "start": 107.26666666666667,
+   "end": 107.68333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "can",
+   "start": 107.68333333333332,
+   "end": 108.1,
+   "speaker": "S3"
+  },
+  {
+   "text": "help",
+   "start": 108.1,
+   "end": 108.51666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "me,",
+   "start": 108.51666666666667,
+   "end": 108.93333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "though",
+   "start": 108.93333333333332,
+   "end": 109.35,
+   "speaker": "S3"
+  },
+  {
+   "text": "I",
+   "start": 109.35,
+   "end": 109.76666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "don't",
+   "start": 109.76666666666667,
+   "end": 110.18333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "deserve",
+   "start": 110.18333333333332,
+   "end": 110.6,
+   "speaker": "S3"
+  },
+  {
+   "text": "it,",
+   "start": 110.6,
+   "end": 111.01666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "of",
+   "start": 111.01666666666667,
+   "end": 111.43333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "course,",
+   "start": 111.43333333333332,
+   "end": 111.85,
+   "speaker": "S3"
+  },
+  {
+   "text": "and",
+   "start": 111.85,
+   "end": 112.26666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "haven't",
+   "start": 112.26666666666667,
+   "end": 112.68333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "any",
+   "start": 112.68333333333332,
+   "end": 113.1,
+   "speaker": "S3"
+  },
+  {
+   "text": "right",
+   "start": 113.1,
+   "end": 113.51666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 113.51666666666667,
+   "end": 113.93333333333332,
+   "speaker": "S3"
+  },
+  {
+   "text": "count",
+   "start": 113.93333333333332,
+   "end": 114.35,
+   "speaker": "S3"
+  },
+  {
+   "text": "on",
+   "start": 114.35,
+   "end": 114.76666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "your",
+   "start": 114.76666666666667,
+   "end": 115.18333333333334,
+   "speaker": "S3"
+  },
+  {
+   "text": "assistance.",
+   "start": 115.18333333333334,
+   "end": 115.6,
+   "speaker": "S3"
+  },
+  {
+   "text": "Oh,",
+   "start": 116.2,
+   "end": 116.575,
+   "speaker": "S2"
+  },
+  {
+   "text": "don't",
+   "start": 116.575,
+   "end": 116.95,
+   "speaker": "S2"
+  },
+  {
+   "text": "go",
+   "start": 116.95,
+   "end": 117.325,
+   "speaker": "S2"
+  },
+  {
+   "text": "round",
+   "start": 117.325,
+   "end": 117.7,
+   "speaker": "S2"
+  },
+  {
+   "text": "and",
+   "start": 117.7,
+   "end": 118.075,
+   "speaker": "S2"
+  },
+  {
+   "text": "round",
+   "start": 118.075,
+   "end": 118.45,
+   "speaker": "S2"
+  },
+  {
+   "text": "it,",
+   "start": 118.45,
+   "end": 118.825,
+   "speaker": "S2"
+  },
+  {
+   "text": "darling!",
+   "start": 118.825,
+   "end": 119.2,
+   "speaker": "S2"
+  },
+  {
+   "text": "Spit",
+   "start": 119.2,
+   "end": 119.575,
+   "speaker": "S2"
+  },
+  {
+   "text": "it",
+   "start": 119.575,
+   "end": 119.95,
+   "speaker": "S2"
+  },
+  {
+   "text": "out!",
+   "start": 119.95,
+   "end": 120.325,
+   "speaker": "S2"
+  },
+  {
+   "text": "Well?",
+   "start": 120.325,
+   "end": 120.7,
+   "speaker": "S2"
+  },
+  {
+   "text": "One",
+   "start": 121.0,
+   "end": 121.52380952380952,
+   "speaker": "S3"
+  },
+  {
+   "text": "moment...",
+   "start": 121.52380952380952,
+   "end": 122.04761904761905,
+   "speaker": "S3"
+  },
+  {
+   "text": "this",
+   "start": 122.04761904761905,
+   "end": 122.57142857142857,
+   "speaker": "S3"
+  },
+  {
+   "text": "very",
+   "start": 122.57142857142857,
+   "end": 123.0952380952381,
+   "speaker": "S3"
+  },
+  {
+   "text": "minute.",
+   "start": 123.0952380952381,
+   "end": 123.61904761904762,
+   "speaker": "S3"
+  },
+  {
+   "text": "The",
+   "start": 123.61904761904762,
+   "end": 124.14285714285714,
+   "speaker": "S3"
+  },
+  {
+   "text": "fact",
+   "start": 124.14285714285714,
+   "end": 124.66666666666667,
+   "speaker": "S3"
+  },
+  {
+   "text": "is,",
+   "start": 124.66666666666667,
+   "end": 125.19047619047619,
+   "speaker": "S3"
+  },
+  {
+   "text": "I've",
+   "start": 125.19047619047619,
+   "end": 125.71428571428571,
+   "speaker": "S3"
+  },
+  {
+   "text": "come",
+   "start": 125.71428571428571,
+   "end": 126.23809523809524,
+   "speaker": "S3"
+  },
+  {
+   "text": "to",
+   "start": 126.23809523809524,
+   "end": 126.76190476190476,
+   "speaker": "S3"
+  },
+  {
+   "text": "ask",
+   "start": 126.76190476190476,
+   "end": 127.28571428571429,
+   "speaker": "S3"
+  },
+  {
+   "text": "the",
+   "start": 127.28571428571429,
+   "end": 127.80952380952381,
+   "speaker": "S3"
+  },
+  {
+   "text": "hand",
+   "start": 127.80952380952381,
+   "end": 128.33333333333334,
+   "speaker": "S3"
+  },
+  {
+   "text": "of",
+   "start": 128.33333333333334,
+   "end": 128.85714285714286,
+   "speaker": "S3"
+  },
+  {
+   "text": "your",
+   "start": 128.85714285714286,
+   "end": 129.38095238095238,
+   "speaker": "S3"
+  },
+  {
+   "text": "daughter,",
+   "start": 129.38095238095238,
+   "end": 129.9047619047619,
+   "speaker": "S3"
+  },
+  {
+   "text": "Natalya",
+   "start": 129.9047619047619,
+   "end": 130.42857142857142,
+   "speaker": "S3"
+  },
+  {
+   "text": "Stepanova,",
+   "start": 130.42857142857142,
+   "end": 130.95238095238096,
+   "speaker": "S3"
+  },
+  {
+   "text": "in",
+   "start": 130.95238095238096,
+   "end": 131.47619047619048,
+   "speaker": "S3"
+  },
+  {
+   "text": "marriage.",
+   "start": 131.47619047619048,
+   "end": 132.0,
+   "speaker": "S3"
+  }
+ ]
+}

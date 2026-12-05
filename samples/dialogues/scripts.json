@@ -1,0 +1,88 @@
+{
+  "notes": "Two-speaker dialogue scripts for the 2027 synthetic dialogue set. Written for this repo, not borrowed from anywhere, and they describe no real people. Each turn is rendered separately by ElevenLabs TTS and the takes are concatenated with fixed pauses, so the reference text and the speaker timeline are known exactly. Rendered by bench/generate_dialogues.py.",
+  "tts_model": "eleven_v4",
+  "dialogues": [
+    {
+      "id": "ru-dlg-01-support",
+      "language": "ru",
+      "title": "Звонок в поддержку: потерянная посылка",
+      "speakers": {
+        "A": {"name": "оператор", "voice_id": "XrExE9yKIg1WjnnlVkGX", "voice": "Matilda"},
+        "B": {"name": "клиент", "voice_id": "nPczCjzI2devNBz1zQrb", "voice": "Brian"}
+      },
+      "turns": [
+        ["A", "Служба поддержки, меня зовут Анна. Чем могу помочь?"],
+        ["B", "Здравствуйте. Я жду посылку уже вторую неделю, а в отслеживании она застряла на сортировочном центре."],
+        ["A", "Понимаю. Продиктуйте, пожалуйста, номер заказа."],
+        ["B", "Сейчас. Четыре, семь, два, девять, ноль, один."],
+        ["A", "Спасибо. Вижу ваш заказ: его передали курьеру в пятницу, но адрес доставки указан без номера квартиры."],
+        ["B", "Ох. Квартира сто двенадцать, третий подъезд."],
+        ["A", "Записала. Я оформлю повторную доставку на завтра, с десяти до двух. Вам подходит?"],
+        ["B", "Да, подходит. А можно, чтобы курьер позвонил за полчаса?"],
+        ["A", "Конечно, я добавлю комментарий. Что-нибудь ещё?"],
+        ["B", "Нет, спасибо, вы очень помогли."]
+      ]
+    },
+    {
+      "id": "ru-dlg-02-friends",
+      "language": "ru",
+      "title": "Два друга планируют поездку",
+      "speakers": {
+        "A": {"name": "Миша", "voice_id": "JBFqnCBsd6RMkjVDRZzb", "voice": "George"},
+        "B": {"name": "Костя", "voice_id": "iP95p4xoKVk53GoZ742B", "voice": "Chris"}
+      },
+      "turns": [
+        ["A", "Слушай, ну что, едем в Карелию в конце июля или опять всё отложим?"],
+        ["B", "Едем. Я уже посмотрел поезд: уходит в одиннадцать вечера, утром мы в Петрозаводске."],
+        ["A", "Отлично. А дальше как, на машине?"],
+        ["B", "Можно взять машину в аренду на пять дней. Выходит где-то тысяч двадцать на двоих."],
+        ["A", "Нормально. Я бы ещё на байдарках пару дней сплавился, если погода позволит."],
+        ["B", "Угу."],
+        ["A", "Только палатку надо новую, старая после прошлого года протекает."],
+        ["B", "Палатку я возьму у брата, у него большая, на троих. Ты лучше подумай про еду и газовую горелку."],
+        ["A", "Договорились. Тогда в субботу созвонимся и купим билеты."]
+      ]
+    },
+    {
+      "id": "en-dlg-01-interview",
+      "language": "en",
+      "title": "Podcast interview about a bakery",
+      "speakers": {
+        "A": {"name": "host", "voice_id": "onwK4e9ZLuTAKqWW03F9", "voice": "Daniel"},
+        "B": {"name": "guest", "voice_id": "cgSgspJ2msm6clMCkdW9", "voice": "Jessica"}
+      },
+      "turns": [
+        ["A", "Welcome back to the show. Today I'm talking to someone who quit a job in finance to open a bakery. How did that start?"],
+        ["B", "Honestly, it started as a weekend thing. I was baking sourdough for friends, and by the third month I had a waiting list of forty people."],
+        ["A", "Forty people, just from word of mouth?"],
+        ["B", "Exactly. No website, no ads. My neighbor posted a photo and it kind of exploded."],
+        ["A", "And what was the hardest part of turning that into a real business?"],
+        ["B", "The oven. A commercial deck oven costs about eighteen thousand dollars, and I had to wait eleven weeks for delivery."],
+        ["A", "Right."],
+        ["B", "So for almost three months I was paying rent on a shop I couldn't open."],
+        ["A", "Would you do it again?"],
+        ["B", "Absolutely, but I would order the oven before signing the lease."]
+      ]
+    },
+    {
+      "id": "en-dlg-02-clinic",
+      "language": "en",
+      "title": "Booking a clinic appointment",
+      "speakers": {
+        "A": {"name": "receptionist", "voice_id": "Xb7hH8MSUJpSbSDYk0k2", "voice": "Alice"},
+        "B": {"name": "patient", "voice_id": "hpp4J3VqNfWAUOO0d1Us", "voice": "Bella"}
+      },
+      "turns": [
+        ["A", "Good morning, Riverside Clinic, how can I help you?"],
+        ["B", "Hi, I'd like to book an appointment with Doctor Patel, please. It's about a follow-up on my blood test."],
+        ["A", "Of course. Can I have your date of birth?"],
+        ["B", "March fourteenth, nineteen eighty-seven."],
+        ["A", "Thank you. Doctor Patel has an opening on Thursday at nine fifteen, or next Monday at half past three."],
+        ["B", "Thursday works better. Should I bring anything?"],
+        ["A", "Just your insurance card and a list of any medication you're taking. And please arrive ten minutes early to update your forms."],
+        ["B", "Will do. Thanks so much."],
+        ["A", "You're welcome. See you on Thursday."]
+      ]
+    }
+  ]
+}

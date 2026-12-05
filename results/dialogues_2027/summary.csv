@@ -1,0 +1,197 @@
+engine,label,vendor,kind,data,language,clips,wer_pct,cer_pct,cpwer_pct,der_pct,speaker_count_exact,latency_per_10s,usd_per_hour,diarization
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,real,all,4,18.74,13.68,,,,0.139,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,real,en,2,5.08,2.33,,,,0.119,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,real,ru,2,35.09,24.67,,,,0.159,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,synthetic,all,4,3.55,3.62,,,,0.137,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,synthetic,en,2,2.06,2.78,,,,0.123,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,synthetic,ru,2,5.56,4.45,,,,0.151,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,video,all,2,7.95,5.53,,,,0.141,0.0,False
+apple-speech,"Apple SpeechAnalyzer (macOS 26, local)",Apple,local,video,en,2,7.95,5.53,,,,0.141,0.0,False
+assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,real,all,4,2.68,0.83,2.87,13.52,4/4,0.859,0.21,True
+assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,real,en,2,0.68,0.25,0.68,9.25,2/2,0.935,0.21,True
+assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,real,ru,2,5.07,1.38,5.48,17.66,2/2,0.786,0.21,True
+assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,synthetic,all,4,0.95,1.17,3.55,11.89,4/4,1.91,0.21,True
+assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,synthetic,en,2,1.65,2.36,6.2,5.53,2/2,1.784,0.21,True
+assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,synthetic,ru,2,0.0,0.0,0.0,18.14,2/2,2.035,0.21,True
+assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,video,all,2,4.18,3.28,4.18,8.96,2/2,1.39,0.21,True
+assemblyai-stt-3.7,AssemblyAI STT-3.7,AssemblyAI,cloud,video,en,2,4.18,3.28,4.18,8.96,2/2,1.39,0.21,True
+assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,real,all,4,2.87,1.17,2.86,10.13,4/4,0.588,0.15,True
+assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,real,en,2,2.55,1.7,2.54,7.61,2/2,0.551,0.15,True
+assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,real,ru,2,3.25,0.66,3.24,12.56,2/2,0.624,0.15,True
+assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,synthetic,all,4,1.4,1.77,5.38,6.43,4/4,1.221,0.15,True
+assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,synthetic,en,2,1.65,2.35,8.64,7.29,2/2,1.102,0.15,True
+assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,synthetic,ru,2,1.08,1.21,1.08,5.58,2/2,1.337,0.15,True
+assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,video,all,2,4.94,2.82,5.33,12.38,2/2,1.148,0.15,True
+assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,video,en,2,4.94,2.82,5.33,12.38,2/2,1.148,0.15,True
+deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,real,all,4,5.08,2.77,12.37,17.7,2/4,0.16,0.26,True
+deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,real,en,2,3.73,2.34,10.0,13.64,1/2,0.16,0.26,True
+deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,real,ru,2,6.69,3.18,15.21,21.64,1/2,0.161,0.26,True
+deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,synthetic,all,4,3.31,2.96,24.82,20.41,3/4,0.355,0.26,True
+deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,synthetic,en,2,2.88,3.64,3.29,6.58,2/2,0.293,0.26,True
+deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,synthetic,ru,2,3.89,2.28,53.89,34.0,1/2,0.417,0.26,True
+deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,video,all,2,5.3,3.17,45.08,29.9,1/2,0.48,0.26,True
+deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,video,en,2,5.3,3.17,45.08,29.9,1/2,0.48,0.26,True
+deepgram-nova-3,Deepgram Nova-3,Deepgram,cloud,real,all,4,3.88,2.4,10.53,21.07,3/4,0.192,0.46,True
+deepgram-nova-3,Deepgram Nova-3,Deepgram,cloud,real,en,2,3.73,3.19,14.24,22.02,1/2,0.205,0.46,True
+deepgram-nova-3,Deepgram Nova-3,Deepgram,cloud,real,ru,2,4.06,1.63,6.09,20.14,2/2,0.179,0.46,True
+deepgram-nova-3,Deepgram Nova-3,Deepgram,cloud,synthetic,all,4,3.27,3.0,20.56,22.59,3/4,0.426,0.46,True
+deepgram-nova-3,Deepgram Nova-3,Deepgram,cloud,synthetic,en,2,2.88,3.64,32.51,22.61,1/2,0.395,0.46,True
+deepgram-nova-3,Deepgram Nova-3,Deepgram,cloud,synthetic,ru,2,3.78,2.36,4.87,22.57,2/2,0.456,0.46,True
+deepgram-nova-3,Deepgram Nova-3,Deepgram,cloud,video,all,2,6.06,3.24,106.44,66.14,0/2,0.398,0.46,True
+deepgram-nova-3,Deepgram Nova-3,Deepgram,cloud,video,en,2,6.06,3.24,106.44,66.14,0/2,0.398,0.46,True
+elevenlabs-scribe-v1,ElevenLabs Scribe v1 (deprecated),ElevenLabs,cloud,real,all,4,2.03,0.63,2.03,4.03,4/4,0.443,0.2,True
+elevenlabs-scribe-v1,ElevenLabs Scribe v1 (deprecated),ElevenLabs,cloud,real,en,2,2.38,0.76,2.37,4.44,2/2,0.393,0.2,True
+elevenlabs-scribe-v1,ElevenLabs Scribe v1 (deprecated),ElevenLabs,cloud,real,ru,2,1.62,0.51,1.63,3.64,2/2,0.492,0.2,True
+elevenlabs-scribe-v1,ElevenLabs Scribe v1 (deprecated),ElevenLabs,cloud,synthetic,all,4,0.47,0.64,0.71,2.3,4/4,0.56,0.2,True
+elevenlabs-scribe-v1,ElevenLabs Scribe v1 (deprecated),ElevenLabs,cloud,synthetic,en,2,0.82,1.3,1.24,1.28,2/2,0.649,0.2,True
+elevenlabs-scribe-v1,ElevenLabs Scribe v1 (deprecated),ElevenLabs,cloud,synthetic,ru,2,0.0,0.0,0.0,3.3,2/2,0.473,0.2,True
+elevenlabs-scribe-v1,ElevenLabs Scribe v1 (deprecated),ElevenLabs,cloud,video,all,2,1.9,1.29,1.9,5.62,2/2,0.401,0.2,True
+elevenlabs-scribe-v1,ElevenLabs Scribe v1 (deprecated),ElevenLabs,cloud,video,en,2,1.9,1.29,1.9,5.62,2/2,0.401,0.2,True
+elevenlabs-scribe-v2,ElevenLabs Scribe v2,ElevenLabs,cloud,real,all,4,1.48,0.45,1.48,3.94,4/4,0.361,0.2,True
+elevenlabs-scribe-v2,ElevenLabs Scribe v2,ElevenLabs,cloud,real,en,2,1.36,0.49,1.36,4.25,2/2,0.318,0.2,True
+elevenlabs-scribe-v2,ElevenLabs Scribe v2,ElevenLabs,cloud,real,ru,2,1.62,0.4,1.63,3.64,2/2,0.402,0.2,True
+elevenlabs-scribe-v2,ElevenLabs Scribe v2,ElevenLabs,cloud,synthetic,all,4,0.0,0.0,0.0,2.03,4/4,0.426,0.2,True
+elevenlabs-scribe-v2,ElevenLabs Scribe v2,ElevenLabs,cloud,synthetic,en,2,0.0,0.0,0.0,1.53,2/2,0.404,0.2,True
+elevenlabs-scribe-v2,ElevenLabs Scribe v2,ElevenLabs,cloud,synthetic,ru,2,0.0,0.0,0.0,2.53,2/2,0.447,0.2,True
+elevenlabs-scribe-v2,ElevenLabs Scribe v2,ElevenLabs,cloud,video,all,2,4.18,2.89,4.18,5.62,2/2,0.518,0.2,True
+elevenlabs-scribe-v2,ElevenLabs Scribe v2,ElevenLabs,cloud,video,en,2,4.18,2.89,4.18,5.62,2/2,0.518,0.2,True
+elevenlabs-scribe-v3,ElevenLabs Scribe v3,ElevenLabs,cloud,real,all,4,1.57,0.5,1.57,3.84,4/4,0.576,0.2,True
+elevenlabs-scribe-v3,ElevenLabs Scribe v3,ElevenLabs,cloud,real,en,2,2.04,0.62,2.04,4.2,2/2,0.596,0.2,True
+elevenlabs-scribe-v3,ElevenLabs Scribe v3,ElevenLabs,cloud,real,ru,2,1.01,0.38,1.01,3.49,2/2,0.557,0.2,True
+elevenlabs-scribe-v3,ElevenLabs Scribe v3,ElevenLabs,cloud,synthetic,all,4,1.42,1.2,1.66,2.3,4/4,0.473,0.2,True
+elevenlabs-scribe-v3,ElevenLabs Scribe v3,ElevenLabs,cloud,synthetic,en,2,0.82,1.3,1.24,1.28,2/2,0.472,0.2,True
+elevenlabs-scribe-v3,ElevenLabs Scribe v3,ElevenLabs,cloud,synthetic,ru,2,2.22,1.11,2.22,3.3,2/2,0.475,0.2,True
+elevenlabs-scribe-v3,ElevenLabs Scribe v3,ElevenLabs,cloud,video,all,2,1.9,1.29,1.9,5.62,2/2,0.483,0.2,True
+elevenlabs-scribe-v3,ElevenLabs Scribe v3,ElevenLabs,cloud,video,en,2,1.9,1.29,1.9,5.62,2/2,0.483,0.2,True
+fish-audio-asr,Fish Audio transcribe-1,Fish Audio,cloud,real,all,4,2.77,1.04,,,,0.236,0.36,False
+fish-audio-asr,Fish Audio transcribe-1,Fish Audio,cloud,real,en,2,1.86,0.55,,,,0.206,0.36,False
+fish-audio-asr,Fish Audio transcribe-1,Fish Audio,cloud,real,ru,2,3.85,1.5,,,,0.266,0.36,False
+fish-audio-asr,Fish Audio transcribe-1,Fish Audio,cloud,synthetic,all,4,0.93,0.93,,,,0.281,0.36,False
+fish-audio-asr,Fish Audio transcribe-1,Fish Audio,cloud,synthetic,en,2,1.23,1.7,,,,0.252,0.36,False
+fish-audio-asr,Fish Audio transcribe-1,Fish Audio,cloud,synthetic,ru,2,0.54,0.17,,,,0.311,0.36,False
+fish-audio-asr,Fish Audio transcribe-1,Fish Audio,cloud,video,all,2,2.28,2.13,,,,0.385,0.36,False
+fish-audio-asr,Fish Audio transcribe-1,Fish Audio,cloud,video,en,2,2.28,2.13,,,,0.385,0.36,False
+gemini-3.8-flash,Gemini 3.8 Flash (prompted),Google,llm,real,all,4,2.22,0.58,2.22,79.45,4/4,1.222,,True
+gemini-3.8-flash,Gemini 3.8 Flash (prompted),Google,llm,real,en,2,1.69,0.39,1.69,78.81,2/2,1.375,,True
+gemini-3.8-flash,Gemini 3.8 Flash (prompted),Google,llm,real,ru,2,2.84,0.77,2.84,80.06,2/2,1.074,,True
+gemini-3.8-flash,Gemini 3.8 Flash (prompted),Google,llm,synthetic,all,4,0.94,1.17,0.7,44.57,4/4,1.82,,True
+gemini-3.8-flash,Gemini 3.8 Flash (prompted),Google,llm,synthetic,en,2,1.65,2.36,1.24,37.01,2/2,1.375,,True
+gemini-3.8-flash,Gemini 3.8 Flash (prompted),Google,llm,synthetic,ru,2,0.0,0.0,0.0,52.0,2/2,2.258,,True
+gemini-3.8-flash,Gemini 3.8 Flash (prompted),Google,llm,video,all,2,3.03,2.72,2.28,37.54,2/2,1.949,,True
+gemini-3.8-flash,Gemini 3.8 Flash (prompted),Google,llm,video,en,2,3.03,2.72,2.28,37.54,2/2,1.949,,True
+gemini-4-carbon,Gemini 4 Carbon (prompted),Google,llm,real,all,4,2.31,0.68,2.31,27.21,4/4,1.41,,True
+gemini-4-carbon,Gemini 4 Carbon (prompted),Google,llm,real,en,2,2.2,0.65,2.2,29.93,2/2,1.224,,True
+gemini-4-carbon,Gemini 4 Carbon (prompted),Google,llm,real,ru,2,2.43,0.7,2.43,24.57,2/2,1.59,,True
+gemini-4-carbon,Gemini 4 Carbon (prompted),Google,llm,synthetic,all,4,0.93,1.17,0.7,17.13,4/4,4.267,,True
+gemini-4-carbon,Gemini 4 Carbon (prompted),Google,llm,synthetic,en,2,1.65,2.35,1.24,12.62,2/2,4.524,,True
+gemini-4-carbon,Gemini 4 Carbon (prompted),Google,llm,synthetic,ru,2,0.0,0.0,0.0,21.57,2/2,4.015,,True
+gemini-4-carbon,Gemini 4 Carbon (prompted),Google,llm,video,all,2,4.18,2.97,4.18,26.73,2/2,3.086,,True
+gemini-4-carbon,Gemini 4 Carbon (prompted),Google,llm,video,en,2,4.18,2.97,4.18,26.73,2/2,3.086,,True
+gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,real,all,4,1.75,0.47,1.76,68.15,4/4,1.843,,True
+gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,real,en,2,1.86,0.65,1.87,68.56,2/2,1.492,,True
+gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,real,ru,2,1.62,0.3,1.63,67.74,2/2,2.183,,True
+gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,synthetic,all,4,0.93,1.17,0.7,44.28,4/4,2.085,,True
+gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,synthetic,en,2,1.65,2.35,1.24,58.23,2/2,1.964,,True
+gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,synthetic,ru,2,0.0,0.0,0.0,30.57,2/2,2.203,,True
+gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,video,all,2,1.9,1.45,1.9,55.1,2/2,5.255,,True
+gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,video,en,2,1.9,1.45,1.9,55.1,2/2,5.255,,True
+gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,real,all,4,2.59,1.27,20.32,86.19,2/4,0.649,,True
+gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,real,en,2,2.03,1.43,9.49,91.11,1/2,0.572,,True
+gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,real,ru,2,3.25,1.11,33.27,81.43,1/2,0.722,,True
+gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,synthetic,all,4,0.95,1.17,8.75,84.99,4/4,0.861,,True
+gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,synthetic,en,2,1.65,2.35,1.24,82.57,2/2,0.867,,True
+gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,synthetic,ru,2,0.0,0.0,18.89,87.37,2/2,0.856,,True
+gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,video,all,2,3.8,2.82,38.02,93.64,1/2,0.756,,True
+gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,video,en,2,3.8,2.82,38.02,93.64,1/2,0.756,,True
+groq-whisper-large-v3,Whisper large-v3 (Groq),Groq,cloud,real,all,4,9.88,8.68,,,,0.097,0.111,False
+groq-whisper-large-v3,Whisper large-v3 (Groq),Groq,cloud,real,en,2,2.88,1.43,,,,0.105,0.111,False
+groq-whisper-large-v3,Whisper large-v3 (Groq),Groq,cloud,real,ru,2,18.26,15.69,,,,0.089,0.111,False
+groq-whisper-large-v3,Whisper large-v3 (Groq),Groq,cloud,synthetic,all,4,0.94,1.17,,,,0.165,0.111,False
+groq-whisper-large-v3,Whisper large-v3 (Groq),Groq,cloud,synthetic,en,2,1.65,2.35,,,,0.154,0.111,False
+groq-whisper-large-v3,Whisper large-v3 (Groq),Groq,cloud,synthetic,ru,2,0.0,0.0,,,,0.175,0.111,False
+groq-whisper-large-v3,Whisper large-v3 (Groq),Groq,cloud,video,all,2,4.94,3.43,,,,0.184,0.111,False
+groq-whisper-large-v3,Whisper large-v3 (Groq),Groq,cloud,video,en,2,4.94,3.43,,,,0.184,0.111,False
+groq-whisper-large-v3-turbo,Whisper large-v3-turbo (Groq),Groq,cloud,real,all,4,9.6,8.07,,,,0.058,0.04,False
+groq-whisper-large-v3-turbo,Whisper large-v3-turbo (Groq),Groq,cloud,real,en,2,2.88,1.25,,,,0.065,0.04,False
+groq-whisper-large-v3-turbo,Whisper large-v3-turbo (Groq),Groq,cloud,real,ru,2,17.65,14.67,,,,0.052,0.04,False
+groq-whisper-large-v3-turbo,Whisper large-v3-turbo (Groq),Groq,cloud,synthetic,all,4,1.42,1.77,,,,0.109,0.04,False
+groq-whisper-large-v3-turbo,Whisper large-v3-turbo (Groq),Groq,cloud,synthetic,en,2,1.65,2.35,,,,0.11,0.04,False
+groq-whisper-large-v3-turbo,Whisper large-v3-turbo (Groq),Groq,cloud,synthetic,ru,2,1.11,1.21,,,,0.108,0.04,False
+groq-whisper-large-v3-turbo,Whisper large-v3-turbo (Groq),Groq,cloud,video,all,2,3.8,2.37,,,,0.098,0.04,False
+groq-whisper-large-v3-turbo,Whisper large-v3-turbo (Groq),Groq,cloud,video,en,2,3.8,2.37,,,,0.098,0.04,False
+mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,real,all,4,2.77,0.93,,,,0.511,0.0,False
+mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,real,en,2,2.2,0.9,,,,0.655,0.0,False
+mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,real,ru,2,3.45,0.96,,,,0.371,0.0,False
+mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,synthetic,all,4,1.42,1.77,,,,0.375,0.0,False
+mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,synthetic,en,2,1.65,2.35,,,,0.309,0.0,False
+mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,synthetic,ru,2,1.11,1.21,,,,0.44,0.0,False
+mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,video,all,2,3.8,2.37,,,,0.428,0.0,False
+mlx-whisper-large-v3-turbo,"Whisper large-v3-turbo (MLX, local)",OpenAI weights,local,video,en,2,3.8,2.37,,,,0.428,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,real,all,2,7.8,3.93,,,,0.137,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,real,en,2,7.8,3.93,,,,0.137,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,synthetic,all,2,2.06,2.11,,,,0.143,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,synthetic,en,2,2.06,2.11,,,,0.143,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,video,all,2,7.95,4.25,,,,0.152,0.0,False
+moonshine-base,"Moonshine base (ONNX, local)",Useful Sensors,local,video,en,2,7.95,4.25,,,,0.152,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,real,all,2,14.92,6.98,,,,0.083,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,real,en,2,14.92,6.98,,,,0.083,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,synthetic,all,2,1.65,0.33,,,,0.088,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,synthetic,en,2,1.65,0.33,,,,0.088,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,video,all,2,14.83,8.54,,,,0.09,0.0,False
+moonshine-tiny,"Moonshine tiny (ONNX, local)",Useful Sensors,local,video,en,2,14.83,8.54,,,,0.09,0.0,False
+parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,real,all,4,3.6,1.25,,,,0.157,0.0,False
+parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,real,en,2,2.03,1.01,,,,0.131,0.0,False
+parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,real,ru,2,5.48,1.5,,,,0.182,0.0,False
+parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,synthetic,all,4,1.65,1.96,,,,0.252,0.0,False
+parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,synthetic,en,2,2.06,2.76,,,,0.176,0.0,False
+parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,synthetic,ru,2,1.11,1.18,,,,0.327,0.0,False
+parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,video,all,2,5.68,3.55,,,,0.267,0.0,False
+parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,video,en,2,5.68,3.55,,,,0.267,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,real,all,4,21.79,9.8,,,,0.254,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,real,en,2,21.19,11.57,,,,0.283,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,real,ru,2,22.52,8.09,,,,0.226,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,synthetic,all,4,5.57,2.02,,,,0.358,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,synthetic,en,2,5.31,2.52,,,,0.412,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,synthetic,ru,2,5.91,1.53,,,,0.304,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,video,all,2,22.73,11.82,,,,0.471,0.0,False
+vosk-small,Vosk small (local),Alpha Cephei,local,video,en,2,22.73,11.82,,,,0.471,0.0,False
+voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,real,all,4,4.16,1.66,39.09,43.34,3/4,0.633,,True
+voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,real,en,2,1.53,0.74,26.32,30.98,2/2,0.654,,True
+voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,real,ru,2,7.3,2.55,54.36,55.3,1/2,0.612,,True
+voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,synthetic,all,4,2.13,2.05,13.24,12.3,4/4,0.908,,True
+voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,synthetic,en,2,1.65,2.35,14.4,13.43,2/2,0.774,,True
+voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,synthetic,ru,2,2.78,1.76,11.67,11.19,2/2,1.039,,True
+voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,video,all,2,2.28,1.3,34.6,69.95,1/2,1.22,,True
+voxtral-small,Voxtral Small 24B (prompted),Mistral,llm,video,en,2,2.28,1.3,34.6,69.95,1/2,1.22,,True
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,real,all,4,27.61,18.32,,,,0.109,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,real,en,2,17.12,14.26,,,,0.103,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,real,ru,2,40.16,22.26,,,,0.115,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,synthetic,all,4,25.81,25.37,,,,0.129,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,synthetic,en,2,18.37,20.0,,,,0.125,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,synthetic,ru,2,35.68,30.65,,,,0.134,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,video,all,2,7.98,4.34,,,,0.155,0.0,False
+whispercpp-base,"Whisper base (whisper.cpp, local)",OpenAI weights,local,video,en,2,7.98,4.34,,,,0.155,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,real,all,4,7.76,6.02,,,,0.365,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,real,en,2,7.46,6.46,,,,0.344,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,real,ru,2,8.11,5.6,,,,0.386,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,synthetic,all,4,5.2,5.02,,,,0.422,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,synthetic,en,2,8.23,8.9,,,,0.405,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,synthetic,ru,2,1.11,1.21,,,,0.439,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,video,all,2,10.65,8.68,,,,0.438,0.0,False
+whispercpp-large-v3-turbo-q5,"Whisper large-v3-turbo-q5 (whisper.cpp, local)",OpenAI weights,local,video,en,2,10.65,8.68,,,,0.438,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,real,all,4,17.08,11.23,,,,0.247,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,real,en,2,16.1,15.01,,,,0.212,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,real,ru,2,18.26,7.57,,,,0.282,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,synthetic,all,4,5.35,4.97,,,,0.304,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,synthetic,en,2,8.16,9.01,,,,0.264,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,synthetic,ru,2,1.62,1.01,,,,0.343,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,video,all,2,6.84,3.96,,,,0.299,0.0,False
+whispercpp-small,"Whisper small (whisper.cpp, local)",OpenAI weights,local,video,en,2,6.84,3.96,,,,0.299,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,real,all,4,35.77,25.19,,,,0.084,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,real,en,2,20.03,12.79,,,,0.079,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,real,ru,2,54.56,37.19,,,,0.09,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,synthetic,all,4,36.05,30.52,,,,0.104,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,synthetic,en,2,53.88,54.16,,,,0.084,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,synthetic,ru,2,12.43,7.29,,,,0.123,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,video,all,2,11.41,6.48,,,,0.118,0.0,False
+whispercpp-tiny,"Whisper tiny (whisper.cpp, local)",OpenAI weights,local,video,en,2,11.41,6.48,,,,0.118,0.0,False

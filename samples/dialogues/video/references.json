@@ -1,0 +1,214 @@
+{
+  "notes": "Filmed speech with the speaker on camera: U.S. Senate Judiciary Subcommittee on Privacy, Technology, and the Law, hearing 'Oversight of A.I.: Rules for Artificial Intelligence', 16 May 2023. Video is the committee's own feed (work of the U.S. Government, 17 U.S.C. 105, public domain). Reference text is the official hearing record S. Hrg. 118-37 (GPO), adjudicated to what was actually said (see adjudications).",
+  "sources": {
+    "en": {
+      "audio": "https://www.senate.gov/isvp/?comm=judiciary&type=arch&filename=judiciary051623",
+      "audio_license": "Public domain (U.S. Government work, 17 U.S.C. 105)",
+      "text": "https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm",
+      "text_license": "Public domain (U.S. Government work, official hearing record S. Hrg. 118-37)"
+    }
+  },
+  "clips": [
+    {
+      "id": "en-video-01-hearing-rules",
+      "language": "en",
+      "source_offset_s": [
+        6942.8,
+        6998.2
+      ],
+      "turns": [
+        [
+          "MONTGOMERY",
+          "We need to define the highest-risk uses of AI."
+        ],
+        [
+          "KENNEDY",
+          "Is there anything else?"
+        ],
+        [
+          "MONTGOMERY",
+          "And then, of course, requiring things like impact assessments and transparency, requiring companies to show their work, protecting data that's used to train AI in the first place, as well."
+        ],
+        [
+          "KENNEDY",
+          "Professor Marcus, if you could be specific. This is your shot, man. Talk in plain English and tell me what, if any, rules we ought to implement. And please don't just use concepts. I'm looking for specificity."
+        ],
+        [
+          "MARCUS",
+          "Number one, a safety review like we use with the FDA prior to widespread deployment. If you're going to introduce something to one hundred million people, somebody has to have their eyeballs on it."
+        ],
+        [
+          "KENNEDY",
+          "There you go. Okay. That's a good one."
+        ],
+        [
+          "MARCUS",
+          "Number"
+        ],
+        [
+          "KENNEDY",
+          "I'm not sure I agree with it, but that's a good one. What else?"
+        ],
+        [
+          "MARCUS",
+          "You didn't ask for three that you would agree with."
+        ]
+      ]
+    },
+    {
+      "id": "en-video-02-hearing-current-job",
+      "language": "en",
+      "source_offset_s": [
+        7092.8,
+        7129.2
+      ],
+      "turns": [
+        [
+          "KENNEDY",
+          "Can you send me that information?"
+        ],
+        [
+          "ALTMAN",
+          "We will do that."
+        ],
+        [
+          "KENNEDY",
+          "Would you be qualified to, to, to, if we promulgated those rules, to administer those rules?"
+        ],
+        [
+          "ALTMAN",
+          "I love my current job."
+        ],
+        [
+          "KENNEDY",
+          "Cool. Are there people out there that would be qualified?"
+        ],
+        [
+          "ALTMAN",
+          "We'd be happy to send you recommendations for people out there, yes."
+        ],
+        [
+          "KENNEDY",
+          "Okay. You make a lot of money, do you?"
+        ],
+        [
+          "ALTMAN",
+          "I make, no. I'm paid enough for health insurance. I have no equity in OpenAI."
+        ],
+        [
+          "KENNEDY",
+          "Really?"
+        ],
+        [
+          "ALTMAN",
+          "Yeah."
+        ],
+        [
+          "KENNEDY",
+          "That's interesting. You need a lawyer."
+        ],
+        [
+          "ALTMAN",
+          "I need a what?"
+        ],
+        [
+          "KENNEDY",
+          "You need a lawyer or an agent."
+        ],
+        [
+          "ALTMAN",
+          "I, I'm doing this because I love it."
+        ]
+      ]
+    }
+  ],
+  "adjudication_rule": "The hearing record is changed only where at least 3 of 5 engines (ElevenLabs Scribe v3, AssemblyAI STT-3.7, Deepgram Nova-3, Gemini 4 Hydrogen, local Whisper turbo) agree on the same different reading. Hesitation sounds (um, uh) are dropped by the scorer, not written into the reference.",
+  "adjudications": [
+    {
+      "clip": "en-video-01-hearing-rules",
+      "record": "All right. Professor Marcus",
+      "spoken": "Professor Marcus",
+      "count": 3,
+      "why": "3 of 5 hear no 'All right' (it is under Montgomery's last words)"
+    },
+    {
+      "clip": "en-video-01-hearing-rules",
+      "record": "(Kennedy continues) I'm not sure",
+      "spoken": "Marcus: 'Number' (cut off), then Kennedy: I'm not sure",
+      "count": 3,
+      "why": "the record marks it 'Number----'; 3 of 5 hear the word"
+    },
+    {
+      "clip": "en-video-02-hearing-current-job",
+      "record": "Would you be qualified, if we promulgated",
+      "spoken": "Would you be qualified to, to, to, if we promulgated",
+      "count": 4,
+      "why": "repetition omitted by the stenographer"
+    },
+    {
+      "clip": "en-video-02-hearing-current-job",
+      "record": "[Laughter.] Are there people",
+      "spoken": "Cool. Are there people",
+      "count": 5,
+      "why": "not in the record"
+    },
+    {
+      "clip": "en-video-02-hearing-current-job",
+      "record": "No. I'm paid enough",
+      "spoken": "I make, no. I'm paid enough",
+      "count": 4,
+      "why": "false start omitted by the stenographer"
+    },
+    {
+      "clip": "en-video-02-hearing-current-job",
+      "record": "Yes.",
+      "spoken": "Yeah.",
+      "count": 4,
+      "why": "record normalizes 'yeah'"
+    },
+    {
+      "clip": "en-video-02-hearing-current-job",
+      "record": "I'm doing this because",
+      "spoken": "I, I'm doing this because",
+      "count": 4,
+      "why": "repetition omitted by the stenographer"
+    }
+  ],
+  "checked_unchanged": [
+    {
+      "clip": "en-video-01-hearing-rules",
+      "at_s": 0.0,
+      "heard": "Fine.",
+      "count": 1,
+      "why": "only Gemini; Whisper large-v3 and Parakeet on a 2.5 s window hear nothing before 'We need'"
+    },
+    {
+      "clip": "en-video-01-hearing-rules",
+      "at_s": 18.7,
+      "heard": "All right. / Fine.",
+      "count": 2,
+      "why": "Scribe and Gemini hear two different words under Montgomery's last words; AssemblyAI, Deepgram, Whisper turbo, and Whisper large-v3 and Parakeet on a 3.5 s window hear nothing"
+    },
+    {
+      "clip": "en-video-01-hearing-rules",
+      "at_s": 31.2,
+      "heard": "Marcus: 'No-'",
+      "count": 2,
+      "why": "Scribe and Gemini only; Whisper large-v3 and Parakeet on a 3 s window hear Kennedy's 'and at least', so the sound is his"
+    },
+    {
+      "clip": "en-video-01-hearing-rules",
+      "at_s": 31.0,
+      "heard": "And at least don't",
+      "count": 2,
+      "why": "Deepgram and Whisper turbo (and Whisper large-v3, Parakeet); Scribe, AssemblyAI, Gemini keep the record's 'please'"
+    },
+    {
+      "clip": "en-video-02-hearing-current-job",
+      "at_s": 34.0,
+      "heard": "'cause",
+      "count": 2,
+      "why": "AssemblyAI and Gemini; Scribe, Deepgram, Whisper turbo keep 'because'"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+ "engine": "whispercpp-base",
+ "sample": "en-dlg-02-clinic",
+ "elapsed_s": 0.54,
+ "text": "Good morning, Riverside Clinic. How can I help you? Hi, I'd like to book an appointment with Dr Patel, please. It's about a follow-up on my blood test. Of course. Can I have your date of birth? any medication you're taking. And please arrive 10 minutes early to update your forms. We'll do. Thanks so much. You're welcome. See you on Thursday.",
+ "diarized": false,
+ "words": []
+}

@@ -1,0 +1,8 @@
+{
+ "engine": "whispercpp-tiny",
+ "sample": "en-dlg-02-clinic",
+ "elapsed_s": 0.302,
+ "text": "Good morning, Riverside Clinic. How can I help you? medication you're taking. And please arrive 10 minutes early to update your forms. We'll do. Thanks so much. You're welcome. See you on Thursday.",
+ "diarized": false,
+ "words": []
+}

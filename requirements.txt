@@ -3,3 +3,5 @@
 mlx-whisper>=0.4
 httpx>=0.28
 psutil>=7
+pyannote.metrics>=3.2
+matplotlib>=3.8

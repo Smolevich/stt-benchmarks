@@ -1,0 +1,180 @@
+# Dialogue bench 2027 — methodology
+
+Run on 03.12.2026. Code: [`bench/dialogue_bench.py`](../bench/dialogue_bench.py) (runner + scoring),
+[`bench/dialogue_engines.py`](../bench/dialogue_engines.py) (one function per provider),
+[`bench/generate_dialogues.py`](../bench/generate_dialogues.py) (synthetic set),
+[`bench/align_references.py`](../bench/align_references.py) (speaker timeline of the real set),
+[`bench/plot_dialogues.py`](../bench/plot_dialogues.py) (figures).
+
+## Why a new set
+
+The 2026 sets are single-speaker voice memos. Most production audio that needs a transcript
+(calls, meetings, interviews, podcasts) has two or more people, and the question "who said it"
+is as important as "what was said". This set measures both.
+
+## Data
+
+| Set | Clips | Audio | Speakers | Reference text | Speaker timeline |
+|---|---|---|---|---|---|
+| `elevenlabs_dialogues_2027` (synthetic) | 4 (2 RU, 2 EN) | 3.2 min | 2 per clip, distinct ElevenLabs voices; one RU pair is two male voices | exact: the script | exact: one TTS take per turn, joined with fixed pauses |
+| `librivox_proposal_2027` (real) | 4 (2 RU, 2 EN) | 8.3 min | 2–3 per clip: volunteer readers, stage directions read by a narrator | book text, adjudicated to what was read | aligned (see below) |
+
+**Real speech source.** Chekhov's one-act play *The Proposal* (1888) recorded by LibriVox volunteers
+as a multi-voice dramatic reading — once in Russian ([«Предложение»](https://archive.org/details/predlozhenie_1404_librivox),
+Public Domain Mark 1.0) and once in English, translation by Julius West
+([The Proposal](https://archive.org/details/proposal_0901_librivox), public domain). Each character
+is a different person recorded on their own microphone. Texts:
+[ru.wikisource](https://ru.wikisource.org/wiki/Предложение_(пьеса,_Чехов)),
+[en.wikisource](https://en.wikisource.org/wiki/The_Proposal_(Anton_Chekhov)). The same two scenes
+are cut from both languages: the opening (Chubukov + Lomov + narrator) and the land quarrel
+(Lomov + Natalya). Offsets are in `samples/dialogues/real/references.json`.
+
+Why not public-domain films: films such as *His Girl Friday* (1940) are in the public domain, but
+there is no verified transcript of them — only machine subtitles. A benchmark reference built from
+an engine's own output would grade engines against each other, not against the truth. A
+published play read aloud gives real human voices *and* an authoritative text.
+
+**Filmed set (added 04.12.2026).** Two clips (55 s and 36 s) from the U.S. Senate Judiciary
+subcommittee hearing *Oversight of A.I.: Rules for Artificial Intelligence* (16 May 2023):
+Senator Kennedy questioning Christina Montgomery, Gary Marcus and Sam Altman. Spontaneous speech
+with interruptions, laughter and room microphones, and every speaker is on camera with a name
+plate — which is why it was picked: a reader can *see* who is talking while the engines' speaker
+tracks play. Video: the committee's own feed
+([senate.gov ISVP](https://www.senate.gov/isvp/?comm=judiciary&type=arch&filename=judiciary051623),
+offsets 6942.8–6998.2 s and 7092.8–7129.2 s), a work of the U.S. Government (17 U.S.C. 105,
+public domain; not the C-SPAN copy). Reference: the official hearing record
+[S. Hrg. 118-37](https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm),
+same 3-of-5 adjudication rule — 7 changes, all false starts and repetitions the stenographer
+smoothed out ("to, to, to", "I make, no", "Cool"), listed in `samples/dialogues/video/references.json`.
+Re-checked against the audio after a reader asked whether the clips hold more speech than the
+record: every word an engine added was played back in a short window through Whisper large-v3
+and Parakeet as two more listeners. None reaches 3 of 5 (Kennedy's "All right" under
+Montgomery, a Marcus "No-" that is Kennedy's "and at"), so the reference is complete; the five
+candidates are kept in `checked_unchanged` with who heard what.
+Speaker timeline: same alignment as the real set (`bench/align_references.py --group video`).
+Scored as its own group (`data = video`) so it does not move the read-speech numbers. Two clips
+are an illustration, not a ranking.
+
+**Reference adjudication.** Readers deviate from the book ("I've only come" for "I've come only").
+The book text is changed only where at least 3 of 5 engines agree on the same different reading;
+all 18 changes are listed in `references.json` → `adjudications`. One deliberate exception:
+Chekhov's nonce forms «Уважай Степаныч… Степан Уважаемыч» stay as written even though 4 of 5
+engines "correct" the second one into «уважаемый».
+
+**Speaker timeline of the real clips.** Local Whisper large-v3-turbo (MLX) gives word timestamps;
+reference words are matched to its words and take their timing (unmatched words are
+interpolated), each word inherits the speaker of its play turn, and segments are clipped to
+non-silent audio (`ffmpeg silencedetect`, −35 dB, 0.25 s). Only timing crosses over, never text,
+and the local Whisper is not scored on diarization. ElevenLabs forced alignment would have been
+the cleaner choice; none of the available keys has that permission.
+
+## Metrics
+
+- **WER / CER** — `bench/wer_eval.py` Levenshtein on normalized text (lowercase, no punctuation,
+  ё→е, British→American spelling, name transliteration variants, hesitation sounds um/uh/hmm
+  dropped — added 04.12.2026 with the filmed set; real-EN WER moved 0.1–0.3 points for the
+  engines that write them out). Numbers: references spell
+  numbers as spoken; when the engine wrote a listed spoken number as digits (`NUMBER_FORMS`),
+  the reference takes the digit form. A wrong number is still an error. WER is pooled:
+  all word errors / all reference words of the group.
+- **cpWER** — concatenated minimum-permutation WER (CHiME-6): each reference speaker's words
+  against the words of the hypothesis speaker it maps to, best one-to-one mapping. Answers
+  "who said what" without timestamps, so it is fair to LLMs too. cpWER = WER means speaker
+  attribution added no errors.
+- **DER** — `pyannote.metrics` diarization error rate, collar 0.25 s, overlap scored.
+  Answers "who spoke when". Hypothesis segments: consecutive words of one speaker, gaps
+  ≤ 0.5 s merged. For prompted LLMs each turn's start/end (as the model wrote them) are
+  spread evenly over its words.
+- **Latency per 10 s** — wall time of one request (upload + queue + inference + download)
+  / audio length × 10, from one Mac mini over a home connection. One run per clip.
+- **Price** — list price for pre-recorded audio on 03.12.2026 (see table below).
+
+## Engines
+
+| Engine | API id | Diarization | $/audio hour | Source |
+|---|---|---|---|---|
+| ElevenLabs Scribe v3 | `scribe_v3` | yes (`diarize=true`) | 0.20 | elevenlabs.io/docs/overview/models, /pricing/api |
+| ElevenLabs Scribe v2 | `scribe_v2` | yes | 0.20 | same |
+| ElevenLabs Scribe v1 (deprecated) | `scribe_v1` | yes | 0.20 | same; kept because existing integrations still call it |
+| AssemblyAI STT-3.7 | `assemblyai-stt-3-7` | yes (`speaker_labels`) | 0.21 | assemblyai.com/docs/getting-started/models |
+| AssemblyAI Universal-2 | `universal-2` | yes | 0.15 | same |
+| Deepgram Nova-3 | `nova-3` | yes (`diarize=true`) | 0.46 | deepgram.com/pricing (Aug 2026) |
+| Deepgram Nova-2 | `nova-2` | yes | 0.26 | same |
+| Groq Whisper large-v3-turbo | `whisper-large-v3-turbo` | no | 0.04 | console.groq.com/docs/speech-to-text |
+| Groq Whisper large-v3 | `whisper-large-v3` | no | 0.111 | same |
+| Fish Audio | `transcribe-1` | no | 0.36 | Aug 2026 |
+| Gemini 3.8 Flash / 4 Hydrogen / 4 Carbon | via OpenRouter | prompted JSON | token-priced, < $0.01 per clip | openrouter.ai/models |
+| OpenAI GPT Audio mini | via OpenRouter | prompted JSON | token-priced | openrouter.ai/models |
+| Mistral Voxtral Small 24B | via OpenRouter | prompted JSON | token-priced | openrouter.ai/models |
+| Whisper large-v3-turbo, local | `mlx-community/whisper-large-v3-turbo` | no | 0 | Mac mini M4 Pro |
+| Parakeet TDT 0.6B v3, local | `mlx-community/parakeet-tdt-0.6b-v3` | no | 0 | Mac mini M4 Pro |
+
+### Small on-device models (added 04.12.2026)
+
+Size classes for the article: **small** = fits a phone or a smart speaker (weights up to ~600 MB,
+peak memory under 1 GB); **large** = a cloud API, or open weights that want a desktop or a
+server GPU (Whisper large-v3-turbo in MLX fp16, Parakeet TDT 0.6B v3 in fp32). Weights of the
+small models live in `.cache/models/` (gitignored), never in the shared Hugging Face cache;
+Moonshine downloads into `HF_HUB_CACHE=.cache/hf`.
+
+| Engine id | Weights | On disk | Peak memory, 2-min clip | Languages | Runtime |
+|---|---|---|---|---|---|
+| `whispercpp-tiny` | `ggml-tiny.bin` | 78 MB | 349 MB | ru, en | whisper.cpp 1.9.5 (`whisper-cli`, Metal), `-mc 0` |
+| `whispercpp-base` | `ggml-base.bin` | 148 MB | 457 MB | ru, en | same |
+| `whispercpp-small` | `ggml-small.bin` | 488 MB | 930 MB | ru, en | same |
+| `whispercpp-large-v3-turbo-q5` | `ggml-large-v3-turbo-q5_0.bin` | 574 MB | 923 MB | ru, en | same |
+| `moonshine-tiny` | `UsefulSensors/moonshine` onnx/merged/tiny/float | 104 MB | 531 MB* | en only | `useful-moonshine-onnx`, CPU, 20 s pause-cut chunks |
+| `moonshine-base` | same, base | 238 MB | 825 MB* | en only | same |
+| `vosk-small` | `vosk-model-small-ru-0.22` / `-en-us-0.15` | 87 / 68 MB | 342 / 329 MB* | ru, en | `vosk` 0.3.44, CPU |
+| `apple-speech` | system asset | not reported | system daemon | en (SpeechTranscriber), ru (DictationTranscriber) | `bench/apple_speech.swift`, macOS 26.6 |
+| `mlx-whisper-large-v3-turbo` (large) | fp16 | 1.6 GB | 2.4 GB (MLX peak) | ru, en | MLX |
+| `parakeet-tdt-0.6b-v3-mlx` (large) | fp32 | 2.3 GB | 3.0 GB (MLX peak) | ru, en | MLX |
+
+\* includes the Python process (~40 MB) and onnxruntime/Kaldi.
+
+- **whisper.cpp `-mc 0`**: with the previous window's text as prompt (the default) whisper.cpp
+  skipped whole 30 s windows on dialogue — turbo-q5 kept 153 of 216 words of a Russian scene
+  (32 % WER) against 210 words and 5 % with `-mc 0`. Silero VAD did not fix it and cut the
+  first line of some scenes, so it is off.
+- **Apple**: the new SpeechTranscriber model has no Russian on macOS 26 (30 locales, none
+  Slavic); Russian falls back to DictationTranscriber, the older on-device dictation model,
+  which returns no punctuation and no capitals.
+- **Moonshine** has no Russian model.
+- **Telegram voice-to-text** is not an on-device model: the client asks the server
+  (`messages.transcribeAudio`) and the text arrives later as `updateTranscribedAudio`
+  (core.telegram.org/api/transcribe). Not benchmarked.
+
+**Not run, and why** — so a reader does not mistake absence for a result:
+
+- **OpenAI `gpt-transcribe` / `gpt-4o-transcribe-diarize`** (the dedicated transcription
+  endpoint; `gpt-4o-*` and `whisper-1` are deprecated, shut down 26.02.2027) — the available
+  OpenAI key is rejected (401). GPT Audio mini through OpenRouter is a chat model with audio
+  input, not the transcription endpoint.
+- **Mistral Voxtral transcription API** (`voxtral-mini-transcribe`) — the Mistral key is rejected
+  (401). Voxtral Small runs through OpenRouter in chat mode.
+- **Google Chirp / Gemini API directly, Speechmatics** — no key. Gemini runs through OpenRouter.
+- **GigaAM, Canary, local diarization (pyannote)** — need the separate torch/NeMo environment;
+  left for the next run.
+
+## Cost of this run
+
+About $1.5 in total: ≈ $0.6 OpenRouter (all LLM engines, including retries), ≈ $0.5–0.8 cloud STT
+(16 engine × clip passes plus the adjudication passes), and 1 650 TTS characters inside the
+ElevenLabs Creator plan.
+
+## Cost of the filmed set
+
+17 engines × 2 clips (1.5 min): ≈ $0.05 cloud STT + ≈ $0.05 OpenRouter, plus ≈ $0.01 of Groq to
+locate the exchange in the 2 h 40 min hearing.
+
+## Known limits
+
+- 8 clips, 11.5 minutes. Differences under ~1 WER point are noise; read the ranking in tiers.
+- One run per clip; latency includes network from one location.
+- Synthetic WER is near the floor for everyone (0–3%): clean TTS no longer separates modern
+  engines on *text*. It still separates them on *speakers*.
+- ElevenLabs Scribe on the synthetic set listens to its own vendor's TTS (marked ⚠ in plots).
+- Real clips are read speech by volunteers, recorded per character: cleaner than a phone call,
+  no overlapping speech. Real calls are harder on both WER and DER.
+- LLM engines were prompted once with one prompt; their DER reflects how well they report
+  timestamps, not only who they hear.

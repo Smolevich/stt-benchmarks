@@ -1,0 +1,8 @@
+{
+ "engine": "vosk-small",
+ "sample": "en-dlg-02-clinic",
+ "elapsed_s": 1.866,
+ "text": "good morning riverside clinic how can i help you i i'd like to book an appointment with doctor patel please it's about a follow up on my blood test of course it can i have your date of birth march fourteenth nineteen eighty seven thank you dr the towel has an opening on thursday nine fifteen or next monday at half past three thursday works better should i bring anything just your insurance card and a list of any medication you're taking and please a wife ten minutes early to update your forms will do thanks so much you're welcome see you on that as day",
+ "diarized": false,
+ "words": []
+}
