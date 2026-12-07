@@ -47,3 +47,29 @@ arm64 smoke exactly; armhf differs slightly (different float paths), so does not
   until the date was set by hand.
 - `env-run.txt` in the aarch64 dir lists the board's own (armhf) compiler; the compiler that built
   the binary is in `build-flags.txt`.
+
+## 2026-12-07/08: all small models, arm64 userland (`pi4-aarch64-native-20261207T204614Z`)
+
+Same board model (Pi 4 Model B, 4 GB, Cortex-A72 × 4 @ 1.5 GHz), now with a **64-bit Debian 12 userland**
+(`dpkg --print-architecture` → `arm64`), whisper.cpp built natively by `run_whispercpp.sh`
+(`GGML_NATIVE=ON`), Python engines by `run_py_engines.sh`. 4 threads, 3 runs per model and clip.
+Mac vs board table: `mac_vs_pi4.md` (from `bench/arm/mac_vs_board.py`).
+
+| Model | Clip | Recognition, s | RTF (median, min–max) | Peak RSS, MiB | WER |
+|---|---|---|---|---|---|
+| whisper.cpp tiny | RU | 44.3 | 0.361 (0.356–0.365) | 186 | 57.41 % |
+| whisper.cpp tiny | EN | 42.5 | 0.331 (0.329–0.337) | 186 | 23.57 % |
+| whisper.cpp base | RU | 121.2 | 0.989 (0.987–1.003) | 294 | 23.15 % |
+| whisper.cpp base | EN | 168.4 | 1.313 (1.096–1.316) | 295 | 12.12 % |
+| whisper.cpp small | RU | 353.4 | 2.882 (2.881–3.785) | 760 | 16.20 % |
+| whisper.cpp small | EN | 348.5 | 2.719 (2.667–2.727) | 761 | 26.26 % |
+| whisper.cpp turbo q5_0 | RU | 1015.7 | 8.285 (8.148–8.400) | 805 | 5.09 % |
+| whisper.cpp turbo q5_0 | EN | 998.6 | 7.790 (7.756–7.795) | 805 | 3.70 % |
+| Moonshine tiny | EN | 26.6 | 0.207 (0.207–0.212) | 437 | 17.17 % |
+| Moonshine base | EN | 51.5 | 0.402 (0.400–0.402) | 740 | 11.45 % |
+| Vosk small | RU | 28.4 | 0.231 (0.231–0.233) | 303 | 18.98 % |
+| Vosk small | EN | 33.6 | 0.262 (0.261–0.264) | 291 | 21.21 % |
+
+WER was identical across the 3 runs for every row. GigaAM v2/v4: run in progress, added separately.
+Base on arm64-native is slower than the 04.12 static aarch64 binary (RTF 0.99/1.31 vs 0.93/0.80):
+different build (native GCC vs cross-built static with OpenMP); not investigated.
