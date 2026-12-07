@@ -1,0 +1,13 @@
+model,clip,language,threads,runs,load_s,recognize_s,rtf,wall_s,peak_rss_mib,peak_rss_mib_max,rtf_min,rtf_max,wer_pct,wer_varies
+base,en-real-01-proposal-opening,en,4,3,0.417,168.392,1.313,168.91,294.3,294.5,1.0963,1.3158,12.12,False
+base,ru-real-01-proposal-opening,ru,4,3,0.404,121.228,0.989,121.72,293.8,293.9,0.9874,1.0034,23.15,False
+large-v3-turbo-q5_0,en-real-01-proposal-opening,en,4,3,1.223,998.63,7.79,1000.09,805.3,805.3,7.7559,7.7953,3.7,False
+large-v3-turbo-q5_0,ru-real-01-proposal-opening,ru,4,3,1.221,1015.695,8.285,1017.11,804.9,805.1,8.1484,8.3995,5.09,False
+moonshine-base,en-real-01-proposal-opening,en,4,3,6.317,51.547,0.402,58.7,734.1,740.0,0.4003,0.4024,11.45,False
+moonshine-tiny,en-real-01-proposal-opening,en,4,3,4.538,26.586,0.207,31.94,436.3,436.8,0.2069,0.2118,17.17,False
+small,en-real-01-proposal-opening,en,4,3,1.06,348.517,2.719,349.75,760.7,760.7,2.6673,2.7269,26.26,False
+small,ru-real-01-proposal-opening,ru,4,3,1.052,353.389,2.882,354.61,760.1,760.4,2.8806,3.7848,16.2,False
+tiny,en-real-01-proposal-opening,en,4,3,0.274,42.462,0.331,42.81,185.9,186.0,0.329,0.3367,23.57,False
+tiny,ru-real-01-proposal-opening,ru,4,3,0.276,44.266,0.361,44.61,185.6,185.9,0.3557,0.3649,57.41,False
+vosk-small,en-real-01-proposal-opening,en,4,3,1.549,33.633,0.262,35.96,290.7,290.7,0.261,0.2636,21.21,False
+vosk-small,ru-real-01-proposal-opening,ru,4,3,2.437,28.355,0.231,31.99,303.2,303.4,0.2311,0.2331,18.98,False
