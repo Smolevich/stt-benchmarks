@@ -169,7 +169,7 @@ locate the exchange in the 2 h 40 min hearing.
 
 ## Known limits
 
-- 8 clips, 11.5 minutes. Differences under ~1 WER point are noise; read the ranking in tiers.
+- 10 clips, 13 minutes (1.5 min of it filmed). Differences under ~1 WER point are noise; read the ranking in tiers.
 - One run per clip; latency includes network from one location.
 - Synthetic WER is near the floor for everyone (0–3%): clean TTS no longer separates modern
   engines on *text*. It still separates them on *speakers*.

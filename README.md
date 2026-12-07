@@ -3,7 +3,7 @@
 ## 2027 edition: 17 engines on two-speaker dialogues, WER + diarization (Dec 2026)
 
 New set, new question: not only *what* was said, but *who* said it. 10 dialogue clips (13 min):
-4 synthetic two-voice dialogues rendered with ElevenLabs TTS (exact text and speaker timeline),
+4 synthetic two-voice dialogues rendered with ElevenLabs TTS (TTS model `eleven_v4`; exact text and speaker timeline),
 and 4 clips of **real human speech** — the LibriVox multi-voice readings of Chekhov's *The
 Proposal* in Russian and in English (public domain, a different volunteer per character, stage
 directions read by a narrator) — plus 2 **filmed** clips (1.5 min) of a U.S. Senate hearing with the
@@ -13,9 +13,9 @@ separate group. Methodology, sources, licences and what was *not* run:
 
 ### TL;DR (2027)
 
-- **Text is nearly solved on clean dialogue; speakers are not.** On real read speech 11 of 17
-  engines land within 1.5–2.9% WER. The spread is in speaker attribution: cpWER (who said what)
-  ranges from 1.5% to 39%, DER (who spoke when) from 3.8% to 86%.
+- **On clean read dialogue, engines differ little on words and a lot on speakers.** On this small
+  set 11 of 17 engines land within 1.5–2.9% WER on real read speech, while cpWER (who said what)
+  ranges from 1.5% to 39% and DER (who spoke when) from 3.8% to 86%.
 - **ElevenLabs Scribe v2 and v3 lead on both axes**: 1.5–1.6% WER and cpWER, ~3.9% DER on real
   speech, speaker count right on every clip. v3 is not measurably better than v2 here
   (v3 1.0% vs v2 1.6% on Russian, 2.0% vs 1.4% on English — inside the noise). Even the
@@ -23,9 +23,10 @@ separate group. Methodology, sources, licences and what was *not* run:
   deprecation, not accuracy on this set.
 - **AssemblyAI is the strong second for diarization** (cpWER ≈ WER, DER 10–14%), and STT-3.7 is
   the best English model in the set (0.7% WER) — but 5.1% on Russian.
-- **Gemini knows who is speaking but not when.** Gemini 3.8 Flash / 4 Hydrogen / 4 Carbon get
-  speaker attribution nearly perfect (cpWER ≈ WER, ~2%), yet their self-reported timestamps drift so
-  far that DER is 27–79%. Use them for "who said what", not for timelines.
+- **Gemini attributes words to speakers well, but its timestamps are unreliable.** Gemini 3.8 Flash /
+  4 Hydrogen / 4 Carbon add almost no attribution errors (cpWER ≈ WER, ~2%), but the turn times they
+  write themselves drift, giving 27–79% DER on real speech. With one prompt and model-written
+  timestamps, use them for "who said what", not for timelines or subtitles.
 - **Deepgram merges similar voices**: Nova-3 found the right number of speakers on 3 of 4 clips
   per set; its cpWER is 10.5% (real) and 20.6% (synthetic) against a plain WER of 3–4%, so most
   of its error is words given to the wrong person.
@@ -35,7 +36,7 @@ separate group. Methodology, sources, licences and what was *not* run:
   word is charged twice: deleted from its speaker and inserted into another). Two clips, 1.5 min —
   an illustration, not a ranking.
 - **Groq's hosted Whisper dropped whole passages on Russian** (17.6–18.3% WER on real RU), while
-  the *same weights* run locally via MLX gave 3.5%. Fastest engine in the set (0.06 s per 10 s),
+  the *same weights* run locally via MLX gave 3.4%. Fastest engine in the set (0.06 s per 10 s),
   but check long Russian audio for silent gaps.
 
 | Engine | WER real RU | WER real EN | WER synthetic | cpWER real | DER real | Speakers right (real) | WER video | cpWER video | DER video | s / 10 s audio | $ / hour |
@@ -49,9 +50,9 @@ separate group. Methodology, sources, licences and what was *not* run:
 | GPT Audio mini (prompted) | 3.2% | 2.0% | 0.9% | 20.3% | 86.2% | 2/4 | 3.8% | 38.0% | 93.6% | 0.65 | tokens |
 | AssemblyAI STT-3.7 | 5.1% | 0.7% | 0.9% | 2.9% | 13.5% | 4/4 | 4.2% | 4.2% | 9.0% | 0.86 | 0.21 |
 | Fish Audio transcribe-1 | 3.9% | 1.9% | 0.9% | — | — | — | 2.3% | — | — | 0.24 | 0.36 |
-| Whisper large-v3-turbo (MLX, local) | 3.5% | 2.2% | 1.4% | — | — | — | 3.8% | — | — | 0.51 | 0 |
+| Whisper large-v3-turbo (MLX, local) | 3.4% | 2.2% | 1.4% | — | — | — | 3.8% | — | — | 0.51 | 0 |
 | AssemblyAI Universal-2 | 3.2% | 2.5% | 1.4% | 2.9% | 10.1% | 4/4 | 4.9% | 5.3% | 12.4% | 0.59 | 0.15 |
-| Parakeet TDT 0.6B v3 (MLX, local) | 5.5% | 2.0% | 1.6% | — | — | — | 5.7% | — | — | 0.16 | 0 |
+| Parakeet TDT 0.6B v3 (MLX, local) | 5.5% | 2.0% | 1.7% | — | — | — | 5.7% | — | — | 0.16 | 0 |
 | Deepgram Nova-3 | 4.1% | 3.7% | 3.3% | 10.5% | 21.1% | 3/4 | 6.1% | 106.4% | 66.1% | 0.19 | 0.46 |
 | Voxtral Small 24B (prompted) | 7.3% | 1.5% | 2.1% | 39.1% | 43.3% | 3/4 | 2.3% | 34.6% | 70.0% | 0.63 | tokens |
 | Deepgram Nova-2 | 6.7% | 3.7% | 3.3% | 12.4% | 17.7% | 2/4 | 5.3% | 45.1% | 29.9% | 0.16 | 0.26 |
