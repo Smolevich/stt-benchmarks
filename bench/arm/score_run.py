@@ -87,11 +87,15 @@ def load_manifest(path: Path) -> dict[str, dict]:
 def score_run_dir(run: Path, sample: dict) -> dict:
     """One (model, clip, repetition) directory written by run_whispercpp.sh."""
     meta = json.loads((run / "meta.json").read_text(encoding="utf-8"))
-    log = (run / "whisper.log").read_text(encoding="utf-8", errors="replace")
     timing = parse_gnu_time((run / "time.txt").read_text(encoding="utf-8"))
     if timing["exit_status"] != 0:
-        raise RunError(f"{run.name}: whisper-cli exited {timing['exit_status']}")
-    whisper = parse_whisper_timings(log)
+        raise RunError(f"{run.name}: engine exited {timing['exit_status']}")
+    # whisper-cli runs time themselves in whisper.log; Python engines (py_engine.py) in timings.json.
+    if (run / "timings.json").exists():
+        log, whisper = "", json.loads((run / "timings.json").read_text(encoding="utf-8"))
+    else:
+        log = (run / "whisper.log").read_text(encoding="utf-8", errors="replace")
+        whisper = parse_whisper_timings(log)
     audio_s = wav_seconds(Path(meta["wav"]))
     hypothesis = transcript_text((run / "transcript.txt").read_text(encoding="utf-8"))
     errors, ref_words = word_errors(sample["text"], hypothesis)

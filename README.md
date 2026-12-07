@@ -1,6 +1,6 @@
 # STT Benchmarks — RU + EN, voice memos and dialogues
 
-## 2027 edition: 17 engines on two-speaker dialogues, WER + diarization (Dec 2026)
+## 2027 edition: 21 engines on two-speaker dialogues, WER + diarization (Dec 2026)
 
 New set, new question: not only *what* was said, but *who* said it. 10 dialogue clips (13 min):
 4 synthetic two-voice dialogues rendered with ElevenLabs TTS (TTS model `eleven_v4`; exact text and speaker timeline),
@@ -14,7 +14,7 @@ separate group. Methodology, sources, licences and what was *not* run:
 ### TL;DR (2027)
 
 - **On clean read dialogue, engines differ little on words and a lot on speakers.** On this small
-  set 11 of 17 engines land within 1.5–2.9% WER on real read speech, while cpWER (who said what)
+  set 15 of 21 engines land within 1.5–2.9% WER on real read speech, while cpWER (who said what)
   ranges from 1.5% to 39% and DER (who spoke when) from 3.8% to 86%.
 - **ElevenLabs Scribe v2 and v3 lead on both axes**: 1.5–1.6% WER and cpWER, ~3.9% DER on real
   speech, speaker count right on every clip. v3 is not measurably better than v2 here
@@ -35,6 +35,11 @@ separate group. Methodology, sources, licences and what was *not* run:
   heard one person where there were two or three (cpWER 45–106%, over 100% means each misattributed
   word is charged twice: deleted from its speaker and inserted into another). Two clips, 1.5 min —
   an illustration, not a ranking.
+- **Sber's GigaAM, run locally, is close to the best cloud engines on Russian.** GigaAM v2 CTC got 1.6%
+  WER on the real Russian play (Scribe v3 1.0%, Scribe v2 1.6%) and 0.0% on the synthetic Russian
+  clips; GigaAM v4 CTC (Nov 2026, Russian + English) also 1.6% on Russian, 2.9% on the English play
+  and 6.8% on the Senate video. 0.2–0.3 s per 10 s on the Mac mini CPU, 2.0–2.6 GB peak memory
+  (PyTorch). No diarization.
 - **Groq's hosted Whisper dropped whole passages on Russian** (17.6–18.3% WER on real RU), while
   the *same weights* run locally via MLX gave 3.4%. Fastest engine in the set (0.06 s per 10 s),
   but check long Russian audio for silent gaps.
@@ -43,15 +48,19 @@ separate group. Methodology, sources, licences and what was *not* run:
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | ElevenLabs Scribe v2 | 1.6% | 1.4% | 0.0% ⚠ | 1.5% | 3.9% | 4/4 | 4.2% | 4.2% | 5.6% | 0.36 | 0.2 |
 | ElevenLabs Scribe v3 | 1.0% | 2.0% | 1.4% ⚠ | 1.6% | 3.8% | 4/4 | 1.9% | 1.9% | 5.6% | 0.58 | 0.2 |
+| GigaAM v2 CTC (Sber, local) ¹ | 1.6% | — | 0.0% | — | — | — | — | — | — | 0.33 | 0 |
 | Gemini 4 Hydrogen (prompted) | 1.6% | 1.9% | 0.9% | 1.8% | 68.2% | 4/4 | 1.9% | 1.9% | 55.1% | 1.84 | tokens |
 | ElevenLabs Scribe v1 (deprecated) | 1.6% | 2.4% | 0.5% ⚠ | 2.0% | 4.0% | 4/4 | 1.9% | 1.9% | 5.6% | 0.44 | 0.2 |
 | Gemini 3.8 Flash (prompted) | 2.8% | 1.7% | 0.9% | 2.2% | 79.5% | 4/4 | 3.0% | 2.3% | 37.5% | 1.22 | tokens |
 | Gemini 4 Carbon (prompted) | 2.4% | 2.2% | 0.9% | 2.3% | 27.2% | 4/4 | 4.2% | 4.2% | 26.7% | 1.41 | tokens |
+| GigaAM v4 CTC (Sber, local) | 1.6% | 2.9% | 2.1% | — | — | — | 6.8% | — | — | 0.22 | 0 |
 | GPT Audio mini (prompted) | 3.2% | 2.0% | 0.9% | 20.3% | 86.2% | 2/4 | 3.8% | 38.0% | 93.6% | 0.65 | tokens |
+| GigaAM v2 RNN-T (Sber, local) ¹ | 2.6% | — | 0.5% | — | — | — | — | — | — | 0.33 | 0 |
 | AssemblyAI STT-3.7 | 5.1% | 0.7% | 0.9% | 2.9% | 13.5% | 4/4 | 4.2% | 4.2% | 9.0% | 0.86 | 0.21 |
 | Fish Audio transcribe-1 | 3.9% | 1.9% | 0.9% | — | — | — | 2.3% | — | — | 0.24 | 0.36 |
 | Whisper large-v3-turbo (MLX, local) | 3.4% | 2.2% | 1.4% | — | — | — | 3.8% | — | — | 0.51 | 0 |
 | AssemblyAI Universal-2 | 3.2% | 2.5% | 1.4% | 2.9% | 10.1% | 4/4 | 4.9% | 5.3% | 12.4% | 0.59 | 0.15 |
+| GigaAM v4 RNN-T (Sber, local) | 2.4% | 3.2% | 2.8% | — | — | — | 8.4% | — | — | 0.24 | 0 |
 | Parakeet TDT 0.6B v3 (MLX, local) | 5.5% | 2.0% | 1.7% | — | — | — | 5.7% | — | — | 0.16 | 0 |
 | Deepgram Nova-3 | 4.1% | 3.7% | 3.3% | 10.5% | 21.1% | 3/4 | 6.1% | 106.4% | 66.1% | 0.19 | 0.46 |
 | Voxtral Small 24B (prompted) | 7.3% | 1.5% | 2.1% | 39.1% | 43.3% | 3/4 | 2.3% | 34.6% | 70.0% | 0.63 | tokens |
@@ -61,7 +70,9 @@ separate group. Methodology, sources, licences and what was *not* run:
 
 Sorted by WER on all real clips. Hesitation sounds (um, uh) are not scored (rescored 04.12.2026;
 real-EN WER moved by 0.1–0.3 points for engines that write them out). ⚠ = ElevenLabs Scribe on ElevenLabs TTS (vendor self-bias).
-"—" = the engine has no diarization. Full numbers: `results/dialogues_2027/summary.csv`,
+"—" = the engine has no diarization (or, for GigaAM v2, no English model). ¹ Russian only: its "synthetic" is the two Russian clips.
+GigaAM (added 07.12.2026) runs on the Mac mini CPU in PyTorch, 20 s pause-cut chunks; v2 is pip `gigaam` 0.1.0 (the
+2026 edition's models), v4 is GigaAM 1.0 from GitHub (`323ca698`), e2e head. Full numbers: `results/dialogues_2027/summary.csv`,
 per clip: `per_clip.csv`, raw transcripts with word timings: `results/dialogues_2027/raw/`.
 
 ![WER on dialogues](plots/dialogues_wer.png)

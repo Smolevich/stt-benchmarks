@@ -20,6 +20,7 @@ What it measures per (model, clip, repetition):
 Pinned:
 
 - whisper.cpp **v1.9.5** = `d1be6fde11ac6e0407606b4e42fe72d34add8037` (same version as the Mac run).
+  `MODELS="tiny base small large-v3-turbo-q5_0"` runs all four whisper.cpp sizes of the Mac table.
 - Weights from `huggingface.co/ggerganov/whisper.cpp`, checked against the HF LFS sha256
   (hashes in the script): `ggml-base.bin` (f16, 148 MB), `ggml-large-v3-turbo-q5_0.bin`
   (q5_0, 574 MB); `tiny` is pinned too for a 1 GB board.
@@ -45,6 +46,22 @@ Output in `OUT_DIR`: `summary.csv` (median per model × clip), `runs.jsonl` (eve
 transcript and whisper.cpp's `system_info` line: NEON / dotprod / fp16 actually used), `env.txt`
 (CPU, features, RAM, cgroup limit, governor, Pi throttling flags, compiler, CMake flags),
 `build.log`, raw `runs/*/` (transcript, whisper log, GNU time report).
+
+### Moonshine, Vosk and GigaAM on the same board
+
+`bench/arm/run_py_engines.sh` runs the Python engines with the Mac run's own adapters
+(`bench/dialogue_engines.py`, called once per process by `bench/arm/py_engine.py`), into the same
+`OUT_DIR` layout, scored by the same `score_run.py` (load and recognition time come from
+`timings.json` instead of whisper.cpp's log). Moonshine is English only, GigaAM v2 Russian only.
+
+```bash
+sudo apt-get install -y python3-venv
+OUT_DIR=results/arm/<run> bench/arm/run_py_engines.sh       # venv, Vosk models, Moonshine weights, 3 runs each
+# GigaAM v2 needs torch<=2.5.1 and v4 torch>=2.6, so each gets its own venv:
+python3 -m venv ~/stt-arm-work/venv-g2 && ~/stt-arm-work/venv-g2/bin/pip install gigaam==0.1.0 httpx numpy
+VENV=~/stt-arm-work/venv-g2 ENGINES="gigaam-v2-ctc gigaam-v2-rnnt" MODE=run OUT_DIR=results/arm/<run> bench/arm/run_py_engines.sh
+python3 bench/arm/mac_vs_board.py results/arm/<run>          # Mac mini vs board table
+```
 
 ### If the native build fails
 

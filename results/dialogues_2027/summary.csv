@@ -95,6 +95,30 @@ gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,synthetic,en,2,1.65,2.
 gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,synthetic,ru,2,0.0,0.0,0.0,30.57,2/2,2.203,,True
 gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,video,all,2,1.9,1.45,1.9,55.1,2/2,5.255,,True
 gemini-4-hydrogen,Gemini 4 Hydrogen (prompted),Google,llm,video,en,2,1.9,1.45,1.9,55.1,2/2,5.255,,True
+gigaam-v2-ctc,"GigaAM v2 CTC (Sber, local)",Sber,local,real,all,2,1.62,0.44,,,,0.331,0.0,False
+gigaam-v2-ctc,"GigaAM v2 CTC (Sber, local)",Sber,local,real,ru,2,1.62,0.44,,,,0.331,0.0,False
+gigaam-v2-ctc,"GigaAM v2 CTC (Sber, local)",Sber,local,synthetic,all,2,0.0,0.0,,,,0.389,0.0,False
+gigaam-v2-ctc,"GigaAM v2 CTC (Sber, local)",Sber,local,synthetic,ru,2,0.0,0.0,,,,0.389,0.0,False
+gigaam-v2-rnnt,"GigaAM v2 RNN-T (Sber, local)",Sber,local,real,all,2,2.64,0.61,,,,0.327,0.0,False
+gigaam-v2-rnnt,"GigaAM v2 RNN-T (Sber, local)",Sber,local,real,ru,2,2.64,0.61,,,,0.327,0.0,False
+gigaam-v2-rnnt,"GigaAM v2 RNN-T (Sber, local)",Sber,local,synthetic,all,2,0.54,0.34,,,,0.454,0.0,False
+gigaam-v2-rnnt,"GigaAM v2 RNN-T (Sber, local)",Sber,local,synthetic,ru,2,0.54,0.34,,,,0.454,0.0,False
+gigaam-v4-ctc,"GigaAM v4 CTC (Sber, local)",Sber,local,real,all,4,2.31,0.62,,,,0.221,0.0,False
+gigaam-v4-ctc,"GigaAM v4 CTC (Sber, local)",Sber,local,real,en,2,2.89,0.9,,,,0.225,0.0,False
+gigaam-v4-ctc,"GigaAM v4 CTC (Sber, local)",Sber,local,real,ru,2,1.62,0.36,,,,0.216,0.0,False
+gigaam-v4-ctc,"GigaAM v4 CTC (Sber, local)",Sber,local,synthetic,all,4,2.1,1.5,,,,0.272,0.0,False
+gigaam-v4-ctc,"GigaAM v4 CTC (Sber, local)",Sber,local,synthetic,en,2,2.06,1.88,,,,0.262,0.0,False
+gigaam-v4-ctc,"GigaAM v4 CTC (Sber, local)",Sber,local,synthetic,ru,2,2.16,1.12,,,,0.282,0.0,False
+gigaam-v4-ctc,"GigaAM v4 CTC (Sber, local)",Sber,local,video,all,2,6.84,4.26,,,,0.25,0.0,False
+gigaam-v4-ctc,"GigaAM v4 CTC (Sber, local)",Sber,local,video,en,2,6.84,4.26,,,,0.25,0.0,False
+gigaam-v4-rnnt,"GigaAM v4 RNN-T (Sber, local)",Sber,local,real,all,4,2.87,1.03,,,,0.244,0.0,False
+gigaam-v4-rnnt,"GigaAM v4 RNN-T (Sber, local)",Sber,local,real,en,2,3.23,1.49,,,,0.244,0.0,False
+gigaam-v4-rnnt,"GigaAM v4 RNN-T (Sber, local)",Sber,local,real,ru,2,2.43,0.58,,,,0.244,0.0,False
+gigaam-v4-rnnt,"GigaAM v4 RNN-T (Sber, local)",Sber,local,synthetic,all,4,2.8,2.68,,,,0.282,0.0,False
+gigaam-v4-rnnt,"GigaAM v4 RNN-T (Sber, local)",Sber,local,synthetic,en,2,1.65,2.13,,,,0.282,0.0,False
+gigaam-v4-rnnt,"GigaAM v4 RNN-T (Sber, local)",Sber,local,synthetic,ru,2,4.32,3.22,,,,0.283,0.0,False
+gigaam-v4-rnnt,"GigaAM v4 RNN-T (Sber, local)",Sber,local,video,all,2,8.37,6.55,,,,0.256,0.0,False
+gigaam-v4-rnnt,"GigaAM v4 RNN-T (Sber, local)",Sber,local,video,en,2,8.37,6.55,,,,0.256,0.0,False
 gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,real,all,4,2.59,1.27,20.32,86.19,2/4,0.649,,True
 gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,real,en,2,2.03,1.43,9.49,91.11,1/2,0.572,,True
 gpt-audio-mini,GPT Audio mini (prompted),OpenAI,llm,real,ru,2,3.25,1.11,33.27,81.43,1/2,0.722,,True

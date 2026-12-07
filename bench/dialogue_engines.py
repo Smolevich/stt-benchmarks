@@ -30,6 +30,7 @@ OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 MODELS_DIR = Path(".cache/models")
 SAMPLE_RATE = 16000
 MOONSHINE_MAX_S = 20.0
+GIGAAM_MAX_S = 20.0
 
 
 @dataclass(frozen=True)
@@ -282,22 +283,33 @@ def whisper_cpp(model: str) -> Callable[[str, str], Transcript]:
     return run
 
 
+def vosk_model_name(model: str, language: str) -> str:
+    return model.format(lang="ru-0.22" if language == "ru" else "en-us-0.15")
+
+
+def vosk_transcribe(loaded, path: str) -> str:
+    """Kaldi recognizer over 0.25 s PCM blocks; shared with the ARM board runner."""
+    from vosk import KaldiRecognizer
+
+    recognizer = KaldiRecognizer(loaded, SAMPLE_RATE)
+    pcm, parts = pcm16k(path), []
+    for k in range(0, len(pcm), 8000):
+        if recognizer.AcceptWaveform(pcm[k:k + 8000]):
+            parts.append(json.loads(recognizer.Result())["text"])
+    parts.append(json.loads(recognizer.FinalResult())["text"])
+    return " ".join(p for p in parts if p)
+
+
 def vosk_small(model: str) -> Callable[[str, str], Transcript]:
-    from vosk import KaldiRecognizer, Model, SetLogLevel
+    from vosk import Model, SetLogLevel
 
     SetLogLevel(-1)
     models: dict[str, Model] = {}
 
     def run(path: str, language: str) -> Transcript:
-        name = model.format(lang="ru-0.22" if language == "ru" else "en-us-0.15")
-        loaded = models.setdefault(language, Model(str(MODELS_DIR / "vosk" / name)))
-        recognizer = KaldiRecognizer(loaded, SAMPLE_RATE)
-        pcm, parts = pcm16k(path), []
-        for k in range(0, len(pcm), 8000):
-            if recognizer.AcceptWaveform(pcm[k:k + 8000]):
-                parts.append(json.loads(recognizer.Result())["text"])
-        parts.append(json.loads(recognizer.FinalResult())["text"])
-        return Transcript(" ".join(p for p in parts if p))
+        if language not in models:
+            models[language] = Model(str(MODELS_DIR / "vosk" / vosk_model_name(model, language)))
+        return Transcript(vosk_transcribe(models[language], path))
 
     return run
 
@@ -329,6 +341,44 @@ def moonshine(model: str) -> Callable[[str, str], Transcript]:
         cuts = quiet_cuts(samples, MOONSHINE_MAX_S)
         texts = [tokenizer.decode_batch(loaded.generate(samples[a:b][None, :]))[0] for a, b in zip(cuts, cuts[1:])]
         return Transcript(" ".join(t.strip() for t in texts if t.strip()))
+
+    return run
+
+
+def gigaam_text(result) -> str:
+    """v2 (pip gigaam 0.1) returns a str; v4 (gigaam 1.0) returns {"e2e", "raw"} heads, of which
+    e2e is the punctuated text a user sees. Scoring normalises both the same way."""
+    if isinstance(result, dict):
+        result = result["e2e"]
+    return str(getattr(result, "text", result)).strip()
+
+
+def gigaam(model: str) -> Callable[[str, str], Transcript]:
+    """Sber GigaAM: v2 (pip `gigaam` 0.1.0, the 2026 bench's models) and v4 (gigaam 1.0 from
+    GitHub). `transcribe` refuses audio over ~25 s and the long-form path needs a VAD the other
+    engines don't get, so long files go in the same pause-cut chunks as Moonshine."""
+    import tempfile
+    import wave
+
+    import numpy as np
+    import gigaam as giga
+
+    loaded = giga.load_model(model)
+
+    def run(path: str, language: str) -> Transcript:
+        pcm = np.frombuffer(pcm16k(path), dtype=np.int16)
+        cuts = quiet_cuts(pcm.astype(np.float32) / 32768.0, GIGAAM_MAX_S)
+        texts = []
+        with tempfile.TemporaryDirectory() as tmp:
+            for n, (a, b) in enumerate(zip(cuts, cuts[1:])):
+                chunk = f"{tmp}/{n}.wav"
+                with wave.open(chunk, "wb") as out:
+                    out.setnchannels(1)
+                    out.setsampwidth(2)
+                    out.setframerate(SAMPLE_RATE)
+                    out.writeframes(pcm[a:b].tobytes())
+                texts.append(gigaam_text(loaded.transcribe(chunk)))
+        return Transcript(" ".join(t for t in texts if t))
 
     return run
 
@@ -400,6 +450,16 @@ register(Engine("moonshine-base", "Moonshine base (ONNX, local)", "Useful Sensor
                 0.0, "local, Mac mini M4 Pro", languages=("en",)), moonshine)
 register(Engine("moonshine-tiny", "Moonshine tiny (ONNX, local)", "Useful Sensors", "local", "moonshine/tiny", False,
                 0.0, "local, Mac mini M4 Pro", languages=("en",)), moonshine)
+# Sber GigaAM v2, the two models of the 2026 bench (pip gigaam 0.1.0). Russian only.
+register(Engine("gigaam-v2-ctc", "GigaAM v2 CTC (Sber, local)", "Sber", "local", "v2_ctc", False, 0.0,
+                "local, Mac mini M4 Pro", languages=("ru",)), gigaam)
+register(Engine("gigaam-v2-rnnt", "GigaAM v2 RNN-T (Sber, local)", "Sber", "local", "v2_rnnt", False, 0.0,
+                "local, Mac mini M4 Pro", languages=("ru",)), gigaam)
+# GigaAM v4 (Nov 2026) is Russian + English; gigaam 1.0 needs torch >= 2.6, so it has its own venv.
+register(Engine("gigaam-v4-ctc", "GigaAM v4 CTC (Sber, local)", "Sber", "local", "v4_ctc", False, 0.0,
+                "local, Mac mini M4 Pro"), gigaam)
+register(Engine("gigaam-v4-rnnt", "GigaAM v4 RNN-T (Sber, local)", "Sber", "local", "v4_rnnt", False, 0.0,
+                "local, Mac mini M4 Pro"), gigaam)
 register(Engine("apple-speech", "Apple SpeechAnalyzer (macOS 26, local)", "Apple", "local", ".cache/apple-speech",
                 False, 0.0, "local, Mac mini M4 Pro"), apple_speech)
 

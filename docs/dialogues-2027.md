@@ -108,6 +108,8 @@ the cleaner choice; none of the available keys has that permission.
 | Mistral Voxtral Small 24B | via OpenRouter | prompted JSON | token-priced | openrouter.ai/models |
 | Whisper large-v3-turbo, local | `mlx-community/whisper-large-v3-turbo` | no | 0 | Mac mini M4 Pro |
 | Parakeet TDT 0.6B v3, local | `mlx-community/parakeet-tdt-0.6b-v3` | no | 0 | Mac mini M4 Pro |
+| GigaAM v2 CTC / RNN-T, local (Sber) | pip `gigaam` 0.1.0: `v2_ctc`, `v2_rnnt` | no | 0 | Mac mini M4 Pro, PyTorch CPU; Russian only |
+| GigaAM v4 CTC / RNN-T, local (Sber) | GigaAM 1.0 @ `323ca698` (GitHub): `v4_ctc`, `v4_rnnt`, `e2e` head | no | 0 | Mac mini M4 Pro, PyTorch CPU; Russian + English |
 
 ### Small on-device models (added 04.12.2026)
 
@@ -144,6 +146,26 @@ Moonshine downloads into `HF_HUB_CACHE=.cache/hf`.
   (`messages.transcribeAudio`) and the text arrives later as `updateTranscribedAudio`
   (core.telegram.org/api/transcribe). Not benchmarked.
 
+### GigaAM (added 07.12.2026)
+
+Sber's GigaAM was in the 2026 edition (v2 CTC and RNN-T) and was missing here at first. Both v2
+models (pip `gigaam` 0.1.0, torch 2.5.1, Russian only) and the current v4 (GigaAM 1.0 from GitHub at
+`323ca6982c22`, torch 2.15, Russian + English, Nov 2026) run on the Mac mini CPU. `transcribe` takes
+at most ~25 s and its long-form path needs a VAD the other engines don't get, so long files go in
+the same 20 s pause-cut chunks as Moonshine (`quiet_cuts`). v4 returns two heads; the `e2e` head
+(punctuated, what a user sees) is scored, with the same normalisation as everything else.
+
+| Engine id | Weights | Peak memory, 2-min clip | Real RU | Real EN | Synthetic | Video | s / 10 s |
+|---|---|---|---|---|---|---|---|
+| `gigaam-v2-ctc` | 444 MB | 2.6 GB | 1.6% | — | 0.0% (RU) | — | 0.33 |
+| `gigaam-v2-rnnt` | 448 MB | 2.6 GB | 2.6% | — | 0.5% (RU) | — | 0.33 |
+| `gigaam-v4-ctc` | 472 MB | 2.1 GB | 1.6% | 2.9% | 2.1% | 6.8% | 0.22 |
+| `gigaam-v4-rnnt` | 486 MB | 2.2 GB | 2.4% | 3.2% | 2.8% | 8.4% | 0.24 |
+
+Peak memory is `/usr/bin/time -l` of one `bench/arm/py_engine.py` process on the Russian play clip
+(PyTorch on CPU, fp32). By weights GigaAM would fit the small class, by memory it does not, so the
+article lists it with the large local models.
+
 **Not run, and why** — so a reader does not mistake absence for a result:
 
 - **OpenAI `gpt-transcribe` / `gpt-4o-transcribe-diarize`** (the dedicated transcription
@@ -153,8 +175,8 @@ Moonshine downloads into `HF_HUB_CACHE=.cache/hf`.
 - **Mistral Voxtral transcription API** (`voxtral-mini-transcribe`) — the Mistral key is rejected
   (401). Voxtral Small runs through OpenRouter in chat mode.
 - **Google Chirp / Gemini API directly, Speechmatics** — no key. Gemini runs through OpenRouter.
-- **GigaAM, Canary, local diarization (pyannote)** — need the separate torch/NeMo environment;
-  left for the next run.
+- **Canary, local diarization (pyannote)** — need the separate torch/NeMo environment;
+  left for the next run. (GigaAM was in this list until 07.12.2026, now it has rows above.)
 
 ## Cost of this run
 
