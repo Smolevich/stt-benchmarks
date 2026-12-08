@@ -1,9 +1,13 @@
+import json
+import wave
+
 import pytest
 
 from bench.arm.score_run import (
     RunError,
     parse_gnu_time,
     parse_whisper_timings,
+    score_run_dir,
     summarize,
     transcript_text,
     word_errors,
@@ -81,3 +85,19 @@ def test_summary_reports_max_rss_next_to_median():
 
 def test_rss_is_kbytes_converted_to_mib():
     assert parse_gnu_time(GNU_TIME.replace("467968", "1048576"))["peak_rss_mib"] == 1024.0
+
+
+def test_python_engine_run_is_timed_from_its_own_timings_file(tmp_path):
+    wav = tmp_path / "clip.wav"
+    with wave.open(str(wav), "wb") as audio:
+        audio.setnchannels(1)
+        audio.setsampwidth(2)
+        audio.setframerate(16000)
+        audio.writeframes(b"\0\0" * 16000 * 10)
+    (tmp_path / "meta.json").write_text(json.dumps({
+        "model": "vosk-small", "clip": "en-clip", "language": "en", "repetition": 1, "threads": 4, "wav": str(wav)}))
+    (tmp_path / "time.txt").write_text(GNU_TIME)
+    (tmp_path / "timings.json").write_text(json.dumps({"load_s": 2.0, "recognize_s": 5.0}))
+    (tmp_path / "transcript.txt").write_text("hello world\n")
+    scored = score_run_dir(tmp_path, {"text": "hello world"})
+    assert (scored["load_s"], scored["rtf"], scored["wer_pct"]) == (2.0, 0.5, 0.0)
