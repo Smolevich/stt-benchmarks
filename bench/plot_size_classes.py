@@ -31,6 +31,7 @@ LARGE_LABELS = {
     "mlx-whisper-large-v3-turbo": "Whisper turbo (MLX)", "parakeet-tdt-0.6b-v3-mlx": "Parakeet v3",
     "deepgram-nova-3": "Deepgram Nova-3", "assemblyai-stt-3.7": "AssemblyAI 3.7",
     "groq-whisper-large-v3-turbo": "Whisper turbo (Groq)",
+    "cohere-transcribe-2": "Cohere 2", "cohere-transcribe-2-nano": "Cohere 2 nano",
 }
 LARGE_COLOR, SMALL_COLOR = "#2a78d6", "#8b5cf6"
 TEXT = {
@@ -69,6 +70,7 @@ OFFSETS = {
         "parakeet-tdt-0.6b-v3-mlx": (-10, 0, "right"), "mlx-whisper-large-v3-turbo": (0, 26, "center"),
         "elevenlabs-scribe-v3": (-10, -16, "right"), "elevenlabs-scribe-v2": (-10, -12, "right"),
         "gemini-4-hydrogen": (0, -22, "center"), "assemblyai-stt-3.7": (-10, 0, "right"),
+        "cohere-transcribe-2": (-10, -16, "right"), "cohere-transcribe-2-nano": (-10, -14, "right"),
     },
 }
 # The page shows the image about 700 px wide: these sizes keep labels near 11 px there.

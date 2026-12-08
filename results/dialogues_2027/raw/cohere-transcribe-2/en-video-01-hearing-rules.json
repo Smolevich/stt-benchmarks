@@ -1,0 +1,8 @@
+{
+ "engine": "cohere-transcribe-2",
+ "sample": "en-video-01-hearing-rules",
+ "elapsed_s": 1.676,
+ "text": "We need to define the highest risk uses of AI. Is there anything else? Um, and then, of course, uh, requiring things like impact assessments and transparency, requiring companies to show their work, um, protecting data that's used to train AI in the first place as well. Prof. Marcus, if you could be specific, this is your shot, man. Talk in plain English and tell me what, if any, rules we ought to implement. And please don't just use concepts. I'm looking for specificity. Number one, a safety review like we use with the FDA prior to widespread deployment. If you're going to, uh, introduce something to 100 million people, somebody has to have their eyeballs on it. There you go. Okay. That's a good one. I'm not sure I agree with it, but that's a good one. What else? You didn't ask for three that you would agree with.",
+ "diarized": false,
+ "words": []
+}

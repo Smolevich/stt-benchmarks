@@ -23,6 +23,18 @@ assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,synthetic,en,2,1.
 assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,synthetic,ru,2,1.08,1.21,1.08,5.58,2/2,1.337,0.15,True
 assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,video,all,2,4.94,2.82,5.33,12.38,2/2,1.148,0.15,True
 assemblyai-universal-2,AssemblyAI Universal-2,AssemblyAI,cloud,video,en,2,4.94,2.82,5.33,12.38,2/2,1.148,0.15,True
+cohere-transcribe-2,"Cohere Transcribe 2 (2B, local)",Cohere,local,real,all,2,1.02,0.72,,,,0.234,0.0,False
+cohere-transcribe-2,"Cohere Transcribe 2 (2B, local)",Cohere,local,real,en,2,1.02,0.72,,,,0.234,0.0,False
+cohere-transcribe-2,"Cohere Transcribe 2 (2B, local)",Cohere,local,synthetic,all,2,1.65,2.35,,,,0.492,0.0,False
+cohere-transcribe-2,"Cohere Transcribe 2 (2B, local)",Cohere,local,synthetic,en,2,1.65,2.35,,,,0.492,0.0,False
+cohere-transcribe-2,"Cohere Transcribe 2 (2B, local)",Cohere,local,video,all,2,1.52,1.6,,,,0.376,0.0,False
+cohere-transcribe-2,"Cohere Transcribe 2 (2B, local)",Cohere,local,video,en,2,1.52,1.6,,,,0.376,0.0,False
+cohere-transcribe-2-nano,"Cohere Transcribe 2 nano (450M, local)",Cohere,local,real,all,2,1.69,1.07,,,,0.11,0.0,False
+cohere-transcribe-2-nano,"Cohere Transcribe 2 nano (450M, local)",Cohere,local,real,en,2,1.69,1.07,,,,0.11,0.0,False
+cohere-transcribe-2-nano,"Cohere Transcribe 2 nano (450M, local)",Cohere,local,synthetic,all,2,2.06,2.76,,,,0.377,0.0,False
+cohere-transcribe-2-nano,"Cohere Transcribe 2 nano (450M, local)",Cohere,local,synthetic,en,2,2.06,2.76,,,,0.377,0.0,False
+cohere-transcribe-2-nano,"Cohere Transcribe 2 nano (450M, local)",Cohere,local,video,all,2,2.28,2.06,,,,0.186,0.0,False
+cohere-transcribe-2-nano,"Cohere Transcribe 2 nano (450M, local)",Cohere,local,video,en,2,2.28,2.06,,,,0.186,0.0,False
 deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,real,all,4,5.08,2.77,12.37,17.7,2/4,0.16,0.26,True
 deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,real,en,2,3.73,2.34,10.0,13.64,1/2,0.16,0.26,True
 deepgram-nova-2,Deepgram Nova-2,Deepgram,cloud,real,ru,2,6.69,3.18,15.21,21.64,1/2,0.161,0.26,True

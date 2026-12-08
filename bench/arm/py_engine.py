@@ -20,6 +20,8 @@ from bench import dialogue_engines as engines  # noqa: E402
 
 MOONSHINE = {"moonshine-tiny": "moonshine/tiny", "moonshine-base": "moonshine/base"}
 GIGAAM = {"gigaam-v2-ctc": "v2_ctc", "gigaam-v2-rnnt": "v2_rnnt", "gigaam-v4-ctc": "v4_ctc", "gigaam-v4-rnnt": "v4_rnnt"}
+COHERE = {"cohere-transcribe-2": "CohereLabs/cohere-transcribe-2.0",
+          "cohere-transcribe-2-nano": "CohereLabs/cohere-transcribe-2.0-nano"}
 
 
 def load(engine: str, language: str):
@@ -29,6 +31,9 @@ def load(engine: str, language: str):
         return lambda path: run(path, language).text
     if engine in GIGAAM:
         run = engines.gigaam(GIGAAM[engine])
+        return lambda path: run(path, language).text
+    if engine in COHERE:
+        run = engines.cohere_transcribe(COHERE[engine])
         return lambda path: run(path, language).text
     if engine == "vosk-small":
         from vosk import Model, SetLogLevel

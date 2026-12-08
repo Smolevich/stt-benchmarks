@@ -25,7 +25,8 @@ LABEL_OFFSET = {
     "assemblyai-universal-2": (0, 9, "center"), "assemblyai-stt-3.7": (4, 8, "left"),
     "mlx-whisper-large-v3-turbo": (-8, -14, "right"), "gpt-audio-mini": (4, -16, "left"),
     "gemini-3.8-flash": (0, -15, "center"), "gemini-4-carbon": (6, 6, "left"),
-    "fish-audio-asr": (-6, 8, "right"), "parakeet-tdt-0.6b-v3-mlx": (6, -12, "left"),
+    "fish-audio-asr": (-6, 8, "right"), "cohere-transcribe-2": (0, -24, "left"),
+    "cohere-transcribe-2-nano": (-4, -14, "center"), "parakeet-tdt-0.6b-v3-mlx": (6, -12, "left"),
 }
 KIND_LABEL = {"cloud": "Cloud STT API", "llm": "Multimodal LLM, prompted", "local": "Local (Mac mini M4 Pro)"}
 
