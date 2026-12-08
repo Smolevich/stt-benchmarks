@@ -166,6 +166,35 @@ Peak memory is `/usr/bin/time -l` of one `bench/arm/py_engine.py` process on the
 (PyTorch on CPU, fp32). By weights GigaAM would fit the small class, by memory it does not, so the
 article lists it with the large local models.
 
+### Cohere Transcribe 2 (added 08.12.2026)
+
+Released 07.12.2026 with open weights under Apache 2.0: `CohereLabs/cohere-transcribe-2.0` (2B) and
+`CohereLabs/cohere-transcribe-2.0-nano` (450M), FastConformer encoder + Transformer decoder.
+14 languages (ar, de, el, en, es, fr, it, ja, ko, nl, pl, pt, vi, zh) — **no Russian**, so only the
+English clips are run, like Moonshine. No diarization (the card says so), so no cpWER/DER. Word
+timestamps exist, but the bench scores them only through DER, which needs speakers.
+
+Runtime: transformers from git (`c11c14b5dd7e`, the model is not in a release yet), torch 2.15,
+`AutoModelForSpeechSeq2Seq` in bf16 on the Mac mini GPU (MPS), greedy decoding, `language="en"`.
+Whole files go in: the processor itself splits audio over 35 s at quiet points. Separate venv
+`.venv-cohere` (Python 3.12), weights in `HF_HUB_CACHE=.cache/hf`. One run per clip; the first clip
+of each engine includes MPS warm-up.
+
+| Engine id | Weights (bf16) | Peak memory, 2-min clip | Real EN | Synthetic EN | Video | s / 10 s (real) |
+|---|---|---|---|---|---|---|
+| `cohere-transcribe-2` | 4.3 GB | 5.9 GB | 1.0% | 1.6% | 1.5% | 0.23 |
+| `cohere-transcribe-2-nano` | 912 MB | 2.5 GB | 1.7% | 2.1% | 2.3% | 0.11 |
+
+Peak memory is the "peak memory footprint" of `/usr/bin/time -l` around one `bench/arm/py_engine.py`
+process on `en-real-01-proposal-opening` (128 s); it counts the MPS buffers, which the resident set
+(0.8 GB for both) does not. By memory both are in the large local class.
+
+```bash
+uv venv --python 3.12 .venv-cohere
+uv pip install --python .venv-cohere/bin/python "transformers[torch,audio] @ git+https://github.com/huggingface/transformers" httpx numpy pyannote.metrics psutil librosa
+HF_HUB_CACHE=.cache/hf .venv-cohere/bin/python bench/dialogue_bench.py run --engines cohere-transcribe-2-nano,cohere-transcribe-2
+```
+
 **Not run, and why** — so a reader does not mistake absence for a result:
 
 - **OpenAI `gpt-transcribe` / `gpt-4o-transcribe-diarize`** (the dedicated transcription

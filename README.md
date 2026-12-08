@@ -1,6 +1,6 @@
 # STT Benchmarks — RU + EN, voice memos and dialogues
 
-## 2027 edition: 21 engines on two-speaker dialogues, WER + diarization (Dec 2026)
+## 2027 edition: 23 engines on two-speaker dialogues, WER + diarization (Dec 2026)
 
 New set, new question: not only *what* was said, but *who* said it. 10 dialogue clips (13 min):
 4 synthetic two-voice dialogues rendered with ElevenLabs TTS (TTS model `eleven_v4`; exact text and speaker timeline),
@@ -14,7 +14,7 @@ separate group. Methodology, sources, licences and what was *not* run:
 ### TL;DR (2027)
 
 - **On clean read dialogue, engines differ little on words and a lot on speakers.** On this small
-  set 15 of 21 engines land within 1.5–2.9% WER on real read speech, while cpWER (who said what)
+  set 16 of 23 engines land within 1.5–2.9% WER on real read speech, while cpWER (who said what)
   ranges from 1.5% to 39% and DER (who spoke when) from 3.8% to 86%.
 - **ElevenLabs Scribe v2 and v3 lead on both axes**: 1.5–1.6% WER and cpWER, ~3.9% DER on real
   speech, speaker count right on every clip. v3 is not measurably better than v2 here
@@ -40,15 +40,21 @@ separate group. Methodology, sources, licences and what was *not* run:
   clips; GigaAM v4 CTC (Nov 2026, Russian + English) also 1.6% on Russian, 2.9% on the English play
   and 6.8% on the Senate video. 0.2–0.3 s per 10 s on the Mac mini CPU, 2.0–2.6 GB peak memory
   (PyTorch). No diarization.
+- **Cohere Transcribe 2 (open weights, Apache 2.0, 07.12.2026) is the best local English model here,
+  but has no Russian.** The 2B model got 1.0% WER on the English play (only AssemblyAI STT-3.7 is
+  lower, 0.7%) and 1.5% on the Senate video; the 450M nano 1.7% and 2.3%. 0.23 / 0.11 s per 10 s on
+  the Mac mini GPU (MPS, bf16), 5.9 / 2.5 GB peak memory. No diarization.
 - **Groq's hosted Whisper dropped whole passages on Russian** (17.6–18.3% WER on real RU), while
   the *same weights* run locally via MLX gave 3.4%. Fastest engine in the set (0.06 s per 10 s),
   but check long Russian audio for silent gaps.
 
 | Engine | WER real RU | WER real EN | WER synthetic | cpWER real | DER real | Speakers right (real) | WER video | cpWER video | DER video | s / 10 s audio | $ / hour |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| Cohere Transcribe 2, 2B (local) ² | — | 1.0% | 1.6% | — | — | — | 1.5% | — | — | 0.23 | 0 |
 | ElevenLabs Scribe v2 | 1.6% | 1.4% | 0.0% ⚠ | 1.5% | 3.9% | 4/4 | 4.2% | 4.2% | 5.6% | 0.36 | 0.2 |
 | ElevenLabs Scribe v3 | 1.0% | 2.0% | 1.4% ⚠ | 1.6% | 3.8% | 4/4 | 1.9% | 1.9% | 5.6% | 0.58 | 0.2 |
 | GigaAM v2 CTC (Sber, local) ¹ | 1.6% | — | 0.0% | — | — | — | — | — | — | 0.33 | 0 |
+| Cohere Transcribe 2 nano, 450M (local) ² | — | 1.7% | 2.1% | — | — | — | 2.3% | — | — | 0.11 | 0 |
 | Gemini 4 Hydrogen (prompted) | 1.6% | 1.9% | 0.9% | 1.8% | 68.2% | 4/4 | 1.9% | 1.9% | 55.1% | 1.84 | tokens |
 | ElevenLabs Scribe v1 (deprecated) | 1.6% | 2.4% | 0.5% ⚠ | 2.0% | 4.0% | 4/4 | 1.9% | 1.9% | 5.6% | 0.44 | 0.2 |
 | Gemini 3.8 Flash (prompted) | 2.8% | 1.7% | 0.9% | 2.2% | 79.5% | 4/4 | 3.0% | 2.3% | 37.5% | 1.22 | tokens |
@@ -73,6 +79,8 @@ real-EN WER moved by 0.1–0.3 points for engines that write them out). ⚠ = El
 "—" = the engine has no diarization (or, for GigaAM v2, no English model). ¹ Russian only: its "synthetic" is the two Russian clips.
 GigaAM (added 07.12.2026) runs on the Mac mini CPU in PyTorch, 20 s pause-cut chunks; v2 is pip `gigaam` 0.1.0 (the
 2026 edition's models), v4 is GigaAM 1.0 from GitHub (`323ca698`), e2e head. Full numbers: `results/dialogues_2027/summary.csv`,
+² English only (14 languages, no Russian): "synthetic" is the two English clips, and the row sits by its English WER.
+Cohere Transcribe 2 (added 08.12.2026) runs in transformers (git `c11c14b5`) on MPS in bf16; see docs/dialogues-2027.md.
 per clip: `per_clip.csv`, raw transcripts with word timings: `results/dialogues_2027/raw/`.
 
 ![WER on dialogues](plots/dialogues_wer.png)

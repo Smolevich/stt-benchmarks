@@ -383,6 +383,29 @@ def gigaam(model: str) -> Callable[[str, str], Transcript]:
     return run
 
 
+def cohere_transcribe(model: str) -> Callable[[str, str], Transcript]:
+    """Cohere Transcribe 2 (open weights, transformers >= main of Dec 2026). The processor splits
+    audio over 35 s at quiet points itself and decode rejoins the chunks via audio_chunk_index.
+    Weights download into HF_HUB_CACHE (set it to .cache/hf like Moonshine)."""
+    import numpy as np
+    import torch
+    from transformers import AutoModelForSpeechSeq2Seq, AutoProcessor
+
+    device = "mps" if torch.backends.mps.is_available() else "cpu"
+    processor = AutoProcessor.from_pretrained(model)
+    loaded = AutoModelForSpeechSeq2Seq.from_pretrained(model, dtype=torch.bfloat16).to(device)
+
+    def run(path: str, language: str) -> Transcript:
+        audio = np.frombuffer(pcm16k(path), dtype=np.int16).astype(np.float32) / 32768.0
+        inputs = processor.apply_transcription_request(audio, language=language).to(device, dtype=loaded.dtype)
+        with torch.inference_mode():
+            outputs = loaded.generate(**inputs)
+        text = processor.decode(outputs, skip_special_tokens=True, audio_chunk_index=inputs["audio_chunk_index"])[0]
+        return Transcript(str(text).strip())
+
+    return run
+
+
 def apple_speech(binary: str) -> Callable[[str, str], Transcript]:
     locales = {"ru": "ru-RU", "en": "en-US"}
 
@@ -460,6 +483,13 @@ register(Engine("gigaam-v4-ctc", "GigaAM v4 CTC (Sber, local)", "Sber", "local",
                 "local, Mac mini M4 Pro"), gigaam)
 register(Engine("gigaam-v4-rnnt", "GigaAM v4 RNN-T (Sber, local)", "Sber", "local", "v4_rnnt", False, 0.0,
                 "local, Mac mini M4 Pro"), gigaam)
+# Cohere Transcribe 2 (07.12.2026, Apache 2.0): 14 languages, no Russian; no diarization.
+register(Engine("cohere-transcribe-2", "Cohere Transcribe 2 (2B, local)", "Cohere", "local",
+                "CohereLabs/cohere-transcribe-2.0", False, 0.0, "local, Mac mini M4 Pro", languages=("en",)),
+         cohere_transcribe)
+register(Engine("cohere-transcribe-2-nano", "Cohere Transcribe 2 nano (450M, local)", "Cohere", "local",
+                "CohereLabs/cohere-transcribe-2.0-nano", False, 0.0, "local, Mac mini M4 Pro", languages=("en",)),
+         cohere_transcribe)
 register(Engine("apple-speech", "Apple SpeechAnalyzer (macOS 26, local)", "Apple", "local", ".cache/apple-speech",
                 False, 0.0, "local, Mac mini M4 Pro"), apple_speech)
 
