@@ -483,10 +483,8 @@ def build_runner(spec: ModelSpec) -> Callable[[str, str], str]:
         def transcribe(path: str, language: str) -> str:
             audio_bytes = to_ogg_opus(path)
             headers = {"Authorization": f"Api-Key {os.environ['YANDEX_API_KEY']}"}
-            lang = YANDEX_LANG.get(language, "auto")
-            duration_s = audio_duration_s(Path(path)) or 0.0
-            # Sync v1 rejects audio over 30 s; longer clips go through async v3 with inline content.
-            if duration_s <= YANDEX_SYNC_MAX_S:
+            lang = yandex_language(language)
+            if yandex_route(audio_duration_s(Path(path))) == "sync":
                 return yandex_recognize_sync(httpx, spec.model, lang, audio_bytes, headers)
             return yandex_recognize_async(httpx, spec.model, lang, audio_bytes, headers)
 
@@ -628,12 +626,51 @@ def yandex_recognize_sync(httpx: Any, model: str, lang: str, audio: bytes, heade
     return str(response.json().get("result", "")).strip()
 
 
+def yandex_language(language: str) -> str:
+    # The v3 whitelist takes concrete codes only; "auto" there would silently change what is measured.
+    if language not in YANDEX_LANG:
+        raise ValueError(f"Yandex SpeechKit runner does not support language {language!r}")
+    return YANDEX_LANG[language]
+
+
+def yandex_route(duration_s: float | None) -> str:
+    # Sync v1 caps audio at 30 s; unknown length goes async so a long clip never hits the sync limit.
+    if duration_s is not None and duration_s <= YANDEX_SYNC_MAX_S:
+        return "sync"
+    return "async"
+
+
+def yandex_transcript(lines: list[str]) -> str:
+    """Join final utterances in order, each replaced by its normalized refinement when one arrived."""
+    finals: dict[int, str] = {}
+    refinements: dict[int, str] = {}
+    for line in lines:
+        if not line.strip():
+            continue
+        chunk = json.loads(line).get("result", {})
+        if "final" in chunk:
+            index = int(chunk.get("audioCursors", {}).get("finalIndex", len(finals)))
+            finals[index] = first_alternative(chunk["final"])
+        elif "finalRefinement" in chunk:
+            refinement = chunk["finalRefinement"]
+            index = int(refinement.get("finalIndex", -1))
+            refinements[index] = first_alternative(refinement.get("normalizedText", {}))
+    texts = [refinements.get(index, finals[index]) for index in sorted(finals)]
+    return " ".join(text for text in texts if text)
+
+
+def first_alternative(block: dict[str, Any]) -> str:
+    alternatives = block.get("alternatives", [])
+    return str(alternatives[0].get("text", "")).strip() if alternatives else ""
+
+
 def yandex_recognize_async(httpx: Any, model: str, lang: str, audio: bytes, headers: dict[str, str]) -> str:
     body = {
         "content": base64.b64encode(audio).decode("ascii"),
         "recognitionModel": {
             "model": model,
             "audioFormat": {"containerAudio": {"containerAudioType": "OGG_OPUS"}},
+            "textNormalization": {"textNormalization": "TEXT_NORMALIZATION_ENABLED"},
             "languageRestriction": {"restrictionType": "WHITELIST", "languageCode": [lang]},
         },
     }
@@ -644,20 +681,18 @@ def yandex_recognize_async(httpx: Any, model: str, lang: str, audio: bytes, head
     while True:
         operation = httpx.get(f"{YANDEX_OPERATION_URL}/{operation_id}", headers=headers, timeout=60)
         operation.raise_for_status()
-        if operation.json().get("done"):
+        state = operation.json()
+        if state.get("done"):
             break
         if time.monotonic() > deadline:
             raise TimeoutError(f"SpeechKit operation {operation_id} not done in 600 s")
         time.sleep(0.5)
+    if state.get("error"):
+        raise RuntimeError(f"SpeechKit operation {operation_id} failed: {state['error']}")
     result = httpx.get(YANDEX_RESULT_URL, params={"operationId": operation_id}, headers=headers, timeout=120)
     result.raise_for_status()
-    texts = []
-    for line in result.text.splitlines():
-        chunk = json.loads(line).get("result", {})
-        alternatives = chunk.get("finalRefinement", {}).get("normalizedText", {}).get("alternatives", [])
-        if alternatives:
-            texts.append(str(alternatives[0].get("text", "")).strip())
-    return " ".join(text for text in texts if text)
+    # An empty string here is a valid "no speech" result, not a failure.
+    return yandex_transcript(result.text.splitlines())
 
 
 def normalize_path(path: str, base_dir: Path) -> Path:
