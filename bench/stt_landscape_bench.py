@@ -19,6 +19,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+import base64
 import csv
 import gc
 import json
@@ -27,6 +28,7 @@ import os
 import statistics
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 from dataclasses import dataclass
@@ -47,6 +49,12 @@ GROQ_URL = "https://api.groq.com/openai/v1/audio/transcriptions"
 ELEVENLABS_URL = "https://api.elevenlabs.io/v1/speech-to-text"
 FISH_AUDIO_URL = "https://api.fish.audio/v1/asr"
 DEEPGRAM_URL = "https://api.deepgram.com/v1/listen"
+YANDEX_SYNC_URL = "https://stt.api.cloud.yandex.net/speech/v1/stt:recognize"
+YANDEX_ASYNC_URL = "https://stt.api.cloud.yandex.net/stt/v3/recognizeFileAsync"
+YANDEX_OPERATION_URL = "https://operation.api.cloud.yandex.net/operations"
+YANDEX_RESULT_URL = "https://stt.api.cloud.yandex.net/stt/v3/getRecognition"
+YANDEX_SYNC_MAX_S = 29.5
+YANDEX_LANG = {"ru": "ru-RU", "en": "en-US"}
 SAMPLE_METADATA_FIELDS = [
     "base_id",
     "audio_set_id",
@@ -181,6 +189,24 @@ MODEL_REGISTRY: dict[str, ModelSpec] = {
         languages="36",
         requires_env="DEEPGRAM_API_KEY",
         notes="Deepgram Nova-2 — previous generation, kept as a same-vendor comparison point.",
+    ),
+    "yandex-general": ModelSpec(
+        id="yandex-general",
+        runner="yandex",
+        model="general",
+        arch="AR",
+        languages="16",
+        requires_env="YANDEX_API_KEY",
+        notes="Yandex SpeechKit `general`, audio re-encoded to OggOpus; sync v1, async v3 above 30 s.",
+    ),
+    "yandex-general-rc": ModelSpec(
+        id="yandex-general-rc",
+        runner="yandex",
+        model="general:rc",
+        arch="AR",
+        languages="16",
+        requires_env="YANDEX_API_KEY",
+        notes="Yandex SpeechKit `general:rc` (release candidate) — same pipeline as yandex-general.",
     ),
     "nemo-parakeet-tdt-0.6b-v2": ModelSpec(
         id="nemo-parakeet-tdt-0.6b-v2",
@@ -451,6 +477,19 @@ def build_runner(spec: ModelSpec) -> Callable[[str, str], str]:
 
         return transcribe
 
+    if spec.runner == "yandex":
+        import httpx
+
+        def transcribe(path: str, language: str) -> str:
+            audio_bytes = to_ogg_opus(path)
+            headers = {"Authorization": f"Api-Key {os.environ['YANDEX_API_KEY']}"}
+            lang = yandex_language(language)
+            if yandex_route(audio_duration_s(Path(path))) == "sync":
+                return yandex_recognize_sync(httpx, spec.model, lang, audio_bytes, headers)
+            return yandex_recognize_async(httpx, spec.model, lang, audio_bytes, headers)
+
+        return transcribe
+
     if spec.runner == "nemo":
         try:
             import nemo.collections.asr as nemo_asr
@@ -561,6 +600,99 @@ def build_runner(spec: ModelSpec) -> Callable[[str, str], str]:
         return transcribe
 
     raise RuntimeError(f"Unknown runner: {spec.runner}")
+
+
+def to_ogg_opus(path: str) -> bytes:
+    """Re-encode any input to mono 48 kHz OggOpus — the container SpeechKit accepts natively."""
+    with tempfile.TemporaryDirectory() as tmp_dir:
+        out_path = Path(tmp_dir) / "audio.ogg"
+        subprocess.run(
+            ["ffmpeg", "-v", "error", "-y", "-i", path, "-ac", "1", "-ar", "48000",
+             "-c:a", "libopus", "-b:a", "64k", str(out_path)],
+            check=True,
+        )
+        return out_path.read_bytes()
+
+
+def yandex_recognize_sync(httpx: Any, model: str, lang: str, audio: bytes, headers: dict[str, str]) -> str:
+    response = httpx.post(
+        YANDEX_SYNC_URL,
+        params={"lang": lang, "topic": model, "format": "oggopus"},
+        headers=headers,
+        content=audio,
+        timeout=120,
+    )
+    response.raise_for_status()
+    return str(response.json().get("result", "")).strip()
+
+
+def yandex_language(language: str) -> str:
+    # The v3 whitelist takes concrete codes only; "auto" there would silently change what is measured.
+    if language not in YANDEX_LANG:
+        raise ValueError(f"Yandex SpeechKit runner does not support language {language!r}")
+    return YANDEX_LANG[language]
+
+
+def yandex_route(duration_s: float | None) -> str:
+    # Sync v1 caps audio at 30 s; unknown length goes async so a long clip never hits the sync limit.
+    if duration_s is not None and duration_s <= YANDEX_SYNC_MAX_S:
+        return "sync"
+    return "async"
+
+
+def yandex_transcript(lines: list[str]) -> str:
+    """Join final utterances in order, each replaced by its normalized refinement when one arrived."""
+    finals: dict[int, str] = {}
+    refinements: dict[int, str] = {}
+    for line in lines:
+        if not line.strip():
+            continue
+        chunk = json.loads(line).get("result", {})
+        if "final" in chunk:
+            index = int(chunk.get("audioCursors", {}).get("finalIndex", len(finals)))
+            finals[index] = first_alternative(chunk["final"])
+        elif "finalRefinement" in chunk:
+            refinement = chunk["finalRefinement"]
+            index = int(refinement.get("finalIndex", -1))
+            refinements[index] = first_alternative(refinement.get("normalizedText", {}))
+    texts = [refinements.get(index, finals[index]) for index in sorted(finals)]
+    return " ".join(text for text in texts if text)
+
+
+def first_alternative(block: dict[str, Any]) -> str:
+    alternatives = block.get("alternatives", [])
+    return str(alternatives[0].get("text", "")).strip() if alternatives else ""
+
+
+def yandex_recognize_async(httpx: Any, model: str, lang: str, audio: bytes, headers: dict[str, str]) -> str:
+    body = {
+        "content": base64.b64encode(audio).decode("ascii"),
+        "recognitionModel": {
+            "model": model,
+            "audioFormat": {"containerAudio": {"containerAudioType": "OGG_OPUS"}},
+            "textNormalization": {"textNormalization": "TEXT_NORMALIZATION_ENABLED"},
+            "languageRestriction": {"restrictionType": "WHITELIST", "languageCode": [lang]},
+        },
+    }
+    response = httpx.post(YANDEX_ASYNC_URL, headers=headers, json=body, timeout=120)
+    response.raise_for_status()
+    operation_id = response.json()["id"]
+    deadline = time.monotonic() + 600
+    while True:
+        operation = httpx.get(f"{YANDEX_OPERATION_URL}/{operation_id}", headers=headers, timeout=60)
+        operation.raise_for_status()
+        state = operation.json()
+        if state.get("done"):
+            break
+        if time.monotonic() > deadline:
+            raise TimeoutError(f"SpeechKit operation {operation_id} not done in 600 s")
+        time.sleep(0.5)
+    if state.get("error"):
+        raise RuntimeError(f"SpeechKit operation {operation_id} failed: {state['error']}")
+    result = httpx.get(YANDEX_RESULT_URL, params={"operationId": operation_id}, headers=headers, timeout=120)
+    result.raise_for_status()
+    # An empty string here is a valid "no speech" result, not a failure.
+    return yandex_transcript(result.text.splitlines())
 
 
 def normalize_path(path: str, base_dir: Path) -> Path:
@@ -691,7 +823,7 @@ def benchmark_model(
     transcribe = runner_cache.get(spec)
     run_rows: list[dict[str, Any]] = []
     errors: list[dict[str, str]] = []
-    is_cloud = spec.runner in {"groq", "elevenlabs", "fish_audio", "deepgram"}
+    is_cloud = spec.runner in {"groq", "elevenlabs", "fish_audio", "deepgram", "yandex"}
     pause = cloud_sleep_s if is_cloud else 0.0
 
     for sample in samples:
@@ -873,7 +1005,7 @@ def parse_args() -> argparse.Namespace:
         "--cloud-sleep-s",
         type=float,
         default=0.0,
-        help="Sleep N seconds before each cloud (groq/elevenlabs/fish/deepgram) request to dodge rate limits.",
+        help="Sleep N seconds before each cloud (groq/elevenlabs/fish/deepgram/yandex) request to dodge rate limits.",
     )
     return parser.parse_args()
 

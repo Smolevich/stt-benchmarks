@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Reproducible STT benchmark harness for the "STT landscape" article. Compares local (MLX / NeMo / transformers / parakeet-mlx / GigaAM / funasr) and cloud (Groq, ElevenLabs, Fish Audio, Deepgram) speech-to-text models on RU + EN samples. Outputs WER/CER, latency-per-10s-audio, and peak RSS.
+Reproducible STT benchmark harness for the "STT landscape" article. Compares local (MLX / NeMo / transformers / parakeet-mlx / GigaAM / funasr) and cloud (Groq, ElevenLabs, Fish Audio, Deepgram, Yandex SpeechKit) speech-to-text models on RU + EN samples. Outputs WER/CER, latency-per-10s-audio, and peak RSS.
 
 [README.md](README.md) is the user-facing entry point — TL;DR, result tables, reproduction steps, methodology, limitations. Read it first; this file is the orientation map for working *on* the repo.
 

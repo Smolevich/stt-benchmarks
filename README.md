@@ -333,6 +333,12 @@ DEEPGRAM_API_KEY=... python bench/stt_landscape_bench.py \
   --models deepgram-nova-3,deepgram-nova-3-multi,deepgram-nova-2 \
   --cloud-sleep-s 0.5 --warmup 1 --runs 3
 
+# Yandex SpeechKit — service-account API key with scope yc.ai.speechkitStt.execute
+YANDEX_API_KEY=... python bench/stt_landscape_bench.py \
+  --samples samples/manifest.json \
+  --models yandex-general,yandex-general-rc \
+  --cloud-sleep-s 0.5 --warmup 1 --runs 3
+
 # NAR models (use venv with torch 2.5)
 .venv-nar/bin/python bench/stt_landscape_bench.py \
   --samples samples/manifest.json \
@@ -377,6 +383,7 @@ cp results/consolidated_summary_$TS.csv  results/synthetic_summary.csv
 - **No number-word normalization.** Whisper-family models normalize "двадцать" → "20", but our reference text keeps "двадцати". On digit-heavy samples this inflates WER artificially by 5-15 points. We mitigated by reporting "WER clean" without those samples; for "WER full" see `results/consolidated.json`. Deepgram writes numbers as digits too — on Russian it does so regardless of `smart_format`, so the flag is not the cause and turning it off does not help.
 - **Deepgram runs with `smart_format=true`, which costs it ~3 points on English.** This is a deliberate choice (it is the vendor's production default), not a neutral one, and unlike the digit artifact above it is *not* absorbed by the clean subset — see finding #8. Numbers for the flag turned off are quoted there; they are not in `results/consolidated.json`, which only holds the `smart_format=on` sweep.
 - **Cloud rate limits and prices differ per provider.** The bench sleeps `--cloud-sleep-s` before each cloud request; 4 s is needed for the Groq free tier, 0.5 s is plenty for Deepgram (50 concurrent REST requests) and Fish Audio.
+- **Yandex SpeechKit gets re-encoded OggOpus, not the original file.** The runner transcodes every clip with ffmpeg to mono 48 kHz OggOpus at 64 kbit/s (the container SpeechKit's REST API takes natively) before upload, and the transcode is inside the timed region. Clips of at most 29.5 s (ffprobe duration) go through sync REST v1, whose hard limit is 30 s / 1 MB; longer clips, and clips whose duration ffprobe cannot read, go through async v3 with inline content (no Object Storage bucket) and explicit text normalization, which adds polling time — do not compare that clip's latency with the sync ones. Only `ru` and `en` are accepted; other languages fail the sample instead of falling back to auto-detect. The committed runs were made with the first runner version (head `1d73d70`), whose v3 parser kept only `finalRefinement` events; this affects only the one async clip (`ru-02-noise`, 32.9 s, 6 runs), raw v3 responses were not saved, and it was not re-run. The 8 kHz set describes the source recordings: SpeechKit still receives 48 kHz Opus, so it is not a native 8 kHz input test. Russian only — EN and the dialogue sets were not run. Raw runs are in `results/yandex_*.json` (not merged into `consolidated.json`). `general:rc` returned the same transcript as `general` on 164 of 166 paired runs in December 2026, so the two rows are effectively one model.
 - **T-one is out-of-domain on wideband audio.** T-one is a streaming CTC model explicitly trained for telephony (8 kHz narrowband). Our pipeline feeds it 48 kHz `.m4a` files (which its internal `miniaudio` decoder downsamples to 8 kHz, or fails to decode entirely depending on format). It produces poor WER on this benchmark because the clean iPhone audio is completely out of its training distribution. This is a deliberate inclusion to show domain mismatch, not a model bug.
 - **RAM measurement is unreliable for mlx-whisper.** mlx uses memory-mapped weights; our peak RSS sampler only sees anonymous pages. Real per-model RAM is likely 1.5-2× higher than reported.
 - **NAR models other than Parakeet run on PyTorch CPU without MPS.** GigaAM, Moonshine, Sense Voice — none have an MLX-native port we used here. Their latency numbers reflect "unaccelerated PyTorch on M4 Pro", not "best achievable Apple Silicon latency".
