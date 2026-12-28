@@ -24,6 +24,7 @@ SMALL = {
     "whispercpp-tiny": "Whisper tiny", "whispercpp-base": "Whisper base", "whispercpp-small": "Whisper small",
     "whispercpp-large-v3-turbo-q5": "Whisper turbo q5", "moonshine-tiny": "Moonshine tiny",
     "moonshine-base": "Moonshine base", "vosk-small": "Vosk small", "apple-speech": "Apple",
+    "tinyasr-en-ru-uk": "TinyASR *",
 }
 # Large engines worth naming on the chart; the rest stay unlabelled dots.
 LARGE_LABELS = {
@@ -41,6 +42,7 @@ TEXT = {
         "legend": ("большие: облако или тяжёлые веса", "маленькие: телефон, колонка"),
         "title": "Скорость и точность по классам, лучше — внизу слева.\n"
                  "Локальные — на Mac mini M4 Pro, облачные — на своих серверах",
+        "note": "* TinyASR измерен позже остальных (27.12.2026), на машине шли другие задачи.",
     },
     "en": {
         "panels": ("Play, Russian", "Play, English"), "sec": "s", "x": "seconds per 10 s of audio",
@@ -48,6 +50,7 @@ TEXT = {
         "legend": ("large: cloud or heavy weights", "small: phone, speaker"),
         "title": "Speed and accuracy by class, bottom-left is best.\n"
                  "Local models on a Mac mini M4 Pro, cloud models on their own servers",
+        "note": "* TinyASR was timed later than the rest (27.12.2026), with other jobs running.",
     },
 }
 # Hand-placed label offsets (points, horizontal alignment) per panel: automatic placement left
@@ -60,7 +63,7 @@ OFFSETS = {
         "parakeet-tdt-0.6b-v3-mlx": (10, -2, "left"), "assemblyai-stt-3.7": (10, 0, "left"),
         "deepgram-nova-3": (8, 8, "left"), "mlx-whisper-large-v3-turbo": (-10, -16, "right"),
         "elevenlabs-scribe-v2": (-8, -20, "right"), "elevenlabs-scribe-v3": (10, -14, "left"),
-        "gemini-4-hydrogen": (-6, 16, "right"),
+        "gemini-4-hydrogen": (-6, 16, "right"), "tinyasr-en-ru-uk": (-10, 0, "right"),
     },
     "en": {
         "whispercpp-tiny": (0, 12, "center"), "whispercpp-base": (10, 6, "left"), "moonshine-tiny": (10, -12, "left"),
@@ -71,6 +74,7 @@ OFFSETS = {
         "elevenlabs-scribe-v3": (-10, -16, "right"), "elevenlabs-scribe-v2": (-10, -12, "right"),
         "gemini-4-hydrogen": (0, -22, "center"), "assemblyai-stt-3.7": (-10, 0, "right"),
         "cohere-transcribe-2": (-10, -16, "right"), "cohere-transcribe-2-nano": (-10, -14, "right"),
+        "tinyasr-en-ru-uk": (10, 13, "left"),
     },
 }
 # The page shows the image about 700 px wide: these sizes keep labels near 11 px there.
@@ -117,9 +121,10 @@ def main() -> None:
     handles = [plt.Line2D([], [], marker="o", linestyle="", color=LARGE_COLOR, markersize=10),
                plt.Line2D([], [], marker="^", linestyle="", color=SMALL_COLOR, markersize=11)]
     fig.legend(handles, list(text["legend"]), loc="lower center", ncol=2, frameon=False, fontsize=AXIS_PT,
-               labelcolor=INK_2)
+               labelcolor=INK_2, bbox_to_anchor=(0.5, 0.025))
     fig.suptitle(text["title"], x=0.01, ha="left", fontsize=TITLE_PT, color=INK)
-    fig.tight_layout(rect=(0, 0.06, 1, 0.93))
+    fig.text(0.01, 0.008, text["note"], fontsize=TICK_PT - 1, color=INK_2)
+    fig.tight_layout(rect=(0, 0.075, 1, 0.93))
     fig.savefig(args.out, dpi=DPI, facecolor=SURFACE)
     print(f"wrote {args.out}")
 

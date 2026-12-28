@@ -13,7 +13,9 @@ import mimetypes
 import os
 import re
 import subprocess
+import tempfile
 import time
+import wave
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable
@@ -28,6 +30,7 @@ FISH_AUDIO_URL = "https://api.fish.audio/v1/asr"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 # Weights of the small on-device models live here, outside the shared Hugging Face cache.
 MODELS_DIR = Path(".cache/models")
+TINYASR_CLI = Path(".cache/tinyasr-cli")
 SAMPLE_RATE = 16000
 MOONSHINE_MAX_S = 20.0
 GIGAAM_MAX_S = 20.0
@@ -283,6 +286,40 @@ def whisper_cpp(model: str) -> Callable[[str, str], Transcript]:
     return run
 
 
+def tinyasr_text(stdout: str) -> str:
+    """Text from the JSON line the CLI prints per file; anything else raises instead of scoring as silence."""
+    reply = json.loads(stdout)
+    if reply.get("error"):
+        raise ValueError(f"tinyasr-cli: {reply['error']}")
+    text = reply.get("text")
+    if not isinstance(text, str):
+        raise ValueError(f"tinyasr-cli: text is {type(text).__name__}, not a string")
+    return text.strip()
+
+
+def tinyasr(model: str) -> Callable[[str, str], Transcript]:
+    """TinyASR is GPL-3.0, so it stays an external program: TINYASR_CLI is a thin wrapper around the
+    library's whole-file pass, `<model> <vad> <lang> <beam> <threads> <vocab|-> <16 kHz mono wav>`.
+    How to build one: docs/dialogues-2027.md."""
+    weights = MODELS_DIR / "tinyasr"
+
+    def run(path: str, language: str) -> Transcript:
+        with tempfile.TemporaryDirectory() as tmp:
+            wav = f"{tmp}/audio.wav"
+            with wave.open(wav, "wb") as out:
+                out.setnchannels(1)
+                out.setsampwidth(2)
+                out.setframerate(SAMPLE_RATE)
+                out.writeframes(pcm16k(path))
+            # Beam 4 is the library default; 4 threads is what its published Apple Silicon speed uses.
+            stdout = subprocess.run([str(TINYASR_CLI), str(weights / model), str(weights / "silero_vad.onnx"),
+                                     language, "4", "4", "-", wav],
+                                    capture_output=True, text=True, check=True).stdout
+        return Transcript(tinyasr_text(stdout))
+
+    return run
+
+
 def vosk_model_name(model: str, language: str) -> str:
     return model.format(lang="ru-0.22" if language == "ru" else "en-us-0.15")
 
@@ -357,9 +394,6 @@ def gigaam(model: str) -> Callable[[str, str], Transcript]:
     """Sber GigaAM: v2 (pip `gigaam` 0.1.0, the 2026 bench's models) and v4 (gigaam 1.0 from
     GitHub). `transcribe` refuses audio over ~25 s and the long-form path needs a VAD the other
     engines don't get, so long files go in the same pause-cut chunks as Moonshine."""
-    import tempfile
-    import wave
-
     import numpy as np
     import gigaam as giga
 
@@ -467,6 +501,9 @@ for size, file in [("tiny", "ggml-tiny.bin"), ("base", "ggml-base.bin"), ("small
                    ("large-v3-turbo-q5", "ggml-large-v3-turbo-q5_0.bin")]:
     register(Engine(f"whispercpp-{size}", f"Whisper {size} (whisper.cpp, local)", "OpenAI weights", "local", file,
                     False, 0.0, "local, Mac mini M4 Pro"), whisper_cpp)
+# TinyASR (github.com/dkaraush/tinyasr, GPL-3.0-or-later): Russian, English, Ukrainian; no diarization.
+register(Engine("tinyasr-en-ru-uk", "TinyASR en-ru-uk (INT4, local)", "TinyASR", "local", "en-ru-uk.tzf", False, 0.0,
+                "local, Mac mini M4 Pro"), tinyasr)
 register(Engine("vosk-small", "Vosk small (local)", "Alpha Cephei", "local", "vosk-model-small-{lang}", False, 0.0,
                 "local, Mac mini M4 Pro"), vosk_small)
 register(Engine("moonshine-base", "Moonshine base (ONNX, local)", "Useful Sensors", "local", "moonshine/base", False,
