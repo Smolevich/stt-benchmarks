@@ -27,7 +27,10 @@ LABEL_OFFSET = {
     "gemini-3.8-flash": (0, -15, "center"), "gemini-4-carbon": (6, 6, "left"),
     "fish-audio-asr": (-6, 8, "right"), "cohere-transcribe-2": (0, -24, "left"),
     "cohere-transcribe-2-nano": (-4, -14, "center"), "parakeet-tdt-0.6b-v3-mlx": (6, -12, "left"),
+    "tinyasr-en-ru-uk": (-8, 4, "right"),
 }
+# Engines whose speed was measured under other conditions than the rest: starred on the speed chart.
+TIMING_NOTE = {"tinyasr-en-ru-uk": "* TinyASR was timed later than the rest (27.12.2026), with other jobs running."}
 KIND_LABEL = {"cloud": "Cloud STT API", "llm": "Multimodal LLM, prompted", "local": "Local (Mac mini M4 Pro)"}
 
 
@@ -126,7 +129,8 @@ def latency_figure(rows: list[dict]) -> None:
         ax.scatter(row["latency_per_10s"], row["wer_pct"], s=70, color=KIND_COLOR[row["kind"]],
                    edgecolor=SURFACE, linewidth=2, zorder=3)
         dx, dy, align = LABEL_OFFSET.get(engine, (6, 4, "left"))
-        ax.annotate(row["label"].replace(" (prompted)", ""), (row["latency_per_10s"], row["wer_pct"]),
+        star = " *" if engine in TIMING_NOTE else ""
+        ax.annotate(row["label"].replace(" (prompted)", "") + star, (row["latency_per_10s"], row["wer_pct"]),
                     xytext=(dx, dy), textcoords="offset points", fontsize=8, color=INK_2, ha=align)
     ax.set_xscale("log")
     ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:g} s"))
@@ -136,7 +140,8 @@ def latency_figure(rows: list[dict]) -> None:
     ax.set_title("Speed vs accuracy on real speech — bottom-left is best", loc="left", fontsize=12, color=INK)
     handles = [plt.Line2D([], [], marker="o", linestyle="", color=KIND_COLOR[k], markersize=8) for k in KIND_COLOR]
     ax.legend(handles, [KIND_LABEL[k] for k in KIND_COLOR], frameon=False, fontsize=9, labelcolor=INK_2)
-    fig.tight_layout()
+    fig.text(0.01, 0.01, "\n".join(TIMING_NOTE.values()), fontsize=8, color=INK_2)
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
     fig.savefig(OUT / "dialogues_latency_wer.png", dpi=160, facecolor=SURFACE)
     plt.close(fig)
 

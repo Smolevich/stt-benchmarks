@@ -1,6 +1,6 @@
 # STT Benchmarks — RU + EN, voice memos and dialogues
 
-## 2027 edition: 23 engines on two-speaker dialogues, WER + diarization (Dec 2026)
+## 2027 edition: 24 engines on two-speaker dialogues, WER + diarization (Dec 2026)
 
 New set, new question: not only *what* was said, but *who* said it. 10 dialogue clips (13 min):
 4 synthetic two-voice dialogues rendered with ElevenLabs TTS (TTS model `eleven_v4`; exact text and speaker timeline),
@@ -14,8 +14,9 @@ separate group. Methodology, sources, licences and what was *not* run:
 ### TL;DR (2027)
 
 - **On clean read dialogue, engines differ little on words and a lot on speakers.** On this small
-  set 16 of 23 engines land within 1.5–2.9% WER on real read speech, while cpWER (who said what)
-  ranges from 1.5% to 39% and DER (who spoke when) from 3.8% to 86%.
+  set 16 of the 24 engines in the main table below land within 1.5–2.9% WER on real read speech (the
+  eight other small on-device models in `summary.csv` are not counted), while cpWER
+  (who said what) ranges from 1.5% to 39% and DER (who spoke when) from 3.8% to 86%.
 - **ElevenLabs Scribe v2 and v3 lead on both axes**: 1.5–1.6% WER and cpWER, ~3.9% DER on real
   speech, speaker count right on every clip. v3 is not measurably better than v2 here
   (v3 1.0% vs v2 1.6% on Russian, 2.0% vs 1.4% on English — inside the noise). Even the
@@ -44,6 +45,9 @@ separate group. Methodology, sources, licences and what was *not* run:
   but has no Russian.** The 2B model got 1.0% WER on the English play (only AssemblyAI STT-3.7 is
   lower, 0.7%) and 1.5% on the Senate video; the 450M nano 1.7% and 2.3%. 0.23 / 0.11 s per 10 s on
   the Mac mini GPU (MPS, bf16), 5.9 / 2.5 GB peak memory. No diarization.
+- **TinyASR (GPL-3.0) is the smallest local model in this table: 38 MB, on the CPU.** 5.7% WER on
+  the Russian play (Parakeet 5.5%), 5.3% on the English one (Parakeet 2.0%), 8.4% on the Senate video.
+  About 0.11 s per 10 s of audio, timed under background load ³, 0.3 GB peak memory. No diarization.
 - **Groq's hosted Whisper dropped whole passages on Russian** (17.6–18.3% WER on real RU), while
   the *same weights* run locally via MLX gave 3.4%. Fastest engine in the set (0.06 s per 10 s),
   but check long Russian audio for silent gaps.
@@ -71,6 +75,7 @@ separate group. Methodology, sources, licences and what was *not* run:
 | Deepgram Nova-3 | 4.1% | 3.7% | 3.3% | 10.5% | 21.1% | 3/4 | 6.1% | 106.4% | 66.1% | 0.19 | 0.46 |
 | Voxtral Small 24B (prompted) | 7.3% | 1.5% | 2.1% | 39.1% | 43.3% | 3/4 | 2.3% | 34.6% | 70.0% | 0.63 | tokens |
 | Deepgram Nova-2 | 6.7% | 3.7% | 3.3% | 12.4% | 17.7% | 2/4 | 5.3% | 45.1% | 29.9% | 0.16 | 0.26 |
+| TinyASR en-ru-uk, 38 MB (local) ³ | 5.7% | 5.3% | 1.7% | — | — | — | 8.4% | — | — | 0.11 ³ | 0 |
 | Whisper large-v3-turbo (Groq) | 17.6% | 2.9% | 1.4% | — | — | — | 3.8% | — | — | 0.06 | 0.04 |
 | Whisper large-v3 (Groq) | 18.3% | 2.9% | 0.9% | — | — | — | 4.9% | — | — | 0.10 | 0.111 |
 
@@ -81,6 +86,10 @@ GigaAM (added 07.12.2026) runs on the Mac mini CPU in PyTorch, 20 s pause-cut ch
 2026 edition's models), v4 is GigaAM 1.0 from GitHub (`323ca698`), e2e head. Full numbers: `results/dialogues_2027/summary.csv`,
 ² English only (14 languages, no Russian): "synthetic" is the two English clips, and the row sits by its English WER.
 Cohere Transcribe 2 (added 08.12.2026) runs in transformers (git `c11c14b5`) on MPS in bf16; see docs/dialogues-2027.md.
+³ [TinyASR](https://github.com/dkaraush/tinyasr) at `39021c5` (GPL-3.0-or-later), measured 27.12.2026 on the same
+Mac mini M4 Pro: CPU, 4 threads, called through a small external CLI. Its speed is not a like-for-like
+comparison with the other rows: they were timed on 03–08.12.2026, TinyASR later and with other jobs running
+(load average 4–10). How to build and run it, and a same-day control: docs/dialogues-2027.md.
 per clip: `per_clip.csv`, raw transcripts with word timings: `results/dialogues_2027/raw/`.
 
 ![WER on dialogues](plots/dialogues_wer.png)

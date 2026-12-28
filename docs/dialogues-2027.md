@@ -110,6 +110,7 @@ the cleaner choice; none of the available keys has that permission.
 | Parakeet TDT 0.6B v3, local | `mlx-community/parakeet-tdt-0.6b-v3` | no | 0 | Mac mini M4 Pro |
 | GigaAM v2 CTC / RNN-T, local (Sber) | pip `gigaam` 0.1.0: `v2_ctc`, `v2_rnnt` | no | 0 | Mac mini M4 Pro, PyTorch CPU; Russian only |
 | GigaAM v4 CTC / RNN-T, local (Sber) | GigaAM 1.0 @ `323ca698` (GitHub): `v4_ctc`, `v4_rnnt`, `e2e` head | no | 0 | Mac mini M4 Pro, PyTorch CPU; Russian + English |
+| TinyASR en-ru-uk, local | [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) @ `39021c5`: `en-ru-uk.tzf` | no | 0 | Mac mini M4 Pro, CPU; Russian, English, Ukrainian (not tested) |
 
 ### Small on-device models (added 04.12.2026)
 
@@ -194,6 +195,57 @@ uv venv --python 3.12 .venv-cohere
 uv pip install --python .venv-cohere/bin/python "transformers[torch,audio] @ git+https://github.com/huggingface/transformers" httpx numpy pyannote.metrics psutil librosa
 HF_HUB_CACHE=.cache/hf .venv-cohere/bin/python bench/dialogue_bench.py run --engines cohere-transcribe-2-nano,cohere-transcribe-2
 ```
+
+### TinyASR (measured 27.12.2026)
+
+[TinyASR](https://github.com/dkaraush/tinyasr) is a Rust library with INT4 models of 30–38 MiB, one per
+language group. Code and weights are **GPL-3.0-or-later**, so nothing of it is in this MIT repo: the engine
+calls an external program. Measured at commit `39021c5372df` with `en-ru-uk.tzf` (Russian, English,
+Ukrainian; the set has no Ukrainian clips). No diarization, so no cpWER/DER. Settings: beam 4 (the library
+default), 4 CPU threads, the clip's language given, no context phrases, no paragraph model.
+
+| Engine id | Weights | Peak memory, 2-min clip | Real RU | Real EN | Synthetic | Video | s / 10 s (real) * |
+|---|---|---|---|---|---|---|---|
+| `tinyasr-en-ru-uk` | 38 MB | 303 MB | 5.7% | 5.3% | 1.7% | 8.4% | 0.11 |
+
+Peak memory is the "peak memory footprint" of `/usr/bin/time -l` around one CLI process on
+`ru-real-01-proposal-opening`, the highest of 5 runs on 28.12.2026. All runs on all clips:
+`results/dialogues_2027/tinyasr_memory.csv`.
+
+\* **Speed conditions differ from the other rows.** The rest of the bench was timed on 03–08.12.2026; TinyASR
+on 27.12.2026 on the same Mac mini M4 Pro, with other jobs running (load average 4–10) and under `nice -n 10`.
+As a control, Parakeet was run again next to it, five alternating passes each:
+
+| Real clips, s / 10 s, 27.12.2026, background load | Median of 5 passes | Range |
+|---|---|---|
+| `tinyasr-en-ru-uk` (CPU) | 0.116 | 0.114–0.128 |
+| `parakeet-tdt-0.6b-v3-mlx` (GPU) | 0.144 | 0.138–0.157 |
+
+Every pass and clip with the load average: `results/dialogues_2027/tinyasr_speed_passes.csv`.
+
+`summary.csv` holds the first TinyASR pass, like the single run of the other engines; the Parakeet row there is
+still the earlier run (0.157). TinyASR's time includes starting the process and loading the model on every
+clip (about 0.07 s); Parakeet is loaded before the timer starts. The TinyASR text was identical in all passes.
+
+Three of its errors are number formatting, not hearing: it writes "18,000" for "eighteen thousand dollars",
+which the shared `NUMBER_FORMS` rules do not cover. They are scored as errors, the rules were not changed.
+
+**To reproduce:**
+
+1. Clone `https://github.com/dkaraush/tinyasr` and check out `39021c5`. Unpack `models/en-ru-uk.tzf.gz` and
+   `models/silero_vad.onnx.gz` into `.cache/models/tinyasr/` of this repo.
+2. The library has no command-line program, and the wrapper used here is not published in this repo because
+   it links to a GPL library. Write a small Rust binary that depends on the `tinyasr` crate and build it with
+   `cargo build --release` (Rust 1.95 here). It takes the arguments
+   `<model.tzf> <silero_vad.onnx> <language> <beam> <threads> <context file or -> <wav>` and should:
+   load the two files with `Models::load_file`, call `set_threads`, create
+   `Transcription::new(&models, language, beam)`, `push` the whole 16 kHz mono recording as `f32` samples in
+   [-1, 1], call `finish`, collect the words it returns (a space before each word unless its `join` is set),
+   and print one JSON line with a `text` string (or an `error` string, which fails the clip). The bench always passes `-` for the context file.
+   API reference: `include/tinyasr.h` and `src/file.rs` in the TinyASR repo.
+3. Put the binary at `.cache/tinyasr-cli` and run
+   `python bench/dialogue_bench.py run --engines tinyasr-en-ru-uk --force`. It needs `ffmpeg`. Without `--force`
+   nothing is transcribed: the committed transcripts count as cached.
 
 **Not run, and why** — so a reader does not mistake absence for a result:
 

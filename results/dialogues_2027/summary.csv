@@ -183,6 +183,14 @@ parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,loca
 parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,synthetic,ru,2,1.11,1.18,,,,0.327,0.0,False
 parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,video,all,2,5.68,3.55,,,,0.267,0.0,False
 parakeet-tdt-0.6b-v3-mlx,"Parakeet TDT 0.6B v3 (MLX, local)",NVIDIA weights,local,video,en,2,5.68,3.55,,,,0.267,0.0,False
+tinyasr-en-ru-uk,"TinyASR en-ru-uk (INT4, local)",TinyASR,local,real,all,4,5.45,2.34,,,,0.114,0.0,False
+tinyasr-en-ru-uk,"TinyASR en-ru-uk (INT4, local)",TinyASR,local,real,en,2,5.26,3.03,,,,0.126,0.0,False
+tinyasr-en-ru-uk,"TinyASR en-ru-uk (INT4, local)",TinyASR,local,real,ru,2,5.68,1.67,,,,0.102,0.0,False
+tinyasr-en-ru-uk,"TinyASR en-ru-uk (INT4, local)",TinyASR,local,synthetic,all,4,1.66,2.15,,,,0.101,0.0,False
+tinyasr-en-ru-uk,"TinyASR en-ru-uk (INT4, local)",TinyASR,local,synthetic,en,2,1.24,1.94,,,,0.1,0.0,False
+tinyasr-en-ru-uk,"TinyASR en-ru-uk (INT4, local)",TinyASR,local,synthetic,ru,2,2.22,2.36,,,,0.102,0.0,False
+tinyasr-en-ru-uk,"TinyASR en-ru-uk (INT4, local)",TinyASR,local,video,all,2,8.37,5.11,,,,0.127,0.0,False
+tinyasr-en-ru-uk,"TinyASR en-ru-uk (INT4, local)",TinyASR,local,video,en,2,8.37,5.11,,,,0.127,0.0,False
 vosk-small,Vosk small (local),Alpha Cephei,local,real,all,4,21.79,9.8,,,,0.254,0.0,False
 vosk-small,Vosk small (local),Alpha Cephei,local,real,en,2,21.19,11.57,,,,0.283,0.0,False
 vosk-small,Vosk small (local),Alpha Cephei,local,real,ru,2,22.52,8.09,,,,0.226,0.0,False
